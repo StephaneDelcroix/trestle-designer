@@ -246,9 +246,6 @@ footer a { color: var(--ink-2); }
   .js .stage { position: sticky; top: max(1rem, calc(50vh - 22rem)); }
   .js .explode .copy { position: sticky; top: max(2rem, calc(50vh - 14rem)); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .stage figcaption { display: none; }
-}
 
 @media (max-width: 860px) {
   .js .explode .copy { position: static; }
