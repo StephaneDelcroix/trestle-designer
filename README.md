@@ -10,6 +10,10 @@ Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/
 
 ## Regenerating the pictures
 
+**For every new version of the app**, from the app repository with the Debug Mac app running:
+`./eng/update-website.sh "0.3.0 (52)"`. It does everything below, fills the title block (`data-fact` cells) and the
+version, then commits and pushes. `publish-testflight.sh` runs it after each upload. The steps, by hand:
+
 Everything shows one design, `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm dévers, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and redo both steps, then update the title block in `index.html` with the values
