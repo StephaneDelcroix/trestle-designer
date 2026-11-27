@@ -230,3 +230,28 @@ footer a { color: var(--ink-2); }
   .steps { grid-template-columns: 1fr; }
   .sheet { margin: .75rem; outline-offset: 3px; }
 }
+
+/* ------------------------------------------------------------------ explode: the knot comes apart as you scroll */
+
+.explode .view { align-items: start; }
+.explode .copy { padding-top: 2rem; }
+.scrub { position: relative; }
+.stage { margin: 0; }
+.view .stage img { display: none; width: 100%; height: auto; }
+.view .stage img.on { display: block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* the drawing stays in view while the section scrolls by; site.js picks the frame */
+  .js .scrub { height: 210vh; }
+  .js .stage { position: sticky; top: max(1rem, calc(50vh - 22rem)); }
+  .js .explode .copy { position: sticky; top: max(2rem, calc(50vh - 14rem)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage figcaption { display: none; }
+}
+
+@media (max-width: 860px) {
+  .js .explode .copy { position: static; }
+  .js .scrub { height: 170vh; }
+  .js .stage { top: 15vh; }
+}
