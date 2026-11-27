@@ -106,7 +106,7 @@ section:last-of-type { border-bottom: 0; }
 .hero .copy { grid-area: copy; align-self: center; padding: 1rem 0; }
 .hero .copy p.lead { margin-top: 1.25rem; }
 .hero .art { grid-area: art; margin: -1rem -2rem 0 -2rem; }
-.hero .art svg { width: 100%; height: auto; display: block; }
+.hero .art svg { width: 100%; height: auto; max-height: min(78vh, 52rem); display: block; margin: 0 auto; }
 
 .actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
 .button {
@@ -237,7 +237,7 @@ footer a { color: var(--ink-2); }
 .explode .copy { padding-top: 2rem; }
 .scrub { position: relative; }
 .stage { margin: 0; }
-.view .stage img { display: none; width: 100%; height: auto; }
+.view .stage img { display: none; width: 100%; height: auto; max-height: 76vh; object-fit: contain; }
 .view .stage img.on { display: block; }
 
 @media (prefers-reduced-motion: no-preference) {
