@@ -1,0 +1,232 @@
+/* Trestle Designer — Blueprint (dark), the app's own drafting palette */
+
+@font-face { font-family: "Osifont"; src: url("fonts/osifont.woff") format("woff"); font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-600.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  /* app theme: Blueprint, dark appearance */
+  --night: #0C2340;        /* background */
+  --paper: #123E78;        /* drawing paper */
+  --paper-deep: #0F3466;
+  --ink: #F0F6FF;          /* text, outlines */
+  --ink-2: #B4CBE8;        /* secondary text */
+  --hidden: #9DB8DD;       /* hidden lines */
+  --construction: #8FD3FF; /* construction lines, links */
+  --dimension: #C8F2C2;    /* dimensions */
+  --notch: #F2C94C;        /* notches: the one warm colour */
+  --rule: rgba(158, 197, 240, .30);
+  --grid: rgba(158, 197, 240, .07);
+  --grid-major: rgba(158, 197, 240, .13);
+
+  --draft: "Osifont", "Avenir Next Condensed", "Arial Narrow", sans-serif;
+  --text: "Atkinson Next", "Atkinson Hyperlegible", system-ui, sans-serif;
+
+  /* type scale: 1.25 (major third) on a 18 px body */
+  --t-small: .8rem;
+  --t-body: 1.125rem;
+  --t-h3: 1.4rem;
+  --t-h2: clamp(1.9rem, 1.2rem + 2.4vw, 2.75rem);
+  --t-h1: clamp(2.6rem, 1.4rem + 4.6vw, 5rem);
+
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --measure: 34em;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--night); color: var(--ink); -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font: 400 var(--t-body)/1.6 var(--text);
+  /* drafting grid: 8 px minor, 40 px major */
+  background:
+    linear-gradient(var(--grid-major) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(90deg, var(--grid-major) 1px, transparent 1px) 0 0 / 40px 40px,
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 8px 8px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 8px 8px,
+    var(--night);
+}
+
+a { color: var(--construction); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--notch); outline-offset: 3px; border-radius: 2px; }
+
+h1, h2, h3 { font-family: var(--draft); font-weight: 400; line-height: 1.1; margin: 0; letter-spacing: .01em; }
+h1 { font-size: var(--t-h1); max-width: 12ch; }
+h2 { font-size: var(--t-h2); margin-bottom: .6em; }
+h3 { font-size: var(--t-h3); margin-bottom: .35em; }
+p { margin: 0 0 1em; max-width: var(--measure); }
+.lead { font-size: 1.25rem; color: var(--ink-2); max-width: 30em; }
+.muted { color: var(--ink-2); }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--notch); color: var(--night); padding: .5rem 1rem; z-index: 10; }
+
+/* ------------------------------------------------------------------ sheet: the page is a drawing */
+
+.sheet {
+  max-width: 1240px;
+  margin: var(--gutter) auto;
+  border: 1px solid var(--rule);
+  outline: 1px solid var(--rule);
+  outline-offset: 6px;                 /* the double frame of a drawing sheet */
+  background: rgba(12, 35, 64, .55);
+}
+
+.masthead {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 1rem var(--gutter);
+  border-bottom: 1px solid var(--rule);
+}
+.brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: .55rem; }
+.brand svg { width: 1.6rem; height: 1.6rem; }
+.masthead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.masthead nav a { color: var(--ink-2); text-decoration: none; }
+.masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); text-decoration: underline; }
+
+section { padding: clamp(3rem, 7vw, 6rem) var(--gutter); border-bottom: 1px solid var(--rule); }
+section:last-of-type { border-bottom: 0; }
+
+/* ------------------------------------------------------------------ hero */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas: "copy art" "copy block";
+  gap: 1.5rem var(--gutter);
+  align-items: start;
+  background: var(--paper);
+  position: relative;
+  overflow: hidden;
+}
+.hero .copy { grid-area: copy; align-self: center; padding: 1rem 0; }
+.hero .copy p.lead { margin-top: 1.25rem; }
+.hero .art { grid-area: art; margin: -1rem -2rem 0 -2rem; }
+.hero .art svg { width: 100%; height: auto; display: block; }
+
+.actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+.button {
+  display: inline-block;
+  font: 600 1rem/1 var(--text);
+  padding: .95rem 1.35rem;
+  border-radius: 3px;
+  text-decoration: none;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+.button.primary { background: var(--ink); color: var(--paper); }
+.button.primary:hover { background: var(--notch); border-color: var(--notch); color: var(--night); }
+.button:not(.primary):hover { background: rgba(240, 246, 255, .1); color: var(--ink); }
+
+/* title block (cartouche): real data of the drawing above */
+.titleblock {
+  grid-area: block;
+  justify-self: end;
+  width: min(100%, 30rem);
+  border: 1.5px solid var(--ink);
+  font-family: var(--draft);
+  font-size: .95rem;
+  line-height: 1.25;
+  border-collapse: collapse;
+}
+.titleblock th, .titleblock td { border: 1px solid var(--rule); padding: .4rem .6rem; text-align: left; vertical-align: top; font-weight: 400; }
+.titleblock th { color: var(--ink-2); font-size: .75rem; width: 34%; }
+.titleblock .name td { font-size: 1.35rem; }
+.titleblock caption { caption-side: bottom; text-align: left; font-family: var(--text); font-size: var(--t-small); color: var(--ink-2); padding-top: .5rem; }
+
+/* line drawing animation: the outlines are drawn once, then the hidden lines appear */
+@media (prefers-reduced-motion: no-preference) {
+  .hero .art .ol { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.9s cubic-bezier(.55, .1, .25, 1) forwards; }
+  .hero .art .hd { opacity: 0; animation: appear .8s ease-out 1.6s forwards; }
+  .hero .art .nt { opacity: 0; animation: appear .5s ease-out 1.9s forwards; }
+}
+@keyframes draw { from { opacity: 0; } 4% { opacity: 1; } to { stroke-dashoffset: 0; opacity: 1; } }
+@keyframes appear { to { opacity: 1; } }
+
+/* ------------------------------------------------------------------ views: text beside a drawing */
+
+.view {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 2rem var(--gutter);
+  align-items: center;
+}
+.view figure { margin: 0; }
+.view figure img { width: 100%; height: auto; display: block; }
+figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; margin-top: .75rem; }
+
+.notch { color: var(--notch); }
+.dim { color: var(--dimension); }
+
+/* outputs: what the app gives you */
+.outputs { display: grid; gap: clamp(3rem, 6vw, 5rem); margin-top: 2.5rem; }
+.output { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.5rem var(--gutter); align-items: start; }
+.output:nth-child(even) { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); }
+.output:nth-child(even) .text { order: 2; }
+.output .text { padding-top: .5rem; }
+.output .formats { font-family: var(--draft); color: var(--dimension); font-size: 1rem; margin-bottom: .5rem; }
+
+/* screenshots are made in Blueprint light: they read as prints laid on the drawing board */
+.print {
+  margin: 0;
+  background: #F2F6FB;
+  padding: 6px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(240, 246, 255, .5), 14px 14px 0 -2px rgba(143, 211, 255, .12);
+}
+.print img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.output figcaption { margin-top: 1rem; }
+
+.template { background: var(--paper); padding: 1.25rem; border: 1px solid var(--rule); }
+.template img { display: block; width: 100%; height: auto; }
+
+/* steps: a real sequence */
+.steps { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gutter); counter-reset: step; }
+.steps li { counter-increment: step; border-top: 1.5px solid var(--ink); padding-top: 1rem; }
+.steps li::before {
+  content: counter(step);
+  font-family: var(--draft);
+  display: inline-grid; place-items: center;
+  width: 2.1rem; height: 2.1rem;
+  border: 1.5px solid var(--ink); border-radius: 50%;
+  margin-bottom: 1rem;
+}
+.steps p { color: var(--ink-2); }
+
+/* get it */
+.get { background: var(--paper-deep); }
+.get .platforms { font-family: var(--draft); font-size: 1.25rem; margin-bottom: 1.25rem; }
+
+/* prose pages (support, privacy) */
+.prose { max-width: 46rem; }
+.prose h2 { margin-top: 2.5rem; }
+.prose h3 { margin-top: 2rem; font-size: 1.25rem; }
+.prose ul { padding-left: 1.2rem; max-width: var(--measure); }
+.prose li { margin-bottom: .5em; }
+.prose dt { font-weight: 600; margin-top: 1.25rem; }
+.prose dd { margin: .25rem 0 0; color: var(--ink-2); max-width: var(--measure); }
+
+footer {
+  display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  padding: 1.25rem var(--gutter);
+  border-top: 1px solid var(--rule);
+  font-size: var(--t-small); color: var(--ink-2);
+}
+footer nav { display: flex; gap: 1.25rem; }
+footer a { color: var(--ink-2); }
+
+/* ------------------------------------------------------------------ narrow screens */
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; grid-template-areas: "copy" "art" "block"; }
+  .hero .art { margin: 0 -1rem; }
+  .titleblock { justify-self: stretch; width: 100%; }
+  .view, .output, .output:nth-child(even) { grid-template-columns: 1fr; }
+  .output:nth-child(even) .text { order: 0; }
+  .steps { grid-template-columns: 1fr; }
+  .sheet { margin: .75rem; outline-offset: 3px; }
+}
