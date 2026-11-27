@@ -96,16 +96,17 @@ section:last-of-type { border-bottom: 0; }
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-  grid-template-areas: "copy art" "copy block";
-  gap: 1.5rem var(--gutter);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "copy art" "block art";
+  gap: 2.5rem var(--gutter);
   align-items: start;
   background: var(--paper);
   position: relative;
   overflow: hidden;
 }
-.hero .copy { grid-area: copy; align-self: center; padding: 1rem 0; }
+.hero .copy { grid-area: copy; padding: 1rem 0 0; }
 .hero .copy p.lead { margin-top: 1.25rem; }
-.hero .art { grid-area: art; margin: -1rem -2rem 0 -2rem; }
+.hero .art { grid-area: art; align-self: center; margin: -1rem -2rem 0 -2rem; }
 .hero .art svg { width: 100%; height: auto; max-height: min(78vh, 52rem); display: block; margin: 0 auto; }
 
 .actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
@@ -125,7 +126,7 @@ section:last-of-type { border-bottom: 0; }
 /* title block (cartouche): real data of the drawing above */
 .titleblock {
   grid-area: block;
-  justify-self: end;
+  align-self: end;
   width: min(100%, 30rem);
   border: 1.5px solid var(--ink);
   font-family: var(--draft);
