@@ -1,0 +1,35 @@
+name: Beta invite
+description: Ask for a TestFlight invite to Trestle Designer.
+title: "Beta invite"
+labels: ["beta-invite"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Trestle Designer is in beta on TestFlight. It needs iOS 26, iPadOS 26 or macOS 26.
+
+        **This issue is public.** Anyone can read the email address you enter here. Use an address you don't mind sharing, such as an iCloud Hide My Email alias. Use the address of your Apple Account, or one that you can sign in to TestFlight with.
+
+        Apple sends the invite to that address. Once it's sent, your address is removed from this issue and the issue is closed.
+  - type: input
+    id: email
+    attributes:
+      label: Email for the TestFlight invite
+      placeholder: you@example.com
+    validations:
+      required: true
+  - type: checkboxes
+    id: devices
+    attributes:
+      label: Where will you use it?
+      options:
+        - label: iPhone
+        - label: iPad
+        - label: Mac
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Privacy
+      options:
+        - label: I understand that this issue and my email address are public until the invite is sent.
+          required: true
