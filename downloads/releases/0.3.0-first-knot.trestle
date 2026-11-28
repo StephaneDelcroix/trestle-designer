@@ -1,0 +1,59 @@
+{
+  "Format": "Trestle Designer design",
+  "Version": 2,
+  "App": "0.3.0",
+  "Saved": "2026-11-28T12:30:10Z",
+  "Name": "First knot",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 3,
+    "BaseRadius": 212.13203435596427,
+    "BaseAspect": 1,
+    "BaseRotation": 0,
+    "KnotHeight": 150,
+    "TotalHeight": 300,
+    "SectionWidth": 50,
+    "SectionThickness": 50,
+    "Section": "Devers",
+    "AutoPlacement": false,
+    "OffsetAlongFace": -25,
+    "OffsetFromFace": 0,
+    "NotchDepth": 10,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "StockAllowance": 20,
+    "SizeIsOverall": false
+  },
+  "Material": {
+    "Kind": "Wood",
+    "Color": "#D9A066",
+    "DensityKgM3": 600,
+    "WallThicknessMm": 0
+  },
+  "Summary": {
+    "Legs": 3,
+    "LegTypes": 1,
+    "StockToBuyMm": 1980,
+    "WeightKg": 2.23,
+    "Types": [
+      {
+        "Name": "A",
+        "Quantity": 3,
+        "Legs": [
+          1,
+          2,
+          3
+        ],
+        "LengthMm": 619.6,
+        "CutStockToMm": 660,
+        "InclinationDeg": 54.74,
+        "DihedralDeg": 90,
+        "Notches": 1,
+        "MaxNotchDepthMm": 25,
+        "WeightEachKg": 0.74,
+        "SawMiterDeg": 45,
+        "SawBevelDeg": 35.26
+      }
+    ]
+  }
+}
