@@ -14,8 +14,9 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 - **Pictures and facts come from the app, never by hand.** For every new app version, run
   `./eng/update-website.sh "<version> (<build>)"` in the app repository (with the Debug Mac app running);
   `publish-testflight.sh` runs it after each upload. It regenerates and overwrites:
-  `img/leg-a.svg`, `img/explode/explode-*.svg` (24 frames), the inlined hero drawing in `index.html`
-  (`tools/inline_hero.py`), the `data-fact` cells (title block) and the version, `img/model.webp`, `img/assembly.webp`,
+  `img/leg-a.svg`, `img/explode/explode-*.svg` (24 frames), the inlined hero drawing, localized `data-fact` cells
+  (title block) and version in every locale's homepage (`index.html`, `fr/index.html`), release notes in every
+  locale's releases page (`releases.html`, `fr/releases.html`), `img/model.webp`, `img/assembly.webp`,
   `img/cuts.webp`, `img/favicon.svg`, `img/apple-touch-icon.png` and `downloads/five-leg-trestle.trestle`. Don't edit
   those by hand; change the generators in the app repository (`eng/site-art.cs`, `eng/site-screenshots.sh`,
   `eng/app-icon.cs`, `eng/update-website.sh`).
@@ -33,7 +34,8 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 - Hero: title top-aligned, the isometric drawing draws itself in; the title block sits under the text, next to the
   drawing. One scroll-driven animation (`site.js`): the knot explodes as you scroll. Motion only under
   `prefers-reduced-motion: no-preference`.
-- No build step: `index.html`, `support.html`, `privacy.html`, `styles.css`, `site.js`.
+- No build step: `index.html`, `features.html`, `example.html`, `releases.html`, `support.html`, `privacy.html`,
+  their French versions in `fr/`, `styles.css`, `site.js`. Keep each locale pair's copy and language links in sync.
 - Sample design everywhere: `examples/five-legs.trestle` in the app repository (5 legs, 696 × 684 × 800 mm, knot at
   450 mm, 70 × 70 mm dévers).
 - No claims like "no screws or glue". The caption of the explode animation does not say "scroll".

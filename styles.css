@@ -159,7 +159,7 @@ section:last-of-type { border-bottom: 0; }
 }
 .view figure { margin: 0; }
 .view figure img { width: 100%; height: auto; display: block; }
-.view h1 { margin-bottom: .35em; }
+.view h1 { margin-bottom: .35em; overflow-wrap: break-word; hyphens: auto; }
 figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; margin-top: .75rem; }
 
 .notch { color: var(--notch); }
