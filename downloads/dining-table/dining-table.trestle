@@ -2,18 +2,18 @@
   "Format": "Trestle Designer design",
   "Version": 2,
   "App": "0.3.0",
-  "Saved": "2026-11-28T13:56:41Z",
+  "Saved": "2026-11-28T17:15:08Z",
   "Name": "Dining table",
   "Units": "Metric",
   "Parameters": {
     "LegCount": 4,
-    "BaseRadius": 1279.5429048974956,
-    "BaseAspect": 0.36323690406624876,
+    "BaseRadius": 1247.0522159474297,
+    "BaseAspect": 0.3592045774329776,
     "BaseRotation": -45,
     "KnotHeight": 347.5,
     "TotalHeight": 695,
-    "SectionWidth": 70,
-    "SectionThickness": 70,
+    "SectionWidth": 80,
+    "SectionThickness": 80,
     "Section": "Devers",
     "AutoPlacement": false,
     "OffsetAlongFace": 10,
@@ -33,8 +33,8 @@
   "Summary": {
     "Legs": 4,
     "LegTypes": 2,
-    "StockToBuyMm": 9330,
-    "WeightKg": 50.95,
+    "StockToBuyMm": 9248,
+    "WeightKg": 57.03,
     "Types": [
       {
         "Name": "A",
@@ -43,15 +43,15 @@
           1,
           3
         ],
-        "LengthMm": 2263,
-        "CutStockToMm": 2304,
-        "InclinationDeg": 70.15,
-        "DihedralDeg": 129.9,
+        "LengthMm": 2239.4,
+        "CutStockToMm": 2280,
+        "InclinationDeg": 69.65,
+        "DihedralDeg": 128.81,
         "Notches": 1,
-        "MaxNotchDepthMm": 48.5,
-        "WeightEachKg": 12.76,
-        "SawMiterDeg": 18.73,
-        "SawBevelDeg": 68.99
+        "MaxNotchDepthMm": 54.3,
+        "WeightEachKg": 14.3,
+        "SawMiterDeg": 18.48,
+        "SawBevelDeg": 68.49
       },
       {
         "Name": "B",
@@ -60,15 +60,15 @@
           2,
           4
         ],
-        "LengthMm": 2320.9,
-        "CutStockToMm": 2361,
-        "InclinationDeg": 70.15,
-        "DihedralDeg": 129.9,
+        "LengthMm": 2303.7,
+        "CutStockToMm": 2344,
+        "InclinationDeg": 69.65,
+        "DihedralDeg": 128.81,
         "Notches": 1,
-        "MaxNotchDepthMm": 48.5,
-        "WeightEachKg": 12.71,
-        "SawMiterDeg": 62.14,
-        "SawBevelDeg": 43.4
+        "MaxNotchDepthMm": 54.3,
+        "WeightEachKg": 14.22,
+        "SawMiterDeg": 61.93,
+        "SawBevelDeg": 42.35
       }
     ]
   }
