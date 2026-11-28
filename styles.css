@@ -313,7 +313,7 @@ footer a { color: var(--ink-2); }
 /* features: the choices of a design, each with small drawings of its variants */
 .choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 3rem var(--gutter); margin-top: 2.5rem; }
 .choice { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
-.choice .variants { display: flex; gap: 1rem; align-items: flex-end; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; margin-bottom: 1.25rem; }
+.choice .variants { display: flex; gap: 1rem; align-items: flex-start; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; margin-bottom: 1.25rem; }
 .choice .variants figure { margin: 0; flex: 1 1 0; min-width: 0; }
 .choice .variants img { display: block; width: 100%; height: auto; }
 .choice .variants figcaption { text-align: center; font-size: .9rem; margin-top: .5rem; }
