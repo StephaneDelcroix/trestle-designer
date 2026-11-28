@@ -70,6 +70,8 @@ example.
 
 ## Releases
 
-`releases.html` lists shipped versions only, newest first; 0.3.0 has a placeholder until its release notes are
-written in the app repository. Add each version's user-visible changes when it ships; do not infer a release date
-from a source commit or publish internal deployment details.
+Release notes come from `RELEASES.md` and `RELEASES.fr.md` in the app repository. Its `eng/update-website.sh` fills
+the region between `<!-- release-notes -->` and `<!-- /release-notes -->`, choosing the language from the page's
+`<html lang>` attribute. Do not edit that region by hand; keep site-specific content outside the markers.
+The 0.3.0 placeholder remains until the updater supplies the notes. Do not infer a release date from a source
+commit or publish internal deployment details.
