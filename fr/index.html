@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <base href="../">
   <title>Trestle Designer&nbsp;: concevez le tréteau, taillez les pieds</title>
-  <meta name="description" content="Définissez la hauteur, l'emprise au sol et la section de bois d'un tréteau de Buenos Aires. Trestle Designer calcule les angles et les entailles, puis fournit un modèle 3D, des plans CAO et des gabarits à l'échelle 1:1 pour chaque pied. iPhone, iPad et Mac.">
+  <meta name="description" content="Définissez la hauteur, l'emprise au sol et la section de bois d'un tréteau de Buenos Aires, parfois appelé pied mikado. Trestle Designer calcule les angles et les entailles, puis fournit un modèle 3D, des plans CAO et des gabarits à l'échelle 1:1 pour chaque pied. iPhone, iPad et Mac.">
   <meta name="theme-color" content="#0C2340">
   <meta property="og:title" content="Trestle Designer">
   <meta property="og:description" content="Concevez un tréteau de Buenos Aires, puis taillez ses pieds à l'aide de gabarits à l'échelle 1:1.">
@@ -25,16 +25,16 @@
 <div class="sheet">
   <header class="masthead">
     <a class="brand" href="fr/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Langue">
+      <a href="./" lang="en">EN</a>
+      <a href="fr/" lang="fr" aria-current="page">FR</a>
+    </nav>
     <nav aria-label="Navigation principale">
       <a href="fr/features.html">Fonctionnalités</a>
       <a href="fr/example.html">Exemple</a>
       <a href="fr/releases.html">Versions</a>
       <a href="fr/#get">Télécharger</a>
       <a href="fr/support.html">Aide</a>
-    </nav>
-    <nav class="language" aria-label="Langue">
-      <a href="./" lang="en">EN</a>
-      <a href="fr/" lang="fr" aria-current="page">FR</a>
     </nav>
   </header>
 
@@ -68,7 +68,7 @@
       <div class="view">
         <div class="copy">
           <h2 id="what-title">Des pieds qui se croisent en un seul nœud</h2>
-          <p>Les pieds d'un tréteau de Buenos Aires s'appuient sur les faces d'une pyramide imaginaire et se croisent tous en un même point&nbsp;: le nœud. À cet endroit, chaque pied s'insère dans une <span class="notch">entaille</span> pratiquée dans son voisin, et les pieds s'emboîtent.</p>
+          <p>Les pieds d'un tréteau de Buenos Aires, parfois appelé pied mikado, s'appuient sur les faces d'une pyramide imaginaire et se croisent tous en un même point&nbsp;: le nœud. À cet endroit, chaque pied s'insère dans une <span class="notch">entaille</span> pratiquée dans son voisin, et les pieds s'emboîtent.</p>
           <p class="muted">Toute la difficulté est géométrique&nbsp;: chaque pied est coupé selon plusieurs angles, et les entailles sont inclinées par rapport aux faces. Trestle Designer calcule cette géométrie pour vous, de trois à vingt-quatre pieds, avec du bois à section d'équerre (dévers) ou des pieds corroyés selon l'angle des faces.</p>
         </div>
         <div class="scrub">
@@ -174,8 +174,13 @@
     <section id="get" class="get" aria-labelledby="get-title">
       <h2 id="get-title">Télécharger la bêta</h2>
       <p class="platforms">iPhone, iPad et Mac</p>
-      <p>Trestle Designer est en bêta sur TestFlight&nbsp;: version <span data-fact="version">0.3.0 (68)</span>. L'app nécessite iOS&nbsp;26, iPadOS&nbsp;26 ou macOS&nbsp;26, et est disponible en français et en anglais.</p>
+      <p>Trestle Designer est en bêta sur TestFlight&nbsp;: version <span data-fact="version">0.3.0 (68)</span>. L'app nécessite iOS&nbsp;26, iPadOS&nbsp;26 ou macOS&nbsp;26, et est disponible en français et en anglais. La prochaine bêta fonctionnera aussi sous iOS&nbsp;17 et iPadOS&nbsp;17.</p>
       <p class="muted">Le lien public TestFlight sera bientôt disponible. En attendant, <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new?template=beta-invite.yml">demandez une invitation</a> en indiquant l'adresse e-mail à laquelle Apple peut l'envoyer. La demande est un ticket GitHub public, rédigé en anglais&nbsp;: votre adresse y reste visible jusqu'à l'envoi de l'invitation.</p>
+      <div class="devices">
+        <figure class="mac"><div class="print"><img src="img/model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer sur Mac&nbsp;: le tréteau à cinq pieds en 3D à côté de l'inspecteur."></div><figcaption>Mac</figcaption></figure>
+        <figure class="ipad"><div class="print"><img src="img/ipad-model.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer sur iPad à l'horizontale&nbsp;: le même tréteau en 3D à côté de l'inspecteur."></div><figcaption>iPad</figcaption></figure>
+        <figure class="iphone"><div class="print"><img src="img/iphone-model.webp" width="750" height="1631" loading="lazy" alt="Trestle Designer sur iPhone à la verticale&nbsp;: le même tréteau en 3D."></div><figcaption>iPhone</figcaption></figure>
+      </div>
     </section>
   </main>
 
