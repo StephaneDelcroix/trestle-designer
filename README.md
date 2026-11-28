@@ -2,7 +2,7 @@
 
 Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
-- `index.html`, `support.html`, `privacy.html`, `styles.css` — no build step, no scripts.
+- `index.html`, `support.html`, `privacy.html`, `styles.css`, `site.js` (the scroll-driven explode) — no build step.
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 

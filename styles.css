@@ -83,7 +83,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
   border-bottom: 1px solid var(--rule);
 }
 .brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: .55rem; }
-.brand svg { width: 1.6rem; height: 1.6rem; }
+.brand img { width: 1.6rem; height: 1.6rem; }
 .masthead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .masthead nav a { color: var(--ink-2); text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); text-decoration: underline; }
