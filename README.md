@@ -46,8 +46,9 @@ design (Undo), theme, appearance and material back.
 
 `example.html` uses the owner's saved dining table geometry, not a preset. The base is four 70 × 70 × 3 mm steel tubes,
 695 mm high with an overall footprint of approximately 2200 × 850 mm, two leg types and a knot at 347.5 mm.
-Its complete-table rendition adds a centred
-2400 × 1050 × 40 mm oak top and black paint. The resulting table is 735 mm high.
+Its complete-table rendition adds four 315 × 120 × 5 mm
+steel plates on top of the legs, a centred 2400 × 1050 × 40 mm oak top on the plates, and black paint. The resulting
+table is 740 mm high.
 
 The repeatable generator belongs in the **private app repository** (`eng/site-dining-table.cs`); no app source belongs
 here. Generated imagery goes in `img/dining-table/`, and public design, CAD, PDF, STL and cutting-list files go in
@@ -65,7 +66,7 @@ Copy the generated SVGs and WebP to `img/dining-table/`, and the design, DXF, PD
 `downloads/dining-table/`. The example's data is independent of the five-leg home page and its release updater.
 
 The `.trestle`, drawings and base models describe the base, not the tabletop or its attachment. Separate complete-table
-DXF and STL visualizations add a plain board. All 3D models represent solid leg envelopes rather than hollow tube
+DXF and STL visualizations add plain plates and a plain board. All 3D models represent solid leg envelopes rather than hollow tube
 walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
 The knot close-up is rendered separately from the base STL, viewed from above with the tabletop omitted; the command
 above does not regenerate it.
