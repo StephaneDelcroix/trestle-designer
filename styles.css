@@ -320,3 +320,19 @@ footer a { color: var(--ink-2); }
 .choice .values { font-family: var(--draft); color: var(--dimension); font-size: 1rem; margin-bottom: .5rem; }
 .choice p:not(.values) { color: var(--ink-2); }
 .choices.settings { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 2rem var(--gutter); }
+
+/* devices: Mac, iPad (landscape) and iPhone (portrait) side by side at the same height (grow ∝ aspect ratio) */
+.devices { display: flex; gap: 1.5rem; align-items: flex-start; margin: 2rem 0; }
+.devices figure { margin: 0; min-width: 0; flex: 176 1 12px; }   /* 12px: the print frame's padding */
+.devices .ipad { flex-grow: 133; }
+.devices .iphone { flex-grow: 46; }
+.devices .ipad .print { border-radius: 12px; }
+.devices .ipad .print img { border-radius: 7px; }
+.devices .iphone .print { border-radius: 18px; }
+.devices .iphone .print img { border-radius: 13px; }
+.devices figcaption { font-size: .9rem; }
+@media (max-width: 860px) {
+  .devices { flex-wrap: wrap; justify-content: center; }
+  .devices .mac, .devices .ipad { flex-basis: 100%; }
+  .devices .iphone { flex: 0 1 14rem; }
+}
