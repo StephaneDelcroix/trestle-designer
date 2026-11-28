@@ -1,0 +1,40 @@
+Dining table
+
+The drawings, CAD files, templates and STL downloads describe the STEEL BASE ONLY,
+except the two files named "complete-table-visualization" (see below).
+The full-table image adds a centered 2400 x 1050 x 40 mm oak board, with its
+underside at 695 mm and top at 735 mm. This is a dimensional visualization,
+not a photograph or a fabrication detail for the tabletop attachment.
+
+Complete-table visualization solids (separate from the base-only exports):
+  dining-table-complete-table-visualization.stl     (millimetres, full size)
+  dining-table-complete-table-visualization-3d.dxf  (millimetres, 3D faces)
+These contain the same base solids as dining-table.stl / dining-table-3d.dxf plus a
+plain 2400 x 1050 x 40 mm box for the oak top (layer TABLETOP_OAK_VISUALIZATION
+in the DXF), centered over the base, from 695 mm to 735 mm. They are for
+visualization only: no hollow tube cavities, welds, tabletop attachment,
+wood grain, board joints or edge profiles.
+
+Base: four 80 x 80 x 3 mm square steel tubes, black painted finish (#202020).
+Two leg types, two pieces each. The saved design parameters are unchanged.
+The steel weight is the app's hollow-section estimate, excluding welds,
+paint, fasteners and oak. The exported meshes describe solid outer geometry:
+they do not model the tube cavities, wall cuts, weld beads or assembly tolerances.
+The base is intended to be welded; these exports do not validate weld design,
+structural capacity, stability or tabletop fixings. Verify fabrication details
+with a qualified fabricator. Timber marking instructions in the core workshop
+report describe geometric conventions, not steel fabrication instructions.
+
+DXF: AutoCAD R2010, millimetres, drawings at model scale (1:1).
+PDF plans: A3, fit-to-page scale printed on each sheet.
+Templates: A4 tiles, 1:1, no printer calibration applied. Print at 100%, not
+fit-to-page, and measure the 100 mm check bar before transferring any marks.
+STL: The full-size assembled base (dining-table.stl) and complete-table
+visualization (dining-table-complete-table-visualization.stl) are in millimetres.
+These visualization meshes have separate, unjoined shells; neither is a
+watertight single solid or ready to print as one piece.
+The separate 1:10 leg A and B STLs have no boundary or non-manifold edges
+when vertices are merged within 0.0001 mm. They lie on the print bed; print
+two of each type. STL contains no material or color information.
+.trestle: base design only; opening it keeps your current material setting.
+Select steel, 3 mm wall thickness and black in the app to match this example.

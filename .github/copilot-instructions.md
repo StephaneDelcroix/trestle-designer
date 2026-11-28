@@ -16,8 +16,9 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
   `publish-testflight.sh` runs it after each upload. It regenerates and overwrites:
   `img/leg-a.svg`, `img/explode/explode-*.svg` (24 frames), the inlined hero drawing in `index.html`
   (`tools/inline_hero.py`), the `data-fact` cells (title block) and the version, `img/model.webp`, `img/assembly.webp`,
-  `img/cuts.webp`, `img/favicon.svg` and `img/apple-touch-icon.png`. Don't edit those by hand; change the generators in
-  the app repository (`eng/site-art.cs`, `eng/site-screenshots.sh`, `eng/app-icon.cs`, `eng/update-website.sh`).
+  `img/cuts.webp`, `img/favicon.svg`, `img/apple-touch-icon.png` and `downloads/five-leg-trestle.trestle`. Don't edit
+  those by hand; change the generators in the app repository (`eng/site-art.cs`, `eng/site-screenshots.sh`,
+  `eng/app-icon.cs`, `eng/update-website.sh`).
 - When the app changes what it does or looks like, update the text too (features, requirements, support answers), then
   look at the live page before calling it done.
 - Every page links to `img/favicon.svg` and `img/apple-touch-icon.png`; keep new pages consistent with the others.

@@ -2,7 +2,8 @@
 
 Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
-- `index.html`, `support.html`, `privacy.html`, `styles.css`, `site.js` (the scroll-driven explode) — no build step.
+- `index.html`, `features.html`, `example.html` (dining table), `releases.html`, `support.html`, `privacy.html`,
+  `styles.css`, `site.js` (the scroll-driven explode) — no build step.
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
@@ -14,10 +15,11 @@ Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/
 `./eng/update-website.sh "0.3.0 (52)"`. It does everything below, fills the title block (`data-fact` cells) and the
 version, then commits and pushes. `publish-testflight.sh` runs it after each upload. The steps, by hand:
 
-Everything shows one design, `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
+The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm dévers, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and redo both steps, then update the title block in `index.html` with the values
-`site-art.cs` prints.
+`site-art.cs` prints. The updater also copies that design to `downloads/five-leg-trestle.trestle`, which the home page
+and the features page offer as a download.
 
 **Drawings** (Blueprint dark drawing palette, from the model, no app needed). In the app repository:
 
@@ -37,3 +39,42 @@ With the Debug Mac app running, in the app repository:
 
 It opens the design as "Five-leg trestle", switches the theme and material, captures the three tabs, then puts your
 design (Undo), theme, appearance and material back.
+
+## Dining table example
+
+`example.html` uses the owner's saved dining table geometry, not a preset. The base is four 80 × 80 × 3 mm steel tubes,
+695 mm high with an overall footprint of approximately 2200 × 850 mm, two leg types and a knot at 347.5 mm.
+Its complete-table rendition adds a centred
+2400 × 1050 × 40 mm oak top and black paint. The resulting table is 735 mm high.
+
+The repeatable generator belongs in the **private app repository** (`eng/site-dining-table.cs`); no app source belongs
+here. Generated imagery goes in `img/dining-table/`, and public design, CAD, PDF, STL and cutting-list files go in
+`downloads/dining-table/`. The ZIP contains the same downloadable workshop package. Regenerate all of them together
+when the example changes; do not edit drawings, dimensions or export files by hand. Check the output for private
+metadata before publishing.
+
+With the generator in the app checkout, run:
+
+```sh
+dotnet run eng/site-dining-table.cs -- /tmp/dining-table /path/to/website/downloads/dining-table/dining-table.trestle
+```
+
+Copy the generated SVGs and WebP to `img/dining-table/`, and the design, DXF, PDF, STL, text and ZIP files to
+`downloads/dining-table/`. The example's data is independent of the five-leg home page and its release updater.
+
+The `.trestle`, drawings and base models describe the base, not the tabletop or its attachment. Separate complete-table
+DXF and STL visualizations add a plain board. All 3D models represent solid leg envelopes rather than hollow tube
+walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
+The knot close-up is rendered separately from the base STL, viewed from above with the tabletop omitted; the command
+above does not regenerate it.
+Opening the `.trestle` file keeps the app's current material setting; select steel, a 3 mm wall and black to match.
+The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
+example.
+
+## Releases
+
+Release notes come from `RELEASES.md` and `RELEASES.fr.md` in the app repository. Its `eng/update-website.sh` fills
+the region between `<!-- release-notes -->` and `<!-- /release-notes -->`, choosing the language from the page's
+`<html lang>` attribute. Do not edit that region by hand; keep site-specific content outside the markers.
+The region is empty until the updater fills it. Do not infer a release date from a source
+commit or publish internal deployment details.

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features: Trestle Designer</title>
+  <meta name="description" content="Design a Buenos Aires trestle, inspect the knot in 3D, and make assembly drawings, full-size leg templates and a cutting list.">
+  <meta name="theme-color" content="#0C2340">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="./"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav aria-label="Main">
+      <a href="features.html" aria-current="page">Features</a>
+      <a href="example.html">Dining table</a>
+      <a href="releases.html">Releases</a>
+      <a href="./#get">Get it</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="view" aria-labelledby="title">
+      <div>
+        <h1 id="title">Features</h1>
+        <p class="lead">From the footprint to the last notch: design a Buenos Aires trestle and take its geometry into the workshop.</p>
+        <p>Start from a preset or enter your own dimensions. Change the footprint, number of legs, total height, knot height and timber section. The model, drawings and cutting list follow your edits.</p>
+        <p>Orbit the model, switch to a front, side or top view, and explode the knot to see how the legs meet. Select a leg to find its drawing.</p>
+      </div>
+      <figure>
+        <div class="print">
+          <img src="img/model.webp" width="1600" height="909" alt="The Mac app with a wood trestle in the 3D view and its dimensions in the inspector.">
+        </div>
+        <figcaption>Inspect the shape before marking out the timber. <a href="downloads/five-leg-trestle.trestle" download>Download this trestle</a> (.trestle)</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="drawings-title">
+      <h2 id="drawings-title">Drawings for the bench</h2>
+      <p>Keep the whole assembly in view, then work through each distinct leg type. Drawings are vector pages you can zoom, print or export.</p>
+      <div class="outputs">
+        <article class="output">
+          <div class="text">
+            <h3>Assembly plan</h3>
+            <p class="formats">PDF, DXF</p>
+            <p>Front, side, top and isometric views with dimensions and the design parameters. Choose a plan paper size from A0 to A4, Letter, Tabloid or ANSI sizes.</p>
+          </div>
+          <figure class="print">
+            <img src="img/assembly.webp" width="1600" height="909" loading="lazy" alt="Assembly drawing with four views of the trestle, dimensions and a parameter block.">
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Every face of every leg</h3>
+            <p class="formats">DXF, full-size PDF templates</p>
+            <p>One plan per distinct leg type shows all four faces unfolded, the marking points measured from the foot, the end cuts and the notch profiles.</p>
+            <p>Print 1:1 templates tiled on A4 or Letter. Use actual size, not fit to page, and measure the 100&nbsp;mm check bar before you cut.</p>
+          </div>
+          <figure class="template">
+            <img src="img/leg-a.svg" width="1600" height="439" loading="lazy" alt="Four unfolded faces of a leg with end cuts, marking dimensions and yellow notches.">
+            <figcaption>Notches are shown in <span class="notch">yellow</span>.</figcaption>
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>A cutting list, not just a picture</h3>
+            <p class="formats">On screen, copied as a workshop report</p>
+            <p>See the stock to buy, finished and rough-stock lengths, allowance per end, saw miter and bevel settings, notch depths and cut-line angles on each face.</p>
+            <p>Weight estimates use the material you choose. The results and any warnings appear alongside your parameters.</p>
+          </div>
+          <figure class="print">
+            <img src="img/cuts.webp" width="1600" height="909" loading="lazy" alt="The cutting list with leg quantities, stock lengths, weight estimates, cut angles and notch measurements.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="prose" aria-labelledby="choices-title">
+      <h2 id="choices-title">Work with your stock</h2>
+      <p>Use square or rectangular sections. Choose dévers legs, which keep the stock's rectangular section, or corroyé legs, planed to the angle of the pyramid faces. Adjust notch depth for corroyé legs, choose the knot's turning direction, and use pinwheel or alternating notches where the layout permits.</p>
+      <p>Choose wood, steel or a custom material. Weight estimates use its density and the wall thickness for hollow stock. The <a href="example.html">dining table</a> example shows a steel-tube design; its downloadable models describe the outer leg geometry, not welds or hollow tube walls.</p>
+      <p>Enter metric or imperial measurements, including fractions and arithmetic such as <code>600 + 40</code> or <code>3 1/2"</code>. Undo and redo let you compare changes without starting again.</p>
+
+      <h2>Take it to another tool</h2>
+      <p>Export the assembly and leg plans as PDF or DXF, the whole model as STL or 3D DXF, and a picture as PNG. Export everything together, or choose only what you need.</p>
+      <p>For a scale model, export one STL per leg type. Choose the scale; the legs are laid flat with the notches facing up for 3D printing.</p>
+
+      <h2>Keep your designs</h2>
+      <p>Save and reopen <code>.trestle</code> files, rename a design, or save a copy to try a variation. The last design is restored when you launch the app.</p>
+      <p>Choose a designs folder in Settings. To share designs between devices, choose the same folder in iCloud Drive on each one. If a saved design has changed elsewhere, the app asks how to handle it rather than silently replacing it.</p>
+
+      <h2>On iPhone, iPad and Mac</h2>
+      <p>The same design tools adapt to each screen: a parameter sheet on iPhone, an inspector on wider screens, and menus and keyboard shortcuts on Mac. The interface, plans and reports work in English or French, with metric or imperial units.</p>
+      <p><a href="./#get">Get the beta</a>, explore the <a href="example.html">dining table</a>, or read the <a href="support.html">workshop questions</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

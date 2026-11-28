@@ -1,0 +1,19 @@
+{
+  "LegCount": 5,
+  "BaseRadius": 294.5916029007333,
+  "BaseAspect": 1,
+  "BaseRotation": -54,
+  "KnotHeight": 450,
+  "TotalHeight": 800,
+  "SectionWidth": 70,
+  "SectionThickness": 70,
+  "Section": "Devers",
+  "AutoPlacement": true,
+  "OffsetAlongFace": 0,
+  "OffsetFromFace": 0,
+  "NotchDepth": 10,
+  "Layout": "Pinwheel",
+  "Hand": "Right",
+  "StockAllowance": 0,
+  "SizeIsOverall": true
+}
