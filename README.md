@@ -1,12 +1,12 @@
 # Trestle Designer website
 
-Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle/), served by GitHub Pages from `main`.
+Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
 - `index.html`, `support.html`, `privacy.html`, `styles.css` — no build step, no scripts.
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
-Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/trestle/issues).
+Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
 
 ## Regenerating the pictures
 
