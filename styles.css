@@ -158,6 +158,7 @@ section:last-of-type { border-bottom: 0; }
 }
 .view figure { margin: 0; }
 .view figure img { width: 100%; height: auto; display: block; }
+.view h1 { margin-bottom: .35em; }
 figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; margin-top: .75rem; }
 
 .notch { color: var(--notch); }
@@ -182,7 +183,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .print img { display: block; width: 100%; height: auto; border-radius: 2px; }
 .output figcaption { margin-top: 1rem; }
 
-.template { background: var(--paper); padding: 1.25rem; border: 1px solid var(--rule); }
+.template { margin: 0; background: var(--paper); padding: 1.25rem; border: 1px solid var(--rule); }
 .template img { display: block; width: 100%; height: auto; }
 
 /* steps: a real sequence */
@@ -211,6 +212,8 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .prose li { margin-bottom: .5em; }
 .prose dt { font-weight: 600; margin-top: 1.25rem; }
 .prose dd { margin: .25rem 0 0; color: var(--ink-2); max-width: var(--measure); }
+.release-notes article { border-top: 1px solid var(--rule); margin-top: 2rem; }
+.release-notes time { color: var(--dimension); }
 
 footer {
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
@@ -221,6 +224,26 @@ footer {
 footer nav { display: flex; gap: 1.25rem; }
 footer a { color: var(--ink-2); }
 
+/* worked example: a complete rendition followed by the actual workshop sheets */
+.project-intro { background: var(--paper); }
+.project-heading { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2rem var(--gutter); align-items: start; }
+.project-heading h1 { max-width: none; margin-bottom: .35em; }
+.project-specs { grid-area: auto; align-self: start; width: 100%; }
+.project-render { margin-top: 3rem; }
+.project-render figcaption { color: var(--night); padding: .5rem .75rem; }
+.leg-pair { display: grid; gap: 2rem; margin-top: 3rem; }
+.leg-pair .template { margin: 1rem 0 0; }
+.fabrication-note { border-left: 3px solid var(--notch); padding: .25rem 0 .25rem 1.5rem; margin-top: 3rem; }
+.fabrication-note p { max-width: 60em; color: var(--ink-2); }
+.fabrication-note p:last-child { margin-bottom: 0; }
+.download-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem var(--gutter); margin-top: 2.5rem; }
+.download-list article { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
+.download-list p { color: var(--ink-2); }
+.download-list ul { list-style: none; margin: 0; padding: 0; }
+.download-list li { margin-bottom: .5rem; }
+.download-list a { overflow-wrap: anywhere; }
+.download-readme { margin-top: 1.5rem; }
+
 /* ------------------------------------------------------------------ narrow screens */
 
 @media (max-width: 860px) {
@@ -228,6 +251,12 @@ footer a { color: var(--ink-2); }
   .hero .art { margin: 0 -1rem; }
   .titleblock { justify-self: stretch; width: 100%; }
   .view, .output, .output:nth-child(even) { grid-template-columns: 1fr; }
+  .project-intro { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .project-heading { display: contents; }
+  .project-heading > div { order: 1; }
+  .project-render { order: 2; margin-top: 2rem; }
+  .project-specs { order: 3; margin-top: 2rem; }
+  .download-list { grid-template-columns: 1fr; }
   .output:nth-child(even) .text { order: 0; }
   .steps { grid-template-columns: 1fr; }
   .sheet { margin: .75rem; outline-offset: 3px; }

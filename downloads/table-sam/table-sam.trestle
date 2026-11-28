@@ -1,0 +1,75 @@
+{
+  "Format": "Trestle Designer design",
+  "Version": 2,
+  "App": "0.3.0",
+  "Saved": "2026-11-28T10:38:42Z",
+  "Name": "table SAM",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 4,
+    "BaseRadius": 1247.0477034809298,
+    "BaseAspect": 0.35921759027764094,
+    "BaseRotation": -45,
+    "KnotHeight": 347.5,
+    "TotalHeight": 695,
+    "SectionWidth": 80,
+    "SectionThickness": 80,
+    "Section": "Devers",
+    "AutoPlacement": false,
+    "OffsetAlongFace": 10,
+    "OffsetFromFace": 0,
+    "NotchDepth": 10,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "StockAllowance": 20,
+    "SizeIsOverall": true
+  },
+  "Material": {
+    "Kind": "Steel",
+    "Color": "#202020",
+    "DensityKgM3": 7850,
+    "WallThicknessMm": 3
+  },
+  "Summary": {
+    "Legs": 4,
+    "LegTypes": 2,
+    "StockToBuyMm": 9248,
+    "WeightKg": 57.03,
+    "Types": [
+      {
+        "Name": "A",
+        "Quantity": 2,
+        "Legs": [
+          1,
+          3
+        ],
+        "LengthMm": 2239.4,
+        "CutStockToMm": 2280,
+        "InclinationDeg": 69.65,
+        "DihedralDeg": 128.81,
+        "Notches": 1,
+        "MaxNotchDepthMm": 54.3,
+        "WeightEachKg": 14.3,
+        "SawMiterDeg": 18.48,
+        "SawBevelDeg": 68.49
+      },
+      {
+        "Name": "B",
+        "Quantity": 2,
+        "Legs": [
+          2,
+          4
+        ],
+        "LengthMm": 2303.7,
+        "CutStockToMm": 2344,
+        "InclinationDeg": 69.65,
+        "DihedralDeg": 128.81,
+        "Notches": 1,
+        "MaxNotchDepthMm": 54.3,
+        "WeightEachKg": 14.22,
+        "SawMiterDeg": 61.93,
+        "SawBevelDeg": 42.35
+      }
+    ]
+  }
+}

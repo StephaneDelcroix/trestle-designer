@@ -1,0 +1,137 @@
+Table SAM / dining table
+
+The drawings, CAD files, templates and STL downloads describe the STEEL BASE ONLY,
+except the two files named "complete-table-visualization" (see below).
+The full-table image adds a centered 2400 x 1050 x 40 mm oak board, with its
+underside at 695 mm and top at 735 mm. This is a dimensional visualization,
+not a photograph or a fabrication detail for the tabletop attachment.
+
+Complete-table visualization solids (separate from the base-only exports):
+  table-sam-complete-table-visualization.stl     (millimetres, full size)
+  table-sam-complete-table-visualization-3d.dxf  (millimetres, 3D faces)
+These contain the same base solids as table-sam.stl / table-sam-3d.dxf plus a
+plain 2400 x 1050 x 40 mm box for the oak top (layer TABLETOP_OAK_VISUALIZATION
+in the DXF), centered over the base, from 695 mm to 735 mm. They are for
+visualization only: no hollow tube cavities, welds, tabletop attachment,
+wood grain, board joints or edge profiles.
+
+Base: four 80 x 80 x 3 mm square steel tubes, black painted finish (#202020).
+Two leg types, two pieces each. The saved design parameters are unchanged.
+The steel weight is the app's hollow-section estimate, excluding welds,
+paint, fasteners and oak. The exported meshes describe solid outer geometry:
+they do not model the tube cavities, wall cuts, weld beads or assembly tolerances.
+The base is intended to be welded; these exports do not validate weld design,
+structural capacity, stability or tabletop fixings. Verify fabrication details
+with a qualified fabricator. Timber marking instructions in the core workshop
+report describe geometric conventions, not steel fabrication instructions.
+
+DXF: AutoCAD R2010, millimetres, drawings at model scale (1:1).
+PDF plans: A3, fit-to-page scale printed on each sheet.
+Templates: A4 tiles, 1:1, no printer calibration applied. Print at 100%, not
+fit-to-page, and measure the 100 mm check bar before transferring any marks.
+STL: The full-size assembled base (table-sam.stl) and complete-table
+visualization (table-sam-complete-table-visualization.stl) are in millimetres.
+These visualization meshes have separate, unjoined shells; neither is a
+watertight single solid or ready to print as one piece.
+The separate 1:10 leg A and B STLs have no boundary or non-manifold edges
+when vertices are merged within 0.0001 mm. They lie on the print bed; print
+two of each type. STL contains no material or color information.
+.trestle: base design only; opening it keeps your current material setting.
+Select steel, 3 mm wall thickness and black in the app to match this example.
+
+BUENOS AIRES TRESTLE (tréteau Buenos Aires) — cutting list
+================================================================
+Legs: 4   Section: 80 × 80 mm (square-edged, dévers de pas)
+Total height 695 mm   Knot (pyramid apex) height 347.5 mm
+Pyramid base radius 1247 mm × aspect 0.36   (side 633.5 mm)
+Overall footprint 2200 × 850 mm
+Notch layout: Pinwheel   Hand: Right   Placement: manual + offsets u 10.0, v 0.0
+Leg types: A ×2 (2239.4 mm), B ×2 (2303.7 mm)
+Type A: inclination 69.7°, dihedral 128.8°, max notch depth 54.3 mm
+Type B: inclination 69.7°, dihedral 128.8°, max notch depth 54.3 mm
+Material: steel tube, wall 3 mm, 7850 kg/m³ — estimated weight 57.0 kg
+WARNING: Leg 2: a notch is 54.3 mm deep in a 80 mm dimension – the leg may be weak.
+WARNING: Legs are inclined more than 60° from vertical – very flat stand.
+
+CUTTING LIST
+Type  Qty  Section (mm)    Finished length   Stock to cut  Weight each
+A     2    80 × 80         2239.4 mm         2280 mm       14.3 kg
+B     2    80 × 80         2303.7 mm         2344 mm       14.2 kg
+
+LEG TYPE A — quantity 2 (legs 1, 3)
+Section 80 × 80 mm, square-edged (dévers de pas)
+Finished length 2239.4 mm — stock to cut ≥ 2280 mm
+Estimated weight 14.3 kg each (steel tube, wall 3 mm, 7850 kg/m³)
+Hip edge inclination from vertical 69.7°
+Dihedral angle (angle de corroyage) 128.8°
+Notches: 1 (from leg 4) — max depth 54.3 mm
+
+Angles of the cut lines on each face (0° = square across the face, 90° = along the leg):
+                         F1      F2      F3      F4
+Foot & top cuts (level: coupe au sol / coupe de niveau)
+                         18.5°   69.5°   18.5°   69.5°   saw: miter 18.5°, bevel 68.5°
+Notch for leg 4: against its face 1
+                          –       –      90.0°   90.0°
+Notch for leg 4: against its face 2
+                          –       –      22.8°   27.6°
+Notch for leg 4: against its face 4
+                          –       –      22.8°   27.6°
+
+Steel: the lines are on the outside of each wall; cut through the wall along them.
+The notch faces seat on the crossing leg: tack all legs in place, then weld.
+Saw settings assume the leg lying on face 1 with face 4 against the fence.
+Mark the hip-edge arris (between faces 1 and 4) first, then transfer all
+points from the foot end (rembarrement) and join them face to face.
+
+Marking points per face (distance from the foot end ; distance across the face, from its lower edge as drawn):
+  Face 1 – bearing face (lattis, on the pyramid face) (width 80 mm)
+    outline: (2239.4 ; 80.0)  (240.8 ; 80.0)  (214.0 ; 0.0)  (2212.7 ; 0.0)
+  Face 2 – far side (width 80 mm)
+    outline: (2025.4 ; 80.0)  (26.7 ; 80.0)  (240.8 ; 0.0)  (2239.4 ; 0.0)
+  Face 3 – outer face (width 80 mm)
+    outline: (26.7 ; 0.0)  (2025.4 ; 0.0)  (1998.7 ; 80.0)  (1151.9 ; 80.0)  (1129.1 ; 25.7)  (1032.7 ; 25.7)  (1055.6 ; 80.0)  (0.0 ; 80.0)
+    notch:   (1140.6 ; 52.9)  (1151.9 ; 80.0)  (1055.6 ; 80.0)  (1032.7 ; 25.7)  (1129.1 ; 25.7)
+  Face 4 – hip-edge side (arête) (width 80 mm)
+    outline: (2212.7 ; 80.0)  (214.0 ; 80.0)  (0.0 ; 0.0)  (1055.6 ; 0.0)  (1090.9 ; 67.6)  (1187.3 ; 67.6)  (1151.9 ; 0.0)  (1998.7 ; 0.0)
+    notch:   (1172.9 ; 40.0)  (1187.3 ; 67.6)  (1090.9 ; 67.6)  (1055.6 ; 0.0)  (1151.9 ; 0.0)
+
+LEG TYPE B — quantity 2 (legs 2, 4)
+Section 80 × 80 mm, square-edged (dévers de pas)
+Finished length 2303.7 mm — stock to cut ≥ 2344 mm
+Estimated weight 14.2 kg each (steel tube, wall 3 mm, 7850 kg/m³)
+Hip edge inclination from vertical 69.7°
+Dihedral angle (angle de corroyage) 128.8°
+Notches: 1 (from leg 1) — max depth 54.3 mm
+
+Angles of the cut lines on each face (0° = square across the face, 90° = along the leg):
+                         F1      F2      F3      F4
+Foot & top cuts (level: coupe au sol / coupe de niveau)
+                         61.9°   62.7°   61.9°   62.7°   saw: miter 61.9°, bevel 42.4°
+Notch for leg 1: against its face 1
+                          –       –      90.0°   90.0°
+Notch for leg 1: against its face 2
+                          –       –      39.8°   46.0°
+Notch for leg 1: against its face 4
+                          –       –      39.8°   46.0°
+
+Steel: the lines are on the outside of each wall; cut through the wall along them.
+The notch faces seat on the crossing leg: tack all legs in place, then weld.
+Saw settings assume the leg lying on face 1 with face 4 against the fence.
+Mark the hip-edge arris (between faces 1 and 4) first, then transfer all
+points from the foot end (rembarrement) and join them face to face.
+
+Marking points per face (distance from the foot end ; distance across the face, from its lower edge as drawn):
+  Face 1 – bearing face (lattis, on the pyramid face) (width 80 mm)
+    outline: (155.0 ; 0.0)  (2153.6 ; 0.0)  (2303.7 ; 80.0)  (305.0 ; 80.0)
+  Face 2 – far side (width 80 mm)
+    outline: (2148.7 ; 80.0)  (150.0 ; 80.0)  (305.0 ; 0.0)  (2303.7 ; 0.0)
+  Face 3 – outer face (width 80 mm)
+    outline: (150.0 ; 0.0)  (2148.7 ; 0.0)  (1998.7 ; 80.0)  (1210.1 ; 80.0)  (1255.4 ; 25.7)  (1122.3 ; 25.7)  (1077.0 ; 80.0)  (0.0 ; 80.0)
+    notch:   (1210.1 ; 80.0)  (1077.0 ; 80.0)  (1122.3 ; 25.7)  (1255.4 ; 25.7)
+  Face 4 – hip-edge side (arête) (width 80 mm)
+    outline: (2153.6 ; 80.0)  (155.0 ; 80.0)  (0.0 ; 0.0)  (1077.0 ; 0.0)  (1007.1 ; 67.6)  (1140.1 ; 67.6)  (1210.1 ; 0.0)  (1998.7 ; 0.0)
+    notch:   (1201.5 ; 8.3)  (1140.1 ; 67.6)  (1007.1 ; 67.6)  (1077.0 ; 0.0)  (1210.1 ; 0.0)
+
+Method: each leg lies with face 1 on a face of a virtual pyramid (as many sides as legs), its reference
+arris on the pyramid hip edge (arête). The legs cross at the apex (the knot); every notch is the exact
+volume of the neighbouring leg passing through it, so the knot closes without any visible gap.

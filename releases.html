@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Releases and changelog: Trestle Designer</title>
+  <meta name="description" content="Release information and development notes for Trestle Designer, including changes to drawings, exports and saved designs.">
+  <meta name="theme-color" content="#0C2340">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="./"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="example.html">Table SAM</a>
+      <a href="releases.html" aria-current="page">Releases</a>
+      <a href="./#get">Get it</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose release-notes" aria-labelledby="title">
+      <h1 id="title">Releases</h1>
+      <p class="lead">What has changed in Trestle Designer.</p>
+      <h2>Current beta</h2>
+      <p>The app is in development, with beta access through TestFlight. See the <a href="./#get">current version and build</a> and how to request access.</p>
+      <p>The entries below are development notes, not a list of released builds. Their dates record when the changes were made; they do not confirm availability in your installed beta. Check TestFlight for the notes that accompany your build.</p>
+
+      <h2>Development notes</h2>
+      <article aria-labelledby="notes-2026-11-28">
+        <h3 id="notes-2026-11-28"><time datetime="2026-11-28">28 November 2026</time></h3>
+        <ul>
+          <li>New app icon, with dark and tinted appearances.</li>
+          <li>More complete drawing outlines near the ends of hidden edges, where short visible stretches could previously be missed.</li>
+        </ul>
+      </article>
+      <article aria-labelledby="notes-2026-11-27">
+        <h3 id="notes-2026-11-27"><time datetime="2026-11-27">27 November 2026</time></h3>
+        <ul>
+          <li>Leg drawings distinguish notches from end waste more accurately, including where a notch meets an end cut. Small unwanted strips of waste along notch edges were removed.</li>
+          <li>Exports, copied views and saved design summaries use the current dimensions, avoiding an outdated model while a change is being calculated.</li>
+          <li>Saving a new design avoids replacing an existing file with the same name. Moving the designs folder also copies designs that still need to download from iCloud Drive.</li>
+          <li>Design files from a newer file format are rejected rather than opened and saved with information missing.</li>
+          <li>STL exports for 3D printing offer a scale choice and lay the legs flat with their notches facing up.</li>
+        </ul>
+      </article>
+
+      <h2>Report a problem</h2>
+      <p>Include the version and build from About, what you expected, and a copy of the design if it helps reproduce the problem. <a href="support.html">Support</a> explains how to send a report and answers common printing and export questions.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>
