@@ -204,6 +204,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 
 /* prose pages (support, privacy) */
 .prose { max-width: 46rem; }
+.prose h1 { margin-bottom: 2rem; }
 .prose h2 { margin-top: 2.5rem; }
 .prose h3 { margin-top: 2rem; font-size: 1.25rem; }
 .prose ul { padding-left: 1.2rem; max-width: var(--measure); }
