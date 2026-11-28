@@ -67,14 +67,16 @@ metadata before publishing.
 With the generator in the app checkout, run:
 
 ```sh
-dotnet run eng/site-dining-table.cs -- /tmp/dining-table /path/to/website/downloads/dining-table/dining-table.trestle
+dotnet run -p:ReleaseBuild=true eng/site-dining-table.cs -- /tmp/dining-table
 ```
 
-Copy the generated SVGs and WebP to `img/dining-table/`, and the design, DXF, PDF, STL, text and ZIP files to
-`downloads/dining-table/`. The example's data is independent of the five-leg home page and its release updater.
+It reads `examples/dining-table.trestle` in the app repository; `-p:ReleaseBuild=true` keeps the sheets' title blocks
+at the released version instead of a development build stamp. Copy the generated SVGs and WebP to `img/dining-table/`,
+and the files listed under `downloads` in the generated `dining-table-facts.json` to `downloads/dining-table/`
+(remove any others). The example's data is independent of the five-leg home page and its release updater.
 
-The `.trestle`, drawings and base models describe the base, not the tabletop or its attachment. Separate complete-table
-DXF and STL visualizations add plain plate and plank boxes. All 3D models represent solid leg envelopes rather than hollow tube
+The `.trestle`, drawings and base models describe the base, not the tabletop or its attachment. A separate complete-table
+STL visualization adds plain plate and plank boxes. All 3D models represent solid leg envelopes rather than hollow tube
 walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
 The command also renders the knot close-up with the app's Metal renderer (`eng/render-3d`, macOS only), viewed from
 above with the tabletop omitted.
