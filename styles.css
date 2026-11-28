@@ -78,13 +78,29 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 }
 
 .masthead {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  display: flex; align-items: baseline; gap: 1rem 1.5rem; flex-wrap: wrap;
   padding: 1rem var(--gutter);
   border-bottom: 1px solid var(--rule);
 }
-.brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: baseline; gap: .55rem; }
-.brand img { width: 1.6rem; height: 1.6rem; align-self: center; }
+.brand { --icon: 1.6rem; font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: baseline; gap: .5rem; }
+.brand img { width: var(--icon); height: var(--icon); align-self: center; }
+/* the icon hangs in the margin so the name lines up with the headings; it shrinks to keep clear of the frame */
+@media (min-width: 800px) {
+  .brand { --icon: clamp(1.1rem, calc(var(--gutter) - 1.1rem), 1.6rem); margin-left: calc(-1 * (var(--icon) + .5rem)); }
+}
 .masthead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.masthead nav:not(.language) { margin-left: auto; }   /* the menu ends at the content's right edge */
+/* wide: the language is a small row above the menu */
+@media (min-width: 960px) {
+  .masthead .language { order: -1; flex-basis: 100%; justify-content: flex-end; margin: -.4rem 0 -.6rem; }
+}
+/* narrow: the language beside the name, the menu on its own rows below */
+@media (max-width: 959px) {
+  .masthead { row-gap: 0; padding-bottom: .25rem; }
+  .masthead nav a { display: inline-flex; align-items: center; min-height: 44px; }   /* touch targets */
+  .masthead .language { order: 1; margin-left: auto; }
+  .masthead nav:not(.language) { order: 2; flex-basis: 100%; margin-left: 0; gap: 0 1.25rem; }
+}
 .masthead .language { gap: .75rem; font-size: var(--t-small); }
 .masthead nav a { color: var(--ink-2); text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); text-decoration: underline; }
@@ -238,6 +254,7 @@ footer a { color: var(--ink-2); }
 .fabrication-note { border-left: 3px solid var(--notch); padding: .25rem 0 .25rem 1.5rem; margin-top: 3rem; }
 .fabrication-note p { max-width: 60em; color: var(--ink-2); }
 .fabrication-note p:last-child { margin-bottom: 0; }
+.fabrication-note h2 { margin-top: 0; }
 .download-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem var(--gutter); margin-top: 2.5rem; }
 .download-list article { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
 .download-list p { color: var(--ink-2); }
@@ -291,4 +308,31 @@ footer a { color: var(--ink-2); }
   .js .explode .copy { position: static; }
   .js .scrub { height: 170vh; }
   .js .stage { top: 15vh; }
+}
+
+/* features: the choices of a design, each with small drawings of its variants */
+.choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 3rem var(--gutter); margin-top: 2.5rem; }
+.choice { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
+.choice .variants { display: flex; gap: 1rem; align-items: flex-start; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; margin-bottom: 1.25rem; }
+.choice .variants figure { margin: 0; flex: 1 1 0; min-width: 0; }
+.choice .variants img { display: block; width: 100%; height: auto; }
+.choice .variants figcaption { text-align: center; font-size: .9rem; margin-top: .5rem; }
+.choice .values { font-family: var(--draft); color: var(--dimension); font-size: 1rem; margin-bottom: .5rem; }
+.choice p:not(.values) { color: var(--ink-2); }
+.choices.settings { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 2rem var(--gutter); }
+
+/* devices: Mac, iPad (landscape) and iPhone (portrait) side by side at the same height (grow ∝ aspect ratio) */
+.devices { display: flex; gap: 1.5rem; align-items: flex-start; margin: 2rem 0; }
+.devices figure { margin: 0; min-width: 0; flex: 176 1 12px; }   /* 12px: the print frame's padding */
+.devices .ipad { flex-grow: 133; }
+.devices .iphone { flex-grow: 46; }
+.devices .ipad .print { border-radius: 12px; }
+.devices .ipad .print img { border-radius: 7px; }
+.devices .iphone .print { border-radius: 18px; }
+.devices .iphone .print img { border-radius: 13px; }
+.devices figcaption { font-size: .9rem; }
+@media (max-width: 860px) {
+  .devices { flex-wrap: wrap; justify-content: center; }
+  .devices .mac, .devices .ipad { flex-basis: 100%; }
+  .devices .iphone { flex: 0 1 14rem; }
 }

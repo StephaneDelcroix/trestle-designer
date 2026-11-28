@@ -32,6 +32,14 @@ cp /tmp/site-art/leg-a.svg img/                         # leg development (templ
 cp /tmp/site-art/explode-*.svg img/explode/             # 24 frames, smoothstep from assembled to apart (ExplodeOffsets 2.0)
 ```
 
+**Features drawings** (`img/features/`: one small drawing per design choice on the features page, from the app's
+default sawhorse, no app needed). In the app repository:
+
+```sh
+dotnet run eng/site-features.cs -- /tmp/site-features
+cp /tmp/site-features/*.svg img/features/
+```
+
 **Screenshots** (Blueprint *light*, Wood, Model / Assembly / Cutting List tabs, window 1326 × 753 pt, WebP 1600 px q82).
 With the Debug Mac app running, in the app repository:
 
