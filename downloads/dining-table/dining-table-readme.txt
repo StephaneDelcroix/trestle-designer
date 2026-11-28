@@ -1,4 +1,4 @@
-Table SAM / dining table
+Dining table
 
 The drawings, CAD files, templates and STL downloads describe the STEEL BASE ONLY,
 except the two files named "complete-table-visualization" (see below).
@@ -7,9 +7,9 @@ underside at 695 mm and top at 735 mm. This is a dimensional visualization,
 not a photograph or a fabrication detail for the tabletop attachment.
 
 Complete-table visualization solids (separate from the base-only exports):
-  table-sam-complete-table-visualization.stl     (millimetres, full size)
-  table-sam-complete-table-visualization-3d.dxf  (millimetres, 3D faces)
-These contain the same base solids as table-sam.stl / table-sam-3d.dxf plus a
+  dining-table-complete-table-visualization.stl     (millimetres, full size)
+  dining-table-complete-table-visualization-3d.dxf  (millimetres, 3D faces)
+These contain the same base solids as dining-table.stl / dining-table-3d.dxf plus a
 plain 2400 x 1050 x 40 mm box for the oak top (layer TABLETOP_OAK_VISUALIZATION
 in the DXF), centered over the base, from 695 mm to 735 mm. They are for
 visualization only: no hollow tube cavities, welds, tabletop attachment,
@@ -29,8 +29,8 @@ DXF: AutoCAD R2010, millimetres, drawings at model scale (1:1).
 PDF plans: A3, fit-to-page scale printed on each sheet.
 Templates: A4 tiles, 1:1, no printer calibration applied. Print at 100%, not
 fit-to-page, and measure the 100 mm check bar before transferring any marks.
-STL: The full-size assembled base (table-sam.stl) and complete-table
-visualization (table-sam-complete-table-visualization.stl) are in millimetres.
+STL: The full-size assembled base (dining-table.stl) and complete-table
+visualization (dining-table-complete-table-visualization.stl) are in millimetres.
 These visualization meshes have separate, unjoined shells; neither is a
 watertight single solid or ready to print as one piece.
 The separate 1:10 leg A and B STLs have no boundary or non-manifold edges

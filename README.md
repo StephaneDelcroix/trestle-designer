@@ -46,24 +46,26 @@ design (Undo), theme, appearance and material back.
 Its complete-table rendition adds a centred
 2400 × 1050 × 40 mm oak top and black paint. The resulting table is 735 mm high.
 
-The repeatable generator belongs in the **private app repository** (`eng/site-table-sam.cs`); no app source belongs
-here. Generated imagery goes in `img/table-sam/`, and public design, CAD, PDF, STL and cutting-list files go in
-`downloads/table-sam/`. The ZIP contains the same downloadable workshop package. Regenerate all of them together
+The repeatable generator belongs in the **private app repository** (`eng/site-dining-table.cs`); no app source belongs
+here. Generated imagery goes in `img/dining-table/`, and public design, CAD, PDF, STL and cutting-list files go in
+`downloads/dining-table/`. The ZIP contains the same downloadable workshop package. Regenerate all of them together
 when the example changes; do not edit drawings, dimensions or export files by hand. Check the output for private
 metadata before publishing.
 
 With the generator in the app checkout, run:
 
 ```sh
-dotnet run eng/site-table-sam.cs -- /tmp/table-sam /path/to/website/downloads/table-sam/table-sam.trestle
+dotnet run eng/site-dining-table.cs -- /tmp/dining-table /path/to/website/downloads/dining-table/dining-table.trestle
 ```
 
-Copy the generated SVGs and WebP to `img/table-sam/`, and the design, DXF, PDF, STL, text and ZIP files to
-`downloads/table-sam/`. The example's data is independent of the five-leg home page and its release updater.
+Copy the generated SVGs and WebP to `img/dining-table/`, and the design, DXF, PDF, STL, text and ZIP files to
+`downloads/dining-table/`. The example's data is independent of the five-leg home page and its release updater.
 
 The `.trestle`, drawings and base models describe the base, not the tabletop or its attachment. Separate complete-table
 DXF and STL visualizations add a plain board. All 3D models represent solid leg envelopes rather than hollow tube
 walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
+The knot close-up is rendered separately from the base STL, viewed from above with the tabletop omitted; the command
+above does not regenerate it.
 Opening the `.trestle` file keeps the app's current material setting; select steel, a 3 mm wall and black to match.
 The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
 example.
