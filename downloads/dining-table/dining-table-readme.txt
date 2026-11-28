@@ -15,7 +15,7 @@ in the DXF), centered over the base, from 695 mm to 735 mm. They are for
 visualization only: no hollow tube cavities, welds, tabletop attachment,
 wood grain, board joints or edge profiles.
 
-Base: four 80 x 80 x 3 mm square steel tubes, black painted finish (#202020).
+Base: four 70 x 70 x 3 mm square steel tubes, black painted finish (#202020).
 Two leg types, two pieces each. The saved design parameters are unchanged.
 The steel weight is the app's hollow-section estimate, excluding welds,
 paint, fasteners and oak. The exported meshes describe solid outer geometry:
