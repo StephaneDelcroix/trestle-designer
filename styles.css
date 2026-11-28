@@ -82,8 +82,8 @@ p { margin: 0 0 1em; max-width: var(--measure); }
   padding: 1rem var(--gutter);
   border-bottom: 1px solid var(--rule);
 }
-.brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: .55rem; }
-.brand img { width: 1.6rem; height: 1.6rem; }
+.brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: baseline; gap: .55rem; }
+.brand img { width: 1.6rem; height: 1.6rem; align-self: center; }
 .masthead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .masthead .language { gap: .75rem; font-size: var(--t-small); }
 .masthead nav a { color: var(--ink-2); text-decoration: none; }
@@ -135,7 +135,7 @@ section:last-of-type { border-bottom: 0; }
   line-height: 1.25;
   border-collapse: collapse;
 }
-.titleblock th, .titleblock td { border: 1px solid var(--rule); padding: .4rem .6rem; text-align: left; vertical-align: top; font-weight: 400; }
+.titleblock th, .titleblock td { border: 1px solid var(--rule); padding: .4rem .6rem; text-align: left; vertical-align: baseline; font-weight: 400; }
 .titleblock th { color: var(--ink-2); font-size: .75rem; width: 34%; }
 .titleblock .name td { font-size: 1.35rem; }
 .titleblock caption { caption-side: bottom; text-align: left; font-family: var(--text); font-size: var(--t-small); color: var(--ink-2); padding-top: .5rem; }
@@ -245,6 +245,11 @@ footer a { color: var(--ink-2); }
 .download-list li { margin-bottom: .5rem; }
 .download-list a { overflow-wrap: anywhere; }
 .download-readme { margin-top: 1.5rem; }
+/* photos of the real build: a 16:9 and a 9:16 photo side by side at the same height */
+.progress-photos { margin-top: 2rem; max-width: 64rem; }
+.progress-photos > div { display: grid; grid-template-columns: minmax(0, 256fr) minmax(0, 81fr); gap: 6px; }
+.progress-photos a { display: block; }
+.progress-photos figcaption { color: var(--night); padding: .5rem .75rem 0; }
 
 /* ------------------------------------------------------------------ narrow screens */
 
@@ -259,6 +264,8 @@ footer a { color: var(--ink-2); }
   .project-render { order: 2; margin-top: 2rem; }
   .project-specs { order: 3; margin-top: 2rem; }
   .download-list { grid-template-columns: 1fr; }
+  .progress-photos > div { grid-template-columns: 1fr; }
+  .progress-photos a + a { max-width: 24rem; }
   .output:nth-child(even) .text { order: 0; }
   .steps { grid-template-columns: 1fr; }
   .sheet { margin: .75rem; outline-offset: 3px; }

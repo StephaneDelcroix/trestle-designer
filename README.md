@@ -20,7 +20,7 @@ language, and version. It also fills every locale's releases page, then commits 
 updater to fill the homepages rather than editing their generated content by hand.
 
 The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
-696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm dévers, pinwheel notches, 1019 mm legs** (the "Long" preset,
+696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm square-edged, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and rerun the updater. It also copies that design to
 `downloads/five-leg-trestle.trestle`, which the home page and the features page offer as a download.
 
@@ -44,7 +44,7 @@ design (Undo), theme, appearance and material back.
 
 ## Dining table example
 
-`example.html` uses the owner's saved dining table geometry, not a preset. The base is four 80 × 80 × 3 mm steel tubes,
+`example.html` uses the owner's saved dining table geometry, not a preset. The base is four 70 × 70 × 3 mm steel tubes,
 695 mm high with an overall footprint of approximately 2200 × 850 mm, two leg types and a knot at 347.5 mm.
 Its complete-table rendition adds a centred
 2400 × 1050 × 40 mm oak top and black paint. The resulting table is 735 mm high.
@@ -69,8 +69,10 @@ DXF and STL visualizations add a plain board. All 3D models represent solid leg 
 walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
 The knot close-up is rendered separately from the base STL, viewed from above with the tabletop omitted; the command
 above does not regenerate it.
+The "Work in progress" photos (`img/dining-table/timber-*.webp`) are the owner's photos, not generated: resize them to
+WebP with `cwebp -metadata none` and check that no EXIF, GPS or XMP data remains.
 Opening the `.trestle` file keeps the app's current material setting; select steel, a 3 mm wall and black to match.
-The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
+The app warns about this design's deep notch and 70.2° inclination from vertical; keep those warnings alongside the
 example.
 
 ## Releases
