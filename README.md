@@ -70,6 +70,6 @@ example.
 
 ## Releases
 
-`releases.html` links to the current beta and distinguishes dated development notes from confirmed releases. Update
-its user-visible changes when a version ships; do not infer a release date from a source commit or publish internal
-deployment details.
+`releases.html` lists shipped versions only, newest first; 0.3.0 has a placeholder until its release notes are
+written in the app repository. Add each version's user-visible changes when it ships; do not infer a release date
+from a source commit or publish internal deployment details.

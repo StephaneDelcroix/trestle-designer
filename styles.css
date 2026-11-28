@@ -213,7 +213,6 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .prose dt { font-weight: 600; margin-top: 1.25rem; }
 .prose dd { margin: .25rem 0 0; color: var(--ink-2); max-width: var(--measure); }
 .release-notes article { border-top: 1px solid var(--rule); margin-top: 2rem; }
-.release-notes time { color: var(--dimension); }
 
 footer {
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
