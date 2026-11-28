@@ -18,7 +18,8 @@ version, then commits and pushes. `publish-testflight.sh` runs it after each upl
 The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm dévers, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and redo both steps, then update the title block in `index.html` with the values
-`site-art.cs` prints.
+`site-art.cs` prints. The updater also copies that design to `downloads/five-leg-trestle.trestle`, which the home page
+and the features page offer as a download.
 
 **Drawings** (Blueprint dark drawing palette, from the model, no app needed). In the app repository:
 
