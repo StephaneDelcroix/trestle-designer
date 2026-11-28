@@ -3,7 +3,7 @@
 This repository (`StephaneDelcroix/trestle-designer`, **public**) is the website of the Trestle Designer app:
 https://stephanedelcroix.github.io/trestle-designer/, served by GitHub Pages from `main` (live about a minute after a
 push). Its issues are the app's public support channel and beta-invite requests. The app's source is in the private
-repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/BuenosAiresTrestle`), whose
+repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-designer`), whose
 `.github/copilot-instructions.md` describes the whole project; read it for anything about the app.
 
 ## Rules
