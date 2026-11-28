@@ -254,6 +254,7 @@ footer a { color: var(--ink-2); }
 .fabrication-note { border-left: 3px solid var(--notch); padding: .25rem 0 .25rem 1.5rem; margin-top: 3rem; }
 .fabrication-note p { max-width: 60em; color: var(--ink-2); }
 .fabrication-note p:last-child { margin-bottom: 0; }
+.fabrication-note h2 { margin-top: 0; }
 .download-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem var(--gutter); margin-top: 2.5rem; }
 .download-list article { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
 .download-list p { color: var(--ink-2); }
@@ -308,3 +309,14 @@ footer a { color: var(--ink-2); }
   .js .scrub { height: 170vh; }
   .js .stage { top: 15vh; }
 }
+
+/* features: the choices of a design, each with small drawings of its variants */
+.choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 26rem), 1fr)); gap: 3rem var(--gutter); margin-top: 2.5rem; }
+.choice { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
+.choice .variants { display: flex; gap: 1rem; align-items: flex-end; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; margin-bottom: 1.25rem; }
+.choice .variants figure { margin: 0; flex: 1 1 0; min-width: 0; }
+.choice .variants img { display: block; width: 100%; height: auto; }
+.choice .variants figcaption { text-align: center; font-size: .9rem; margin-top: .5rem; }
+.choice .values { font-family: var(--draft); color: var(--dimension); font-size: 1rem; margin-bottom: .5rem; }
+.choice p:not(.values) { color: var(--ink-2); }
+.choices.settings { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 2rem var(--gutter); }
