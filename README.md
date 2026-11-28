@@ -3,7 +3,8 @@
 Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
 - `index.html`, `features.html`, `example.html` (dining table), `releases.html`, `support.html`, `privacy.html`,
-  `styles.css`, `site.js` (the scroll-driven explode) — no build step.
+  their French versions in `fr/`, `styles.css`, `site.js` (the scroll-driven explode) — no build step.
+- Keep each English page paired with its French page, and update the copy and language links in both locales together.
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
@@ -12,14 +13,16 @@ Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/
 ## Regenerating the pictures
 
 **For every new version of the app**, from the app repository with the Debug Mac app running:
-`./eng/update-website.sh "0.3.0 (52)"`. It does everything below, fills the title block (`data-fact` cells) and the
-version, then commits and pushes. `publish-testflight.sh` runs it after each upload. The steps, by hand:
+`./eng/update-website.sh "0.3.0 (52)"`. It regenerates the pictures and fills every locale's homepage
+(`index.html` and `fr/index.html`): the inlined hero drawing, title-block facts (`data-fact` cells) in each page's
+language, and version. It also fills every locale's releases page, then commits and pushes.
+`publish-testflight.sh` runs it after each upload. The individual picture-generation steps are below; use the
+updater to fill the homepages rather than editing their generated content by hand.
 
 The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm dévers, pinwheel notches, 1019 mm legs** (the "Long" preset,
-edited). Change the design there and redo both steps, then update the title block in `index.html` with the values
-`site-art.cs` prints. The updater also copies that design to `downloads/five-leg-trestle.trestle`, which the home page
-and the features page offer as a download.
+edited). Change the design there and rerun the updater. It also copies that design to
+`downloads/five-leg-trestle.trestle`, which the home page and the features page offer as a download.
 
 **Drawings** (Blueprint dark drawing palette, from the model, no app needed). In the app repository:
 
@@ -27,7 +30,6 @@ and the features page offer as a download.
 dotnet run eng/site-art.cs -- /tmp/site-art            # optional 2nd argument: another .trestle file
 cp /tmp/site-art/leg-a.svg img/                         # leg development (template)
 cp /tmp/site-art/explode-*.svg img/explode/             # 24 frames, smoothstep from assembled to apart (ExplodeOffsets 2.0)
-python3 tools/inline_hero.py /tmp/site-art/iso.svg      # hero: iso view with hidden lines, inlined for the draw-in
 ```
 
 **Screenshots** (Blueprint *light*, Wood, Model / Assembly / Cutting List tabs, window 1326 × 753 pt, WebP 1600 px q82).
@@ -74,7 +76,8 @@ example.
 ## Releases
 
 Release notes come from `RELEASES.md` and `RELEASES.fr.md` in the app repository. Its `eng/update-website.sh` fills
-the region between `<!-- release-notes -->` and `<!-- /release-notes -->`, choosing the language from the page's
+both `releases.html` and `fr/releases.html` between `<!-- release-notes -->` and `<!-- /release-notes -->`,
+choosing the language from the page's
 `<html lang>` attribute. Do not edit that region by hand; keep site-specific content outside the markers.
 The region is empty until the updater fills it. Do not infer a release date from a source
 commit or publish internal deployment details.
