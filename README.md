@@ -2,7 +2,7 @@
 
 Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
-- `index.html`, `features.html`, `example.html` (Table SAM), `releases.html`, `support.html`, `privacy.html`,
+- `index.html`, `features.html`, `example.html` (dining table), `releases.html`, `support.html`, `privacy.html`,
   `styles.css`, `site.js` (the scroll-driven explode) — no build step.
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
@@ -39,9 +39,9 @@ With the Debug Mac app running, in the app repository:
 It opens the design as "Five-leg trestle", switches the theme and material, captures the three tabs, then puts your
 design (Undo), theme, appearance and material back.
 
-## Table SAM example
+## Dining table example
 
-`example.html` uses the owner's saved Table SAM geometry, not a preset. The base is four 80 × 80 × 3 mm steel tubes,
+`example.html` uses the owner's saved dining table geometry, not a preset. The base is four 80 × 80 × 3 mm steel tubes,
 695 mm high with an overall footprint of approximately 2200 × 850 mm, two leg types and a knot at 347.5 mm.
 Its complete-table rendition adds a centred
 2400 × 1050 × 40 mm oak top and black paint. The resulting table is 735 mm high.
