@@ -78,13 +78,29 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 }
 
 .masthead {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  display: flex; align-items: baseline; gap: 1rem 1.5rem; flex-wrap: wrap;
   padding: 1rem var(--gutter);
   border-bottom: 1px solid var(--rule);
 }
-.brand { font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: baseline; gap: .55rem; }
-.brand img { width: 1.6rem; height: 1.6rem; align-self: center; }
+.brand { --icon: 1.6rem; font-family: var(--draft); font-size: 1.35rem; color: var(--ink); text-decoration: none; display: inline-flex; align-items: baseline; gap: .5rem; }
+.brand img { width: var(--icon); height: var(--icon); align-self: center; }
+/* the icon hangs in the margin so the name lines up with the headings; it shrinks to keep clear of the frame */
+@media (min-width: 800px) {
+  .brand { --icon: clamp(1.1rem, calc(var(--gutter) - 1.1rem), 1.6rem); margin-left: calc(-1 * (var(--icon) + .5rem)); }
+}
 .masthead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.masthead nav:not(.language) { margin-left: auto; }   /* the menu ends at the content's right edge */
+/* wide: the language is a small row above the menu */
+@media (min-width: 960px) {
+  .masthead .language { order: -1; flex-basis: 100%; justify-content: flex-end; margin: -.4rem 0 -.6rem; }
+}
+/* narrow: the language beside the name, the menu on its own rows below */
+@media (max-width: 959px) {
+  .masthead { row-gap: 0; padding-bottom: .25rem; }
+  .masthead nav a { display: inline-flex; align-items: center; min-height: 44px; }   /* touch targets */
+  .masthead .language { order: 1; margin-left: auto; }
+  .masthead nav:not(.language) { order: 2; flex-basis: 100%; margin-left: 0; gap: 0 1.25rem; }
+}
 .masthead .language { gap: .75rem; font-size: var(--t-small); }
 .masthead nav a { color: var(--ink-2); text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); text-decoration: underline; }
