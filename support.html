@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support: Trestle Designer</title>
-  <meta name="description" content="Help with Trestle Designer: printing templates at full size, choosing the leg section, exports, and how to reach us.">
+  <meta name="description" content="Help with Trestle Designer: how to report a problem, checking plans before you cut, printing templates at full size, notch warnings and CAD files.">
   <meta name="theme-color" content="#0C2340">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="fr_FR">
@@ -27,16 +27,16 @@
     <nav aria-label="Main">
       <a href="features.html">Features</a>
       <a href="example.html">Example</a>
-      <a href="releases.html">Releases</a>
-      <a href="./#get">Get it</a>
       <a href="support.html" aria-current="page">Support</a>
+      <a href="./#get">Get the beta</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="prose" aria-labelledby="title">
       <h1 id="title">Support</h1>
-      <p class="lead">Something wrong with a plan, an export or the app? <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">Open an issue</a> with the design file attached (File, Save a Copy) and what you expected. We read every one.</p>
+      <p class="lead">Something wrong with a plan, an export or the app? <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">Open an issue</a>. We read every one.</p>
+      <p>Say what you expected, give the version and build shown in About, and attach a copy of the design if it helps reproduce the problem (File, Save a Copy).</p>
 
       <aside class="fabrication-note" id="check" aria-labelledby="check-title">
         <h2 id="check-title">Check before you cut</h2>
@@ -46,34 +46,26 @@
 
       <h2>Common questions</h2>
       <dl>
-        <dt>The printed template doesn't match the stock.</dt>
+        <dt id="print">The printed template doesn't match the stock.</dt>
         <dd>Print the leg templates at 100&nbsp;% or "actual size", never "fit to page". Each page has a 100&nbsp;mm check bar: measure it before you cut. Choose the paper (A4 or Letter) in Settings, Paper.</dd>
-
-        <dt>Square or planed legs?</dt>
-        <dd>Square legs keep your stock as you bought it, square-edged, whether its section is square or rectangular: the notches do the work. Planed legs are first planed to the angle of the pyramid faces, for a cleaner knot with shallower notches.</dd>
 
         <dt>The app warns that a notch weakens a leg.</dt>
         <dd>A notch deeper than half the leg leaves too little wood. Use a wider section, a lower knot, or planed legs.</dd>
 
         <dt>Which file do I give my CAD software or CNC?</dt>
-        <dd>The DXF files: the assembly plan, one file per leg type, and the 3D model. Layers are named and coloured; you can change both in Settings, Line styles.</dd>
+        <dd>The DXF exports, listed under <a href="./#outputs">everything you need to cut it</a>. Their layers are named and coloured; you can change both in Settings, Line styles.</dd>
 
-        <dt>How do I 3D-print a scale model?</dt>
-        <dd>Export "Legs for 3D Printing" and type the scale when asked, for example 1:10. Each leg type comes out lying on its bearing face with the notches up.</dd>
-
-        <dt>Can I use the same designs on my iPhone and my Mac?</dt>
-        <dd>Yes. In Settings, Designs, choose the same folder in iCloud Drive on each device. Your existing designs are copied there.</dd>
       </dl>
 
-      <h2>Your designs</h2>
-      <p>Designs are <code>.trestle</code> files: plain JSON with the parameters, the material used for the summary, and a summary of the result. Opening a design keeps your current material setting. The files open on any device with Trestle Designer, and you can keep them in any folder.</p>
+      <p>How each design choice works is on the <a href="features.html">features</a> page.</p>
     </section>
   </main>
 
   <footer>
     <span>© 2026 Stéphane Delcroix</span>
     <nav aria-label="Footer">
-      <a href="support.html">Support</a>
+      <a href="releases.html">Releases</a>
+      <a href="support.html" aria-current="page">Support</a>
       <a href="privacy.html">Privacy</a>
     </nav>
   </footer>
