@@ -14,7 +14,8 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 
 - **Home** (`index.html`): what the app is (hero, title block, the knot), **everything it gives you** (3D model,
   assembly plan, leg templates, cutting list, and their exports), a teaser for the example, and **Get the beta**
-  (version, requirements, languages, the invite, the one row of Mac, iPad and iPhone screenshots).
+  (version, requirements, languages, where the public TestFlight link goes, the one row of Mac, iPad and iPhone
+  screenshots).
 - **Features**: every design choice with its drawing, presets and settings, and how designs are kept (files,
   designs folder, iCloud Drive, the `.trestle` format).
 - **Example**: the dining table, from its spec table (the only place for its dimensions) to its downloads.
@@ -23,7 +24,14 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 
 Menu: Features, Example, Support, Get the beta. Footer: Releases, Support, Privacy. Each screenshot appears once.
 
-Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
+Support requests: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
+
+## Public TestFlight link
+
+There is no invite form: the beta opens with TestFlight's public link. Until it exists, the **Get the beta** section of
+each homepage (`index.html`, `fr/index.html`) says the link is coming soon. That section is the only place for the link:
+every other page links to it (`./#get`). When the link exists, replace the `beta-soon` paragraph under the
+`<!-- testflight -->` comment in both homepages with the button the comment shows, and update the sentence above it.
 
 ## Regenerating the pictures
 

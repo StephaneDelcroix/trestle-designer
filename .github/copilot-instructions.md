@@ -2,15 +2,14 @@
 
 This repository (`StephaneDelcroix/trestle-designer`, **public**) is the website of the Trestle Designer app:
 https://stephanedelcroix.github.io/trestle-designer/, served by GitHub Pages from `main` (live about a minute after a
-push). Its issues are the app's public support channel and beta-invite requests. The app's source is in the private
+push). Its issues are the app's public support channel. The app's source is in the private
 repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-designer`), whose
 `.github/copilot-instructions.md` describes the whole project; read it for anything about the app.
 
 ## Rules
 
 - **Public repository.** Nothing private goes here: no source code of the app, no signing or team details, device
-  identifiers, internal URLs, or personal data. Beta-invite issues contain emails: after the invite is sent, the owner
-  edits the issue to remove the address and closes it.
+  identifiers, internal URLs, or personal data. Never ask visitors for an email address.
 - **Pictures and facts come from the app, never by hand.** For every new app version, run
   `./eng/update-website.sh "<version> (<build>)"` in the app repository (with the Debug Mac app running);
   `publish-testflight.sh` runs it after each upload. It regenerates and overwrites:
@@ -48,8 +47,8 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 - After pushing: `curl -s -o /dev/null -w "%{http_code}" https://stephanedelcroix.github.io/trestle-designer/` and look
   at the page.
 
-## Beta invites
+## Beta link
 
-`.github/ISSUE_TEMPLATE/beta-invite.yml` (label `beta-invite`): asks for the TestFlight email, warns the issue is public,
-requires an acknowledgement. The "Get the beta" section of `index.html` links to it. Plan: once a build passes beta
-review, replace it with TestFlight's public link (see the app repository's `docs/BACKLOG.md`).
+No invite form: the beta opens with TestFlight's public link, once a build passes beta
+review. Until then the "Get the beta" section of `index.html` and `fr/index.html` says the link is coming soon; that
+section is the only place for the link (other pages link to `./#get`). See the README › Public TestFlight link.
