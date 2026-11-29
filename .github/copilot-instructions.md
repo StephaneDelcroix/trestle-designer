@@ -15,8 +15,9 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
   `publish-testflight.sh` runs it after each upload. It regenerates and overwrites:
   `img/leg-a.svg`, `img/explode/explode-*.svg` (24 frames), the inlined hero drawing, localized `data-fact` cells
   (title block) and version in every locale's homepage (`index.html`, `fr/index.html`), release notes in every
-  locale's releases page (`releases.html`, `fr/releases.html`), `img/model.webp`, `img/assembly.webp`,
-  `img/cuts.webp`, `img/favicon.svg`, `img/apple-touch-icon.png` and `downloads/five-leg-trestle.trestle`. Don't edit
+  locale's releases page (`releases.html`, `fr/releases.html`) with each version's trestle (`img/releases/`,
+  `downloads/releases/`), the Mac, iPhone and iPad screenshots (`img/*.webp`, French ones `img/fr-*.webp`),
+  `img/favicon.svg`, `img/apple-touch-icon.png` and `downloads/five-leg-trestle.trestle`. Don't edit
   those by hand; change the generators in the app repository (`eng/site-art.cs`, `eng/site-screenshots.sh`,
   `eng/app-icon.cs`, `eng/update-website.sh`).
 - When the app changes what it does or looks like, update the text too (features, requirements, support answers), then

@@ -36,7 +36,7 @@ every other page links to it (`./#get`). When the link exists, replace the `beta
 ## Regenerating the pictures
 
 **For every new version of the app**, from the app repository with the Debug Mac app running:
-`./eng/update-website.sh "0.3.0 (52)"`. It regenerates the pictures and fills every locale's homepage
+`./eng/update-website.sh "<version>"` (the version in the release notes, such as `"0.4.0"`). It regenerates the pictures and fills every locale's homepage
 (`index.html` and `fr/index.html`): the inlined hero drawing, title-block facts (`data-fact` cells) in each page's
 language, and version. It also fills every locale's releases page, then commits and pushes.
 `publish-testflight.sh` runs it after each upload. The individual picture-generation steps are below; use the
