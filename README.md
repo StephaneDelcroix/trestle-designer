@@ -70,8 +70,10 @@ With the Debug Mac app running, in the app repository:
 ./eng/site-screenshots.sh ~/Projects/trestle-site/img
 ```
 
-It opens the design as "Five-leg trestle", switches the theme and material, captures the three tabs, then puts your
-design (Undo), theme, appearance and material back.
+It shows the design as "Five-leg trestle" in Blueprint light, captures the three tabs in English, then again in French
+("Tréteau à cinq pieds", `fr-model.webp`, `fr-assembly.webp`, `fr-cuts.webp`), then puts your design, settings and
+window back. `eng/site-screenshots-ios.sh` takes the iPhone and iPad ones the same way on simulators. The French pages
+use the `fr-` screenshots.
 
 ## Dining table example
 
