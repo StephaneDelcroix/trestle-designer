@@ -31,9 +31,8 @@
     <nav aria-label="Main">
       <a href="features.html">Features</a>
       <a href="example.html">Example</a>
-      <a href="releases.html">Releases</a>
-      <a href="#get">Get it</a>
       <a href="support.html">Support</a>
+      <a href="#get">Get the beta</a>
     </nav>
   </header>
 
@@ -68,7 +67,7 @@
         <div class="copy">
           <h2 id="what-title">Legs that cross at a single knot</h2>
           <p>The legs of a Buenos Aires trestle, sometimes called a mikado base, lean on the faces of an imaginary pyramid and all cross at one point, the knot. There, each leg sits in a <span class="notch">notch</span> cut in its neighbour, so the legs interlock.</p>
-          <p class="muted">The catch is the geometry: every leg is cut at compound angles, and the notches are skewed to the faces. Trestle Designer does that geometry for you, for three to twenty-four legs, with square-edged stock or legs planed to the angle.</p>
+          <p class="muted">The catch is the geometry: every leg is cut at compound angles, and the notches are skewed to the faces. Trestle Designer does that geometry for you, for three to twenty-four legs, with square-edged stock or legs planed to the angle. <a href="features.html">See every design choice</a>.</p>
         </div>
         <div class="scrub">
           <figure class="stage" role="img" aria-label="The five legs of the trestle moving apart from the knot, showing the notches in yellow.">
@@ -104,23 +103,24 @@
 
     <section id="outputs" aria-labelledby="outputs-title">
       <h2 id="outputs-title">Everything you need to cut it</h2>
-      <p class="lead">Change any value and the model, the drawings and the cutting list follow.</p>
+      <p class="lead">Change any value and the model, the drawings and the cutting list follow. Export what you need, or everything together.</p>
       <div class="outputs">
         <article class="output">
           <div class="text">
             <h3>3D model</h3>
             <p class="formats">STL, DXF, PNG</p>
-            <p>Turn the trestle around, explode the knot to see each notch, and check it before you touch a saw. Export it for CAD, or as legs laid flat for a 3D printer, at full size or as a scale model.</p>
+            <p>Turn the trestle around, switch to a front, side or top view, and explode the knot to see how the legs meet. Select a leg to find its drawing.</p>
+            <p>Export the model for CAD or as a picture. For a scale model, export Legs for 3D Printing and choose the scale: each leg type lies flat, notches up.</p>
           </div>
           <figure class="print">
-            <img src="img/model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer on a Mac: the 3D model of a five-legged trestle beside its parameters.">
+            <img src="img/ipad-model.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer on an iPad in landscape: the five-leg trestle in 3D beside the inspector.">
           </figure>
         </article>
         <article class="output">
           <div class="text">
             <h3>Assembly plan</h3>
-            <p class="formats">DXF, PDF, A0 to A4, ANSI and Letter</p>
-            <p>Front, side, plan and isometric views with dimensions and the parameter block, ready for your CAD software or the printer.</p>
+            <p class="formats">PDF, DXF</p>
+            <p>Front, side, top and isometric views with dimensions and the design parameters, on a sheet from A0 to A4, Letter, Tabloid or an ANSI size.</p>
           </div>
           <figure class="print">
             <img src="img/assembly.webp" width="1600" height="909" loading="lazy" alt="The assembly sheet: four views of the trestle with dimensions and a parameter block.">
@@ -130,7 +130,8 @@
           <div class="text">
             <h3>Leg templates at 1:1</h3>
             <p class="formats">PDF tiled on A4 or Letter, DXF</p>
-            <p>One sheet per leg type, unfolded so you see all four faces with the floor and top cuts and the notches in place. Print at 100&nbsp;%, tape the pages on the stock and cut along the lines.</p>
+            <p>One plan per leg type: its four faces unfolded, with the marking points measured from the foot, the end cuts and the notches. Print the full-size templates, tape them on the stock and cut along the lines.</p>
+            <p><a href="support.html#check">Check them before you cut</a>.</p>
           </div>
           <figure class="template">
             <img src="img/leg-a.svg" width="1600" height="439" loading="lazy" alt="Development of the leg: its four faces unfolded, with the end cuts and the notches in yellow.">
@@ -141,7 +142,7 @@
           <div class="text">
             <h3>Cutting list</h3>
             <p class="formats">On screen, copied as text</p>
-            <p>Stock to buy, lengths with your allowance, the saw angles for each cut, notch depths and the weight of each leg, in millimetres or inches.</p>
+            <p>The stock to buy, finished and rough lengths with your allowance per end, saw miter and bevel settings, notch depths, the cut-line angles on each face, and the weight of each leg in your material. In millimetres or inches; any warnings appear beside your parameters.</p>
           </div>
           <figure class="print">
             <img src="img/cuts.webp" width="1600" height="909" loading="lazy" alt="The cutting list: number of legs, leg types, stock to buy, weight, and per leg type its length, cut angles and notches.">
@@ -150,19 +151,10 @@
       </div>
     </section>
 
-    <section aria-labelledby="how-title">
-      <h2 id="how-title">From numbers to a standing trestle</h2>
-      <ol class="steps">
-        <li><h3>Enter the size</h3><p>Height, footprint and number of legs, or start from a preset: sawhorse, tripod, table base.</p></li>
-        <li><h3>Choose the wood</h3><p>Section of your stock, how it is cut, and how deep the notches go. The model warns you when a notch weakens a leg.</p></li>
-        <li><h3>Print and cut</h3><p>Print the template of each leg type at 1:1, mark the stock and cut. The legs drop into each other at the knot.</p></li>
-      </ol>
-    </section>
-
     <section class="view" aria-labelledby="example-title">
       <div>
         <h2 id="example-title">A dining table, from design to plans</h2>
-        <p>This dining table pairs a welded black steel base with a 2400 × 1050 × 40 mm oak top. Explore the complete rendition, then download the actual <a href="downloads/dining-table/dining-table.trestle" download>design</a> (.trestle), CAD drawings, PDFs and STL models.</p>
+        <p>A welded black steel base under an oak top, designed with Trestle Designer. See how one design becomes plans, templates and models, then download every file.</p>
         <a class="button" href="example.html">Explore the dining table</a>
       </div>
       <figure class="print">
@@ -173,12 +165,16 @@
     <section id="get" class="get" aria-labelledby="get-title">
       <h2 id="get-title">Get the beta</h2>
       <p class="platforms">iPhone, iPad and Mac</p>
-      <p>Trestle Designer is in beta on TestFlight: version <span data-fact="version">0.3.0 (68)</span>. It needs iOS&nbsp;26, iPadOS&nbsp;26 or macOS&nbsp;26, and works in English and French. The next beta will also run on iOS&nbsp;17 and iPadOS&nbsp;17.</p>
-      <p class="muted">The public TestFlight link opens soon. Until then, <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new?template=beta-invite.yml">ask for an invite</a> with the email address Apple should send it to. The request is a public GitHub issue: your address stays visible there until the invite is sent.</p>
+      <p>Trestle Designer is in beta on TestFlight: <a href="releases.html">version <span data-fact="version">0.3.0 (68)</span></a>. It needs iOS&nbsp;26, iPadOS&nbsp;26 or macOS&nbsp;26, and works in English and French. The next beta will also run on iOS&nbsp;17 and iPadOS&nbsp;17.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/StephaneDelcroix/trestle-designer/issues/new?template=beta-invite.yml">Ask for an invite</a>
+      </div>
+      <p class="muted invite">The public TestFlight link opens soon. Until then, ask for an invite with the email address Apple should send it to. The request is a public GitHub issue: your address stays visible there until the invite is sent.</p>
+      <p>It's one app: your designs open on each device, and the tools adapt to the screen.</p>
       <div class="devices">
-        <figure class="mac"><div class="print"><img src="img/model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer on a Mac: the five-leg trestle in 3D beside the inspector."></div><figcaption>Mac</figcaption></figure>
-        <figure class="ipad"><div class="print"><img src="img/ipad-model.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer on an iPad in landscape: the same trestle in 3D beside the inspector."></div><figcaption>iPad</figcaption></figure>
-        <figure class="iphone"><div class="print"><img src="img/iphone-model.webp" width="750" height="1631" loading="lazy" alt="Trestle Designer on an iPhone in portrait: the same trestle in 3D."></div><figcaption>iPhone</figcaption></figure>
+        <figure class="mac"><div class="print"><img src="img/model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer on a Mac: the five-leg trestle in 3D beside the inspector."></div><figcaption>Mac: the inspector, menus and keyboard shortcuts.</figcaption></figure>
+        <figure class="ipad"><div class="print"><img src="img/ipad-assembly.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer on an iPad in landscape: the sidebar, the assembly drawing and the inspector."></div><figcaption>iPad: a sidebar and the inspector.</figcaption></figure>
+        <figure class="iphone"><div class="print"><img src="img/iphone-parameters.webp" width="750" height="1631" loading="lazy" alt="Trestle Designer on an iPhone in portrait: the parameter sheet over the 3D model."></div><figcaption>iPhone: the parameter sheet.</figcaption></figure>
       </div>
     </section>
   </main>
@@ -186,6 +182,7 @@
   <footer>
     <span>© 2026 Stéphane Delcroix</span>
     <nav aria-label="Footer">
+      <a href="releases.html">Releases</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
     </nav>

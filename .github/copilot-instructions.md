@@ -23,6 +23,7 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 - When the app changes what it does or looks like, update the text too (features, requirements, support answers), then
   look at the live page before calling it done.
 - Every page links to `img/favicon.svg` and `img/apple-touch-icon.png`; keep new pages consistent with the others.
+- Each fact, explanation and screenshot lives on one page (README, "Structure"); link to it rather than repeating it.
 
 ## Design (keep it)
 

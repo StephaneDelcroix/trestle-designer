@@ -8,6 +8,21 @@ Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-de
 - Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
+## Structure
+
+Each page has one job, and each fact lives on one page; other pages link to it instead of repeating it.
+
+- **Home** (`index.html`): what the app is (hero, title block, the knot), **everything it gives you** (3D model,
+  assembly plan, leg templates, cutting list, and their exports), a teaser for the example, and **Get the beta**
+  (version, requirements, languages, the invite, the one row of Mac, iPad and iPhone screenshots).
+- **Features**: every design choice with its drawing, presets and settings, and how designs are kept (files,
+  designs folder, iCloud Drive, the `.trestle` format).
+- **Example**: the dining table, from its spec table (the only place for its dimensions) to its downloads.
+- **Releases**: generated release notes. **Support**: how to report a problem, check before you cut, and the
+  questions that are about something going wrong. **Privacy**.
+
+Menu: Features, Example, Support, Get the beta. Footer: Releases, Support, Privacy. Each screenshot appears once.
+
 Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
 
 ## Regenerating the pictures
@@ -22,7 +37,7 @@ updater to fill the homepages rather than editing their generated content by han
 The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm square-edged, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and rerun the updater. It also copies that design to
-`downloads/five-leg-trestle.trestle`, which the home page and the features page offer as a download.
+`downloads/five-leg-trestle.trestle`, which the home page's title block offers as a download.
 
 **Drawings** (Blueprint dark drawing palette, from the model, no app needed). In the app repository:
 

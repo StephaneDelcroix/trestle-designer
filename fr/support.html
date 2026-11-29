@@ -28,16 +28,16 @@
     <nav aria-label="Navigation principale">
       <a href="fr/features.html">Fonctionnalités</a>
       <a href="fr/example.html">Exemple</a>
-      <a href="fr/releases.html">Versions</a>
-      <a href="fr/#get">Télécharger</a>
       <a href="fr/support.html" aria-current="page">Aide</a>
+      <a href="fr/#get">Obtenir la bêta</a>
     </nav>
   </header>
 
   <main id="main">
     <section class="prose" aria-labelledby="title">
       <h1 id="title">Aide</h1>
-      <p class="lead">Un problème avec un plan, un export ou l'app&nbsp;? <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">Ouvrez une demande</a> en joignant le fichier de conception (Fichier, Enregistrer une copie) et en décrivant le résultat attendu. Nous lisons chaque demande.</p>
+      <p class="lead">Un problème avec un plan, un export ou l'app&nbsp;? <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">Ouvrez une demande</a>. Nous lisons chaque demande.</p>
+      <p>Décrivez le résultat attendu, indiquez la version et le numéro de build affichés dans À propos et, si cela aide à reproduire le problème, joignez une copie de la conception (Fichier, Enregistrer une copie).</p>
 
       <aside class="fabrication-note" id="check" aria-labelledby="check-title">
         <h2 id="check-title">Vérifiez avant de couper</h2>
@@ -47,11 +47,8 @@
 
       <h2>Questions fréquentes</h2>
       <dl>
-        <dt>Le gabarit imprimé ne correspond pas au bois.</dt>
+        <dt id="print">Le gabarit imprimé ne correspond pas au bois.</dt>
         <dd>Imprimez les gabarits des pieds à 100&nbsp;% ou en «&nbsp;taille réelle&nbsp;», jamais en «&nbsp;ajustant à la page&nbsp;». Chaque page comporte une barre de contrôle de 100&nbsp;mm&nbsp;: mesurez-la avant de découper. Choisissez le format de papier (A4 ou Letter) dans Réglages, Papier.</dd>
-
-        <dt>Dévers ou corroyé&nbsp;?</dt>
-        <dd>En dévers, le bois conserve sa section carrée ou rectangulaire d'origine&nbsp;: les entailles assurent l'assemblage. En corroyé, les pieds sont d'abord rabotés selon l'angle des faces de la pyramide, pour obtenir un nœud plus net avec des entailles moins profondes.</dd>
 
         <dt>L'app indique qu'une entaille fragilise un pied.</dt>
         <dd>Une entaille qui dépasse la moitié de la section laisse trop peu de bois. Choisissez une section plus large, abaissez le nœud ou optez pour des pieds corroyés.</dd>
@@ -59,22 +56,17 @@
         <dt>Quels fichiers utiliser avec un logiciel de CAO ou une CNC&nbsp;?</dt>
         <dd>Les fichiers DXF&nbsp;: le plan d'assemblage, un fichier par type de pied et le modèle 3D. Les calques sont nommés et colorés&nbsp;; vous pouvez modifier ces deux éléments dans Réglages, Styles de ligne.</dd>
 
-        <dt>Comment imprimer une maquette à l'échelle en 3D&nbsp;?</dt>
-        <dd>Exportez «&nbsp;Pieds pour impression 3D&nbsp;», puis saisissez l'échelle demandée, par exemple 1:10. Chaque type de pied est posé sur sa face d'appui, avec les entailles vers le haut.</dd>
-
-        <dt>Puis-je utiliser les mêmes conceptions sur mon iPhone et mon Mac&nbsp;?</dt>
-        <dd>Oui. Dans Réglages, Conceptions, choisissez le même dossier iCloud Drive sur chaque appareil. Vos conceptions existantes y seront copiées.</dd>
       </dl>
 
-      <h2>Vos conceptions</h2>
-      <p>Les conceptions sont des fichiers <code>.trestle</code>&nbsp;: du JSON en texte brut contenant les paramètres, le matériau utilisé pour le résumé et un résumé du résultat. L'ouverture d'une conception conserve votre réglage de matériau actuel. Trestle Designer peut ouvrir ces fichiers sur n'importe lequel de vos appareils&nbsp;; vous pouvez les conserver dans le dossier de votre choix.</p>
+      <p>Le fonctionnement de chaque choix de conception est expliqué sur la page <a href="fr/features.html">Fonctionnalités</a>, et le contenu de chaque export dans <a href="fr/#outputs">tout le nécessaire pour tailler les pieds</a>.</p>
     </section>
   </main>
 
   <footer>
     <span>© 2026 Stéphane Delcroix</span>
     <nav aria-label="Pied de page">
-      <a href="fr/support.html">Aide</a>
+      <a href="fr/releases.html">Versions</a>
+      <a href="fr/support.html" aria-current="page">Aide</a>
       <a href="fr/privacy.html">Confidentialité</a>
     </nav>
   </footer>
