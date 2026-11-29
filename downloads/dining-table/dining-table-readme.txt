@@ -39,7 +39,7 @@ with a qualified fabricator. Timber marking instructions in the core workshop
 report describe geometric conventions, not steel fabrication instructions.
 
 Plans: dining-table-plans-A3.pdf, 5 A3 sheets with an ISO frame and title block, as the app
-prints them: the assembly (sheet 1, scale 1:20), then each leg type on its own sheets
+prints them: the assembly (sheet 1, scale 1:10), then each leg type on its own sheets
 (the whole leg with its faces, cut table and steps, then the details). Each sheet
 gives its scales; print at 100%, not fit-to-page.
   dining-table-leg-A-A3.pdf: leg A alone, sheets 2 to 3 of the set
