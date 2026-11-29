@@ -105,7 +105,7 @@ The command also renders the knot close-up with the app's Metal renderer (`eng/r
 above with the tabletop omitted.
 The "Work in progress" photos (`img/dining-table/timber-*.webp`) are the owner's photos, not generated: resize them to
 WebP with `cwebp -metadata none` and check that no EXIF, GPS or XMP data remains.
-Opening the `.trestle` file keeps the app's current material setting; select steel, a 3 mm wall and black to match.
+The `.trestle` file carries its material (black steel tube, 3 mm wall): opening it restores it.
 The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
 example.
 
