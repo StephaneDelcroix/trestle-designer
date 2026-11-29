@@ -209,6 +209,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .get { background: var(--paper-deep); }
 .get .platforms { font-family: var(--draft); font-size: 1.25rem; margin-bottom: 1.25rem; }
 .get .actions { margin: 1.5rem 0 1rem; }
+.get .beta-soon { margin: 1.5rem 0; font-weight: 600; }
 
 /* prose pages (support, privacy) */
 .prose { max-width: 46rem; }

@@ -58,7 +58,7 @@
           </div>
           <h3>Emprise au sol</h3>
           <p class="values">Base régulière · Forme · Face avant · Cotes de</p>
-          <p>Avec une base régulière et des entailles en moulinet, tous les pieds sont identiques. Désactivez Base régulière pour l'étirer&nbsp;: un rectangle ou un losange à quatre pieds, un rapport d'ellipse pour les autres nombres. Les pieds se répartissent alors en deux types ou plus, chacun avec son plan.</p>
+          <p>Avec une base régulière, des entailles en moulinet et sans décalage du plateau, tous les pieds sont identiques. Désactivez Base régulière pour l'étirer&nbsp;: un rectangle ou un losange à quatre pieds, un rapport d'ellipse pour les autres nombres. Les pieds se répartissent alors en deux types ou plus, chacun avec son plan.</p>
           <p>Choisissez si un coin ou un côté fait face à l'avant. Donnez la largeur et la profondeur de la pyramide, ou hors tout&nbsp;: l'extérieur des pieds, l'encombrement du tréteau.</p>
         </article>
         <article class="choice">
@@ -68,8 +68,9 @@
             <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Pieds croisés au sommet."><figcaption>1/1</figcaption></figure>
           </div>
           <h3>Hauteurs</h3>
-          <p class="values">Hauteur totale · Hauteur du nœud</p>
+          <p class="values">Hauteur totale · Hauteur du nœud · Décalage du plateau</p>
           <p>La hauteur totale est celle de la coupe de niveau en tête. La hauteur du nœud est l'endroit où les pieds se croisent&nbsp;: ½ donne le tréteau classique, ⅔ un haut plus court et plus large, 1/1 croise les pieds juste au sommet. Saisissez une hauteur pour toute autre valeur.</p>
+          <p>Le décalage du plateau le déplace par rapport au centre des pieds, latéralement et d'avant en arrière, pour une table déportée&nbsp;: les pieds penchent pour le porter et restent en place au sol. L'inspecteur indique de combien le haut des pieds dépasse leur emprise au sol. Quand le centre du plateau dépasse les pieds, les plans et la fiche de débit indiquent les pieds à fixer au sol.</p>
         </article>
         <article class="choice">
           <div class="variants">
@@ -104,12 +105,12 @@
         <article class="choice">
           <h3>Partir de</h3>
           <p class="values">Modèles</p>
-          <p>Commencez par un tréteau, un tabouret tripode, une table d'appoint, un piètement hexagonal, un guéridon, un tréteau long ou des pieds corroyés, puis ajustez-le.</p>
+          <p>Commencez par un tripode en coin de cube, un tréteau long, un piètement hexagonal ou un piètement de table à manger, ou par une de vos conceptions, puis ajustez-le. Vous obtenez une copie&nbsp;; l'original n'est jamais modifié.</p>
         </article>
         <article class="choice">
           <h3>Matériau</h3>
           <p class="values">Bois · Acier · Personnalisé</p>
-          <p>Choisissez le matériau dans Réglages&nbsp;: sa couleur dans la vue 3D, sa masse volumique pour le poids, et la paroi du tube pour l'acier creux. L'acier désactive les pieds corroyés et ajoute des notes de soudure aux plans des pieds. La <a href="fr/example.html">table à manger</a> a un piètement en acier.</p>
+          <p>Chaque conception a son propre matériau, choisi dans la section Atelier de l'inspecteur et enregistré dans son fichier&nbsp;: sa couleur dans la vue 3D, sa masse volumique pour le poids, et la paroi du tube pour l'acier creux. L'acier ajoute des notes de soudure aux plans des pieds. La <a href="fr/example.html">table à manger</a> a un piètement en acier.</p>
         </article>
         <article class="choice">
           <h3>Unités</h3>
@@ -119,7 +120,7 @@
         <article class="choice">
           <h3>Surlongueur par bout</h3>
           <p class="values">Atelier</p>
-          <p>Ajoutez de la longueur à chaque bout du bois dans la liste de débit, pour le trait de scie et l'équerrage. Les plans et les gabarits gardent la longueur exacte.</p>
+          <p>Ajoutez de la longueur à chaque bout du bois dans la fiche de débit, pour le trait de scie et l'équerrage. Les plans et les gabarits gardent la longueur exacte.</p>
         </article>
       </div>
     </section>
@@ -128,7 +129,7 @@
       <h2 id="files-title">Conservez vos conceptions</h2>
       <p>Enregistrez et rouvrez des fichiers <code>.trestle</code>, renommez une conception ou enregistrez une copie pour essayer une variante. Annuler et rétablir vous permettent de comparer les modifications sans tout recommencer. La dernière conception est restaurée au lancement de l'app.</p>
       <p>Choisissez un dossier de conceptions dans Réglages, Conceptions. Pour utiliser les mêmes conceptions sur votre iPhone, votre iPad et votre Mac, choisissez le même dossier iCloud Drive sur chacun&nbsp;; vos conceptions existantes y sont copiées. Si une conception enregistrée a été modifiée ailleurs, l'app vous demande comment procéder au lieu de la remplacer sans vous prévenir.</p>
-      <p>Un fichier <code>.trestle</code> est du JSON en texte brut&nbsp;: les paramètres, le matériau utilisé pour son résumé et un résumé du résultat. L'ouverture d'une conception conserve votre réglage de matériau actuel.</p>
+      <p>Un fichier <code>.trestle</code> est du JSON en texte brut&nbsp;: les paramètres, le matériau et un résumé du résultat. L'ouverture d'une conception rétablit son matériau.</p>
       <p><a href="fr/#get">Obtenez la bêta</a> pour l'essayer.</p>
     </section>
   </main>

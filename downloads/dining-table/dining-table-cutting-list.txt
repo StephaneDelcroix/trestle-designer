@@ -60,8 +60,7 @@ watertight single solid or ready to print as one piece.
 The separate 1:10 leg A and B STLs have no boundary or non-manifold edges
 when vertices are merged within 0.0001 mm. They lie on the print bed; print
 two of each type. STL contains no material or color information.
-.trestle: base design only; opening it keeps your current material setting.
-Select steel, 3 mm wall thickness and black in the app to match this example.
+.trestle: the base design and its material (black steel, 3 mm wall thickness): the app opens it as shown here.
 
 BUENOS AIRES TRESTLE — cutting list
 ================================================================

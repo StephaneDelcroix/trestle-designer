@@ -14,7 +14,8 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 
 - **Home** (`index.html`): what the app is (hero, title block, the knot), **everything it gives you** (3D model,
   assembly plan, leg templates, cutting list, and their exports), a teaser for the example, and **Get the beta**
-  (version, requirements, languages, the invite, the one row of Mac, iPad and iPhone screenshots).
+  (version, requirements, languages, where the public TestFlight link goes, the one row of Mac, iPad and iPhone
+  screenshots).
 - **Features**: every design choice with its drawing, presets and settings, and how designs are kept (files,
   designs folder, iCloud Drive, the `.trestle` format).
 - **Example**: the dining table, from its spec table (the only place for its dimensions) to its downloads.
@@ -23,12 +24,19 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 
 Menu: Features, Example, Support, Get the beta. Footer: Releases, Support, Privacy. Each screenshot appears once.
 
-Support requests and beta invites: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
+Support requests: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
+
+## Public TestFlight link
+
+There is no invite form: the beta opens with TestFlight's public link. Until it exists, the **Get the beta** section of
+each homepage (`index.html`, `fr/index.html`) says the link is coming soon. That section is the only place for the link:
+every other page links to it (`./#get`). When the link exists, replace the `beta-soon` paragraph under the
+`<!-- testflight -->` comment in both homepages with the button the comment shows, and update the sentence above it.
 
 ## Regenerating the pictures
 
 **For every new version of the app**, from the app repository with the Debug Mac app running:
-`./eng/update-website.sh "0.3.0 (52)"`. It regenerates the pictures and fills every locale's homepage
+`./eng/update-website.sh "<version>"` (the version in the release notes, such as `"0.4.0"`). It regenerates the pictures and fills every locale's homepage
 (`index.html` and `fr/index.html`): the inlined hero drawing, title-block facts (`data-fact` cells) in each page's
 language, and version. It also fills every locale's releases page, then commits and pushes.
 `publish-testflight.sh` runs it after each upload. The individual picture-generation steps are below; use the
@@ -62,8 +70,10 @@ With the Debug Mac app running, in the app repository:
 ./eng/site-screenshots.sh ~/Projects/trestle-site/img
 ```
 
-It opens the design as "Five-leg trestle", switches the theme and material, captures the three tabs, then puts your
-design (Undo), theme, appearance and material back.
+It shows the design as "Five-leg trestle" in Blueprint light, captures the three tabs in English, then again in French
+("Tréteau à cinq pieds", `fr-model.webp`, `fr-assembly.webp`, `fr-cuts.webp`), then puts your design, settings and
+window back. `eng/site-screenshots-ios.sh` takes the iPhone and iPad ones the same way on simulators. The French pages
+use the `fr-` screenshots.
 
 ## Dining table example
 
@@ -97,7 +107,7 @@ The command also renders the knot close-up with the app's Metal renderer (`eng/r
 above with the tabletop omitted.
 The "Work in progress" photos (`img/dining-table/timber-*.webp`) are the owner's photos, not generated: resize them to
 WebP with `cwebp -metadata none` and check that no EXIF, GPS or XMP data remains.
-Opening the `.trestle` file keeps the app's current material setting; select steel, a 3 mm wall and black to match.
+The `.trestle` file carries its material (black steel tube, 3 mm wall): opening it restores it.
 The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
 example.
 
