@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="861">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="861" viewBox="0 0 900 861">
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M396.655 17.3077L396.657 17.314"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M610.142 807.575L610.14 807.58"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M610.14 807.58L493.53 439.997"/>
@@ -16,8 +16,8 @@
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M579.235 413.039L579.236 413.041"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M579.236 413.041L558.148 405.224"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M697.2 843.548L716.934 788.442"/>
-	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M558.148 405.224L493.53 439.997"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M610.14 807.58L697.2 843.548"/>
+	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M558.148 405.224L493.53 439.997"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M463.979 108.382L376.92 72.4142"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M579.233 413.043L579.236 413.041"/>
 	<path fill="none" stroke="#F4F8FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M230.845 340.772L428.915 414.197"/>

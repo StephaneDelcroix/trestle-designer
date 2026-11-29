@@ -39,6 +39,61 @@
       <p>The public beta opens on TestFlight soon (<a href="./#get">get the beta</a>). Found a problem? <a href="support.html">Report it</a>.</p>
 
       <!-- release-notes -->
+      <article aria-labelledby="release-0-4-0">
+        <h2 id="release-0-4-0">0.4.0 — Leaning in</h2>
+        <p class="muted"><time datetime="2026-11-29">29 November 2026</time></p>
+        <p>The top can now sit off the centre of the feet, with the legs leaning in to carry it: cantilevered tables. The plans are drawn as in a drawing office: a title block, standard scales, sheets for each leg type and full-size sleeves that wrap around the timber. <em>Export Everything</em> writes the whole design in one full-size DXF, the material is saved with the design, large designs stay quick, and Trestle Designer now also runs on iPadOS 17 and iOS 17.</p>
+        <figure class="release-trestle">
+          <img src="img/releases/0.4.0-leaning-in.svg" width="900" height="997" style="max-width: 100%; height: auto" loading="lazy" alt="Isometric drawing of the trestle of version 0.4.0, notches in yellow.">
+          <figcaption>3 legs · 465 × 503 × 560 mm · 45 × 45 mm, square-edged · notches 21.7 mm deep. <a href="downloads/releases/0.4.0-leaning-in.trestle" download>Download this trestle</a> (.trestle)</figcaption>
+        </figure>
+        <h3>New</h3>
+        <ul>
+          <li>Start a new design from one of yours: <em>New Design</em> (⌘N, or the title menu on iPhone and iPad) shows pictures of the presets and of your saved designs, and <em>Start from</em> lists your designs too. You get a copy, named &quot;<em>name</em> copy&quot;; the original file is never changed.</li>
+          <li>Assembly drawing options: the eye menu of the Assembly sheet (also <em>View › Assembly Drawing</em>) hides the pyramid, its hip lines, the floor line or the hidden edges. Printing and copying the assembly follow it; exports keep every line.</li>
+          <li>Printer calibration: print the calibration page, measure its bars and enter the lengths in <em>Settings › Printer calibration</em>. Full-size templates printed on that printer are then corrected, and say so.</li>
+          <li>Cantilevered tables: <em>Top offset</em> moves the top off the centre of the feet, sideways and front to back, and the knot follows (an oblique pyramid); the feet stay where they are, an overall size measures them, and the inspector says how far the top reaches past them. Legs that lean differently get their own plans. When the top&#39;s centre passes the feet, the plans and the cutting list say which legs to fix to the ground, and a warning tells you when a notch gets too shallow to hold the knot.</li>
+          <li>Plan sheets drawn like a drawing office&#39;s: a frame and title block, standard scales, the assembly in first- or third-angle projection (<em>Settings › Paper › Projection</em>), and sheets for each leg type: the whole leg with its end view, cut angles and marking-out steps, then its details. Printed, each sheet turns landscape or portrait, whichever draws it larger; the cut angles (and the marking-out steps if needed) move to a sheet of their own when they don&#39;t fit on the first one. In-between scales such as 1:3 or 1:15 draw the trestle and its legs larger when the next standard scale would halve them, and the assembly sheet also shows an isometric view, a close-up of the knot taken apart and the parts list.</li>
+          <li>Full-size templates are sleeves: cut them out, fold them on the arrises and wrap them around the timber at the foot, at each notch and at the top. Only the parts to mark are printed; a long sleeve comes in pieces that overlap.</li>
+          <li><em>Export Everything</em> writes the whole design at full size in one DXF that most CAD and CAM programs read: the assembly, each leg with its dimensions and cut table, and the sleeves on their own layers for cutting machines. It replaces the separate DXF exports, including the 3D model in DXF: for 3D, export the STL.</li>
+          <li>iPadOS 17 and iOS 17: Trestle Designer now also runs on iPads that stop at iPadOS 17 (such as the 10.5-inch iPad Pro), with a sidebar on iPad and a tab bar on iPhone.</li>
+        </ul>
+        <h3>Improved</h3>
+        <ul>
+          <li>Fewer, better presets to start from: cube-corner tripod, long trestle, hexagonal stand and dining table base. Their descriptions give the sizes in your units.</li>
+          <li>About shows the current app icon, the version&#39;s name and links to the website and support, in a cleaner layout, entirely in the app&#39;s language.</li>
+          <li>The 3D view has a new drawing engine: crisper outlines, softer shadows, shading where the legs meet and around their feet, and a two-finger drag (⌥-drag on the Mac) moves the view.</li>
+          <li>The 3D picture of <em>Export Everything</em> now looks like the 3D view: the design&#39;s material, shadows and theme colours.</li>
+          <li>Exports and copying a drawing show their progress when they take more than half a second (step by step for Export Everything), and can be cancelled.</li>
+          <li>The material is part of the design: choose wood, steel or a custom material, with its colour, density and tube wall, in the inspector&#39;s <em>Workshop</em> section. Each design keeps its own, saved in its file and restored when it opens; changing it can be undone and marks the design edited. The <em>Dining table base</em> starts in black steel tube.</li>
+          <li>Much faster with many legs: designs update sooner after each change, fitting the overall size is quicker, the 3D view keeps up, and drawings, plan sheets and exports take much less time, with the same result.</li>
+        </ul>
+        <h3>Fixed</h3>
+        <ul>
+          <li>Opening the design or preset that is already open no longer adds an Undo step that does nothing.</li>
+          <li>In English, the app, the plans and the cutting list no longer use French trade terms: the leg profiles are <em>Square-edged</em> and <em>Planed</em>, and the faces and cuts have English names only.</li>
+          <li>The cutting list no longer says the knot closes without a gap when the legs leave an opening at its centre: it gives the opening&#39;s size instead.</li>
+          <li>When the legs don&#39;t cut into each other (no notch), the cutting list no longer describes notches that fit without a gap: it says there is no notch to mark, only the end cuts. In steel, the cutting list and the plans no longer mention notch faces.</li>
+          <li>The cutting list rounds the stock to cut and the stock to buy up, so they never read a little short.</li>
+          <li>STL exports are closed solids: slicers no longer find small holes along the legs&#39; notches and edges, even where many legs meet in the knot.</li>
+          <li>Legs that are the same always get the same letter: with many legs, some designs gave identical legs different letters, each with its own plan, and some estimated their weight wrong.</li>
+          <li>iPad and iPhone: the cutting list, Settings and About no longer slip under the sidebar on iPad, or under the camera housing on iPhone in landscape.</li>
+          <li><em>Zoom to Fit</em> (and a double tap) in the exploded 3D view frames the legs where they are, not where they were assembled.</li>
+          <li>iPad: turning the iPad to landscape while <em>Parameters</em> is open no longer leaves the trestle small, at the top of the 3D view.</li>
+          <li>iPad: in split screen, in a narrow window or next to the sidebar, the <em>Parameters</em> panel is no longer cut off on the right.</li>
+          <li>The cutting list&#39;s summary no longer cuts its numbers short in a narrow column (such as beside the sidebar and the inspector on iPad): the four tiles then go on two rows.</li>
+          <li>iPhone Plus and Pro Max in landscape: the title menu of the drawings now switches between the assembly and the leg types.</li>
+          <li>When the legs are offset, the cutting list&#39;s method no longer says their arris sits on the pyramid&#39;s hip edge: it runs parallel to it, set off by the offsets shown on the plan.</li>
+          <li>When a value makes the design impossible (a knot far above the top, for example), the drawings and the cutting list now say why, as the 3D view does, instead of showing the last valid design or an empty page.</li>
+          <li>Where two notches meet on a face of a leg, the plans and templates hatch and outline them as one notch, and notch outlines follow the cuts more closely.</li>
+          <li>View › Explode, the camera views and File › Export › 3D Picture now work from the drawings and the cutting list: they show the 3D view and act, instead of doing nothing. Zoom to Fit also works on the drawings from the menu.</li>
+          <li>Clicking a stepper quickly, such as the number of legs on a large design, no longer freezes the app: the value changes at once and the 3D view and drawings follow when the last change is computed.</li>
+          <li>On the assembly&#39;s top view, the leg numbers no longer touch the ends of the other legs.</li>
+          <li>Menu bar items are greyed out when they can&#39;t be used (Mac, and iPad with a keyboard): Save when there is nothing to save; exports, printing and copies while the design is invalid or still being computed; Zoom In and Zoom Out outside the drawings, and at their limits; Zoom to Fit on the cutting list; and the commands that act on the design while the Settings window, a sheet or an alert is in front. Their shortcuts do nothing then, as the menu shows.</li>
+          <li>Edit › Undo and Redo (⌘Z, ⇧⌘Z) are no longer greyed out when there are changes to undo: they used to work only while a field was being edited.</li>
+          <li><em>Export Everything</em> puts every leg sheet on the paper chosen in <em>Settings › Paper</em>: in 0.3.0, it always put the leg plans on A3.</li>
+        </ul>
+      </article>
       <article aria-labelledby="release-0-3-0">
         <h2 id="release-0-3-0">0.3.0 — First knot</h2>
         <p class="muted"><time datetime="2026-11-28">28 November 2026</time></p>
