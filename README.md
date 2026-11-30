@@ -42,7 +42,7 @@ language, and version. It also fills every locale's releases page, then commits 
 `publish-testflight.sh` runs it after each upload. The individual picture-generation steps are below; use the
 updater to fill the homepages rather than editing their generated content by hand.
 
-The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs, regular base,
+The home-page drawings and feature illustrations show `examples/five-legs.trestle` in the app repository (private): **5 legs in oiled oak, regular base,
 696 × 684 × 800 mm overall, knot at 450 mm, 70 × 70 mm square-edged, pinwheel notches, 1019 mm legs** (the "Long" preset,
 edited). Change the design there and rerun the updater. It also copies that design to
 `downloads/five-leg-trestle.trestle`, which the home page's title block offers as a download.
@@ -65,7 +65,7 @@ dotnet run eng/site-features.cs -- /tmp/site-features
 cp /tmp/site-features/*.svg img/features/
 ```
 
-**Screenshots** (Blueprint *light*, Wood, Model / Assembly / Cutting List tabs, window 1326 × 753 pt, WebP 1600 px q82).
+**Screenshots** (Blueprint *light*, the design's oiled oak, Model / Assembly / Cutting List tabs, window 1326 × 753 pt, WebP 1600 px q82).
 With the Debug Mac app running, in the app repository:
 
 ```sh

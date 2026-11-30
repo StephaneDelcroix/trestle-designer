@@ -1,19 +1,63 @@
 {
-  "LegCount": 5,
-  "BaseRadius": 294.5916029007333,
-  "BaseAspect": 1,
-  "BaseRotation": -54,
-  "KnotHeight": 450,
-  "TotalHeight": 800,
-  "SectionWidth": 70,
-  "SectionThickness": 70,
-  "Section": "Devers",
-  "AutoPlacement": true,
-  "OffsetAlongFace": 0,
-  "OffsetFromFace": 0,
-  "NotchDepth": 10,
-  "Layout": "Pinwheel",
-  "Hand": "Right",
-  "StockAllowance": 0,
-  "SizeIsOverall": true
+  "Format": "Trestle Designer design",
+  "Version": 2,
+  "App": "0.4.0-dev+c7c867b",
+  "Saved": "2026-11-30T13:26:09Z",
+  "Name": "Five-leg trestle",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 5,
+    "BaseRadius": 294.5916029007333,
+    "BaseAspect": 1,
+    "BaseRotation": -54,
+    "KnotHeight": 450,
+    "TotalHeight": 800,
+    "SectionWidth": 70,
+    "SectionThickness": 70,
+    "Section": "Devers",
+    "AutoPlacement": true,
+    "OffsetAlongFace": 0,
+    "OffsetFromFace": 0,
+    "NotchDepth": 10,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "StockAllowance": 0,
+    "SizeIsOverall": true
+  },
+  "Material": {
+    "Kind": "Wood",
+    "Color": "#C9A273",
+    "DensityKgM3": 690,
+    "WallThicknessMm": 0,
+    "Species": "oak",
+    "Finish": "Oiled"
+  },
+  "Summary": {
+    "Legs": 5,
+    "LegTypes": 1,
+    "StockToBuyMm": 5100,
+    "WeightKg": 15.66,
+    "Types": [
+      {
+        "Name": "A",
+        "Quantity": 5,
+        "Legs": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "LengthMm": 1019.1,
+        "CutStockToMm": 1020,
+        "InclinationDeg": 33.21,
+        "DihedralDeg": 117.41,
+        "Notches": 1,
+        "MaxNotchDepthMm": 36.3,
+        "WeightEachKg": 3.13,
+        "SawMiterDeg": 18.78,
+        "SawBevelDeg": 27.91
+      }
+    ]
+  }
 }
