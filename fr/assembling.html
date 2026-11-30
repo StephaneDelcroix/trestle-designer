@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Assembler un tréteau&nbsp;: Trestle Designer</title>
+  <meta name="description" content="Monter un tréteau Buenos Aires&nbsp;: l'ordre que l'app calcule pour votre modèle, les étapes de montage à imprimer, les pieds qui s'assemblent en 3D et des conseils d'atelier.">
+  <meta name="theme-color" content="#0C2340">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/assembling.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="fr/assembling.html#main">Aller au contenu</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="fr/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Langue">
+      <a href="assembling.html" lang="en">EN</a>
+      <a href="fr/assembling.html" lang="fr" aria-current="page">FR</a>
+    </nav>
+    <nav aria-label="Navigation principale">
+      <a href="fr/features.html">Fonctionnalités</a>
+      <a href="fr/example.html">Exemple</a>
+      <a href="fr/support.html">Aide</a>
+      <a href="fr/#get">Obtenir la bêta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Assembler un tréteau</h1>
+      <p class="lead">Un tréteau Buenos Aires ne tient que par ses entailles&nbsp;: chaque pied est bloqué entre ses voisins. C'est ce qui le rend solide, et c'est pourquoi l'ordre dans lequel on assemble les pieds compte.</p>
+      <p>Trestle Designer calcule cet ordre à partir des pieds que vous taillez&nbsp;: quels pieds se séparent des autres, dans quel sens ils glissent, et sur quelle longueur leurs entailles restent engagées en chemin. Chaque modèle a son propre ordre.</p>
+
+      <figure class="template">
+        <video src="img/assembly/five-legs-assemble.mp4" poster="img/assembly/five-legs-assemble.webp" width="1600" height="1200" muted loop playsinline controls preload="metadata" data-play aria-label="Les cinq pieds du tréteau de la page d'accueil qui s'assemblent en quatre étapes, les pieds qui bougent en bleu."></video>
+        <figcaption>Le tréteau de la page d'accueil qui s'assemble, comme le montre Assembler dans l'app.</figcaption>
+      </figure>
+
+      <h2 id="order">L'ordre que donne l'app</h2>
+      <p>L'inspecteur indique comment s'assemblent les pieds de votre modèle, et la dernière étape. Il y a quatre cas.</p>
+      <dl>
+        <dt>Par parties</dt>
+        <dd>Aucun pied n'entre en dernier tout seul&nbsp;: les pieds de chaque côté le tiennent. Le nœud se sépare en deux groupes de pieds voisins par un seul glissement droit, et chaque groupe de même, jusqu'aux pieds seuls. Assemblez les groupes, puis glissez-les l'un dans l'autre. La plupart des tréteaux de quatre pieds ou plus s'assemblent ainsi.</dd>
+        <dt>Un pied peut entrer en dernier, par le haut</dt>
+        <dd>Les mêmes étapes, et certains pieds peuvent aussi être descendus en dernier, seuls. C'est souvent le cas des tripodes.</dd>
+        <dt>Tous les pieds ensemble</dt>
+        <dd>Aucun pied ni groupe de pieds n'entre seul&nbsp;: rapprochez-les tous en même temps, petit à petit. Un nœud plus haut peut permettre de les assembler par parties.</dd>
+        <dt>Pas emboîtés</dt>
+        <dd>Certains pieds sortent tout seuls&nbsp;: rien ne les tient. Collez-les ou vissez-les, ou changez les entailles.</dd>
+      </dl>
+      <p>Pour le tréteau de la page d'accueil, les quatre étapes sont&nbsp;:</p>
+      <ol>
+        <li>Glisser 1A dans 5A à l'horizontale, les pieds restent au sol.</li>
+        <li>Glisser 4A dans 1A + 5A à l'horizontale.</li>
+        <li>Glisser 2A dans 3A à l'horizontale.</li>
+        <li>Descendre 2A + 3A dans 1A + 4A + 5A, à 46,2° de l'horizontale. Leurs entailles restent engagées sur 156&nbsp;mm&nbsp;: guidez-les tout du long.</li>
+      </ol>
+
+      <h2 id="steps">Le suivre à l'atelier</h2>
+      <p>Chaque pied a un nom&nbsp;: son numéro, à partir de 1 autour du tréteau, et son type, la lettre de son plan (1A, 2B). Les noms figurent sur les feuilles des pieds, les gabarits et la vue 3D, à côté des marques de montage qui montrent où arrive chaque voisin. Écrivez-les sur les pieds en les taillant.</p>
+      <p><strong>Étapes de montage</strong> (Fichier, Exporter, Étapes de montage&nbsp;; aussi écrites par Tout exporter) est un PDF à part&nbsp;: une image par étape, les pieds qui bougent en bleu, leur sens de glissement en rouge, et la longueur sur laquelle leurs entailles restent engagées. Sa dernière page montre où se posent les pieds, avec les longueurs entre eux, à tracer au sol ou sur une plaque de contreplaqué.</p>
+      <p>Dans l'app, activez <strong>Assembler</strong> à côté d'Éclater, dans la barre d'outils ou le menu Vue&nbsp;: les pieds s'assemblent étape par étape dans la vue 3D, l'étape écrite au-dessus, encore et encore jusqu'à ce que vous l'arrêtiez. Tournez le tréteau pendant qu'il s'assemble.</p>
+
+      <h2 id="tips">Avant de commencer</h2>
+      <ul>
+        <li>Disposez les pieds dans l'ordre, chaque pied près de sa place.</li>
+        <li>En bois&nbsp;: cassez les arêtes de chaque entaille, environ 1&nbsp;mm, et montez tout le nœud à blanc avant toute colle ou vis. Puis poncez et finissez les pieds, sauf les faces que vous collerez&nbsp;: dans le nœud, les entailles et les faces autour ne sont plus accessibles ensuite. Cirez les faces des entailles en dernier.</li>
+        <li>En acier&nbsp;: ébavurez les entailles et retirez les scories, montez à blanc, puis pointez chaque pied en place avant de souder.</li>
+        <li>Les entailles glissent&nbsp;: on ne les force jamais au maillet. Si l'une accroche, adoucissez ses arêtes.</li>
+        <li>Pour des pieds longs, six pieds ou plus, ou des pieds qui s'assemblent tous ensemble, faites-vous aider&nbsp;: l'un tient les pieds pendant que l'autre les guide en place.</li>
+        <li>Tant que le plateau n'est pas fixé, les pieds peuvent se séparer par où ils sont venus&nbsp;: fixez le plateau, ou chevillez le nœud, avant usage.</li>
+      </ul>
+
+      <h2 id="model">Essayer d'abord sur une maquette</h2>
+      <p>Une maquette à l'échelle montre comment s'assemblent les pieds avant de tailler les vrais. Exportez <strong>Pieds pour impression 3D</strong>&nbsp;: un STL par pied, à l'échelle de votre choix, chacun avec son nom sur sa face du dessus. L'app laisse un jeu dans chaque entaille pour que les pieds imprimés glissent l'un dans l'autre (Réglages, Impression 3D&nbsp;; 0,2&nbsp;mm par défaut), et son test d'ajustement, imprimé d'abord, indique le jeu qui convient à votre imprimante.</p>
+      <p>La <a href="fr/example.html">table à manger</a> est fournie avec ses pieds prêts à imprimer au 1:10.</p>
+
+      <aside class="fabrication-note" aria-labelledby="check-title">
+        <h2 id="check-title">Vérifiez avant de couper</h2>
+        <p>Vérifiez chaque cote et chaque angle sur votre bois, et essayez un assemblage dans une chute avant de tailler les vrais pieds. Voir l'<a href="fr/support.html#check">aide</a>.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Pied de page">
+      <a href="fr/releases.html">Versions</a>
+      <a href="fr/support.html">Aide</a>
+      <a href="fr/privacy.html">Confidentialité</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>

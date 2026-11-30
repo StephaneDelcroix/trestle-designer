@@ -19,6 +19,10 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 - **Features**: every design choice with its drawing, presets and settings, and how designs are kept (files,
   designs folder, iCloud Drive, the `.trestle` format).
 - **Example**: the dining table, from its spec table (the only place for its dimensions) to its downloads.
+- **Assembling** (`assembling.html`): how the legs go together: the order the app gives, the Assembly Steps PDF and
+  Assemble in the 3D view (its video, `img/assembly/`, made by the app repository's `eng/site-assembly.sh`), the
+  workshop tips and a model to print first. Linked from the home page's 3D model, the example's print files and
+  Support.
 - **Releases**: generated release notes. **Support**: how to report a problem, check before you cut, and the
   questions that are about something going wrong. **Privacy**.
 

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assembling a trestle: Trestle Designer</title>
+  <meta name="description" content="How to put a Buenos Aires trestle together: the order the app works out for your design, the assembly steps to print, the legs going together in 3D, and workshop tips.">
+  <meta name="theme-color" content="#0C2340">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/assembling.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="./"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Language">
+      <a href="assembling.html" lang="en" aria-current="page">EN</a>
+      <a href="fr/assembling.html" lang="fr">FR</a>
+    </nav>
+    <nav aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="example.html">Example</a>
+      <a href="support.html">Support</a>
+      <a href="./#get">Get the beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Assembling a trestle</h1>
+      <p class="lead">A Buenos Aires trestle holds together with nothing but its notches: each leg is locked between its neighbours. That is what makes it strong, and what makes the order you put the legs together matter.</p>
+      <p>Trestle Designer works that order out from the legs you cut: which legs come apart from the others, which way they slide, and how far their notches stay engaged on the way. Every design gets its own order.</p>
+
+      <figure class="template">
+        <video src="img/assembly/five-legs-assemble.mp4" poster="img/assembly/five-legs-assemble.webp" width="1600" height="1200" muted loop playsinline controls preload="metadata" data-play aria-label="The five legs of the home page's trestle going together in four steps, the legs that move in blue."></video>
+        <figcaption>The home page's trestle going together, as Assemble shows it in the app.</figcaption>
+      </figure>
+
+      <h2 id="order">The order the app gives</h2>
+      <p>The inspector says how the legs of your design go together, and the last step. There are four cases.</p>
+      <dl>
+        <dt>In parts</dt>
+        <dd>No leg goes in last on its own: the legs either side hold it. The knot comes apart in two groups of neighbouring legs by one straight slide, and each group the same way, down to single legs. Put the groups together, then slide them into each other. Most trestles with four legs or more assemble this way.</dd>
+        <dt>A leg can go in last, from above</dt>
+        <dd>The same steps, and some legs can also be lowered in last on their own. Tripods often go together like this.</dd>
+        <dt>All legs at once</dt>
+        <dd>No leg or group of legs goes in on its own: bring them all together at the same time, a little at a time. A higher knot can make the design go together in parts.</dd>
+        <dt>Not interlocked</dt>
+        <dd>Some legs slide out on their own: nothing holds them. Glue or screw them, or change the notches.</dd>
+      </dl>
+      <p>For the home page's trestle, the four steps are:</p>
+      <ol>
+        <li>Slide 1A into 5A, level: the feet stay on the floor.</li>
+        <li>Slide 4A into 1A + 5A, level.</li>
+        <li>Slide 2A into 3A, level.</li>
+        <li>Lower 2A + 3A into 1A + 4A + 5A, 46.2° from level. Their notches stay engaged over 156&nbsp;mm: guide them the whole way.</li>
+      </ol>
+
+      <h2 id="steps">Follow it in the workshop</h2>
+      <p>Each leg has a name: its number, from 1 around the trestle, and its type, the letter of its plan (1A, 2B). The names are on the leg sheets, the templates and the 3D view, next to the assembly marks that show where each neighbour lands. Write them on the legs as you cut them.</p>
+      <p><strong>Assembly steps</strong> (File, Export, Assembly Steps; also written by Export Everything) is a PDF of its own: one picture per step, the legs that move in blue, the way they slide in red, and how far their notches stay engaged. Its last page shows where the feet stand, with the lengths between them, to mark on the floor or on a sheet of plywood.</p>
+      <p>In the app, turn on <strong>Assemble</strong> beside Explode, in the toolbar or the View menu: the legs go together step by step in the 3D view, the step written above it, again and again until you turn it off. Turn the trestle around while it plays.</p>
+
+      <h2 id="tips">Before you start</h2>
+      <ul>
+        <li>Lay the legs out in order, each foot near its place.</li>
+        <li>On wood: break the arrises of every notch, about 1&nbsp;mm, and dry-fit the whole knot before any glue or screw. Then sand and finish the legs, except the faces you will glue: inside the knot, the notches and the faces around them cannot be reached afterwards. Wax the faces of the notches last.</li>
+        <li>On steel: deburr the notches and clean off the slag, dry-fit, then tack every leg in place before welding.</li>
+        <li>The notches slide: they are never hammered. If one catches, ease its edges.</li>
+        <li>For long legs, six legs or more, or legs that go together all at once, ask for a second pair of hands: one steadies the legs while the other guides them into place.</li>
+        <li>Until the top is fixed, the legs can slide apart the way they came: fix the top, or pin the knot, before use.</li>
+      </ul>
+
+      <h2 id="model">Try it on a model first</h2>
+      <p>A scale model shows how the legs go together before you cut the real ones. Export <strong>Legs for 3D Printing</strong>: one STL per leg, at the scale you choose, each with its name on its upper face. The app leaves a clearance in every notch so the printed legs slide together (Settings, 3D printing; 0.2&nbsp;mm by default), and its fit test, printed first, tells you which clearance suits your printer.</p>
+      <p>The <a href="example.html">dining table</a> comes with its legs ready to print at 1:10.</p>
+
+      <aside class="fabrication-note" aria-labelledby="check-title">
+        <h2 id="check-title">Check before you cut</h2>
+        <p>Check every dimension and angle on your stock, and try a joint in scrap wood before you cut the real legs. See <a href="support.html#check">support</a>.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Footer">
+      <a href="releases.html">Releases</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>

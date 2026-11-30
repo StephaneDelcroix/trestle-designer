@@ -331,3 +331,7 @@ footer a { color: var(--ink-2); }
   .devices .mac, .devices .ipad { flex-basis: 100%; }
   .devices .iphone { flex: 0 1 14rem; }
 }
+.template video { display: block; width: 100%; height: auto; }
+.prose ol { padding-left: 1.4rem; max-width: var(--measure); }
+.prose ol li { margin-bottom: .5em; }
+.prose .template { margin: 1.5rem 0; max-width: 56em; }

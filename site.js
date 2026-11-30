@@ -28,3 +28,17 @@
   reduce.addEventListener("change", request);
   update();
 })();
+
+// Videos that loop (Assemble): play while on screen, unless the reader asked for less motion; they keep their controls.
+(() => {
+  const videos = [...document.querySelectorAll("video[data-play]")];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  if (!videos.length || !("IntersectionObserver" in window)) return;
+  const seen = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (e.isIntersecting && !reduce.matches) e.target.play().catch(() => {});
+      else e.target.pause();
+    }
+  }, { threshold: 0.4 });
+  videos.forEach(v => seen.observe(v));
+})();
