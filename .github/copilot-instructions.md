@@ -60,3 +60,7 @@ section is the only place for the link (other pages link to `./#get`). See the R
 through the URL: `template=report.yml`, `title`, and the field ids `description` and `system`. Those ids are the app's
 (`IssueReport.NewIssueUrl` in the app repository): rename them in both repositories at once. The user attaches the zip
 the app saved (design, everything Export Everything writes, system details) in the `report` field. Issues are public.
+
+`.github/ISSUE_TEMPLATE/suggestion.yml` (label `suggestion`) is the form the app's Suggest an Improvement command opens:
+`template=suggestion.yml`, `title` and the field id `system` (`Suggestion.NewIssueUrl` in the app repository; same rule
+for renaming). No zip: the user describes the idea and may attach pictures or a zipped design.
