@@ -43,16 +43,17 @@ prints them: the assembly (sheet 1, scale 1:10), then each leg type on its own s
 (the whole leg with its faces, cut table and steps, then the details). Each sheet
 gives its scales; print at 100%, not fit-to-page.
   dining-table-leg-A-A3.pdf: leg A alone, sheets 2 to 3 of the set
-  dining-table-leg-A-templates-1to1-A4.pdf: leg A's sleeve templates, 9 A4 pages
+  dining-table-leg-A-templates-1to1-A4.pdf: leg A's sleeve templates, 7 A4 pages
   dining-table-leg-B-A3.pdf: leg B alone, sheets 4 to 5 of the set
-  dining-table-leg-B-templates-1to1-A4.pdf: leg B's sleeve templates, 10 A4 pages
+  dining-table-leg-B-templates-1to1-A4.pdf: leg B's sleeve templates, 7 A4 pages
 Templates: full-size (1:1) sleeves on A4 pages, no printer calibration applied; the first
 page says where each one goes. Cut each one out, fold it on the arris lines and wrap it
 around the stock at the distance from the foot printed on it. Print at 100%, not
 fit-to-page, and measure the 100 mm bar on any page before transferring any marks.
 DXF: dining-table.dxf, AutoCAD R2000, millimetres, the whole design at 1:1 in one drawing:
-the assembly views, each leg type with its dimensions, cut table and steps, and the sleeve
-templates on their own layers (cut, fold, mark and text).
+the assembly views, then each leg type with its dimensions, its faces unfolded (their
+centre lines on TEMPLATE_CENTER), its end view, cut table and steps. The sleeve templates
+are paper only (the PDF).
 STL: The full-size assembled base (dining-table.stl) and complete-table
 visualization (dining-table-complete-table-visualization.stl) are in millimetres.
 These visualization meshes have separate, unjoined shells; neither is a
@@ -73,7 +74,7 @@ Leg types: A ×2 (2239.4 mm), B ×2 (2303.7 mm)
 Type A: inclination 69.7°, dihedral 128.8°, max notch depth 54.3 mm
 Type B: inclination 69.7°, dihedral 128.8°, max notch depth 54.3 mm
 Material: steel tube, wall 3 mm, 7850 kg/m³ — estimated weight 57.0 kg
-WARNING: Leg 2: a notch is 54.3 mm deep in a 80 mm dimension – the leg may be weak.
+WARNING: Leg 2B: a notch is 54.3 mm deep in a 80 mm dimension – the leg may be weak.
 WARNING: Legs are inclined more than 60° from vertical – very flat stand.
 
 CUTTING LIST
@@ -81,23 +82,23 @@ Type  Qty  Section (mm)    Finished length   Stock to cut  Weight each
 A     2    80 × 80         2239.4 mm         2280 mm       14.3 kg
 B     2    80 × 80         2303.7 mm         2344 mm       14.2 kg
 
-LEG TYPE A — quantity 2 (legs 1, 3)
+LEG TYPE A — quantity 2 (legs 1A, 3A)
 Section 80 × 80 mm, square-edged
 Finished length 2239.4 mm — stock to cut ≥ 2280 mm
 Estimated weight 14.3 kg each (steel tube, wall 3 mm, 7850 kg/m³)
 Hip edge inclination from vertical 69.7°
 Dihedral angle 128.8°
-Notches: 1 (from leg 4) — max depth 54.3 mm
+Notches: 1 (from leg 4B / 2B) — max depth 54.3 mm
 
 Angles of the cut lines on each face (0° = square across the face, 90° = along the leg):
                          F1      F2      F3      F4
 Foot & top cuts (level)
                          18.5°   69.5°   18.5°   69.5°   saw: miter 18.5°, bevel 68.5°
-Notch for leg 4: against its face 1
+Notch for leg 4B / 2B: against its face 1
                           –       –      90.0°   90.0°
-Notch for leg 4: against its face 2
+Notch for leg 4B / 2B: against its face 2
                           –       –      22.8°   27.6°
-Notch for leg 4: against its face 4
+Notch for leg 4B / 2B: against its face 4
                           –       –      22.8°   27.6°
 
 Steel: the lines are on the outside of each wall; cut through the wall along them.
@@ -118,23 +119,23 @@ Marking points per face (distance from the foot end ; distance across the face, 
     outline: (2212.7 ; 80.0)  (214.0 ; 80.0)  (0.0 ; 0.0)  (1055.6 ; 0.0)  (1090.9 ; 67.6)  (1187.3 ; 67.6)  (1151.9 ; 0.0)  (1998.7 ; 0.0)
     notch:   (1187.3 ; 67.6)  (1090.9 ; 67.6)  (1055.6 ; 0.0)  (1151.9 ; 0.0)
 
-LEG TYPE B — quantity 2 (legs 2, 4)
+LEG TYPE B — quantity 2 (legs 2B, 4B)
 Section 80 × 80 mm, square-edged
 Finished length 2303.7 mm — stock to cut ≥ 2344 mm
 Estimated weight 14.2 kg each (steel tube, wall 3 mm, 7850 kg/m³)
 Hip edge inclination from vertical 69.7°
 Dihedral angle 128.8°
-Notches: 1 (from leg 1) — max depth 54.3 mm
+Notches: 1 (from leg 1A / 3A) — max depth 54.3 mm
 
 Angles of the cut lines on each face (0° = square across the face, 90° = along the leg):
                          F1      F2      F3      F4
 Foot & top cuts (level)
                          61.9°   62.7°   61.9°   62.7°   saw: miter 61.9°, bevel 42.3°
-Notch for leg 1: against its face 1
+Notch for leg 1A / 3A: against its face 1
                           –       –      90.0°   90.0°
-Notch for leg 1: against its face 2
+Notch for leg 1A / 3A: against its face 2
                           –       –      39.8°   46.0°
-Notch for leg 1: against its face 4
+Notch for leg 1A / 3A: against its face 4
                           –       –      39.8°   46.0°
 
 Steel: the lines are on the outside of each wall; cut through the wall along them.
