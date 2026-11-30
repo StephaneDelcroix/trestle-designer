@@ -210,6 +210,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .get .platforms { font-family: var(--draft); font-size: 1.25rem; margin-bottom: 1.25rem; }
 .get .actions { margin: 1.5rem 0 1rem; }
 .get .beta-soon { margin: 1.5rem 0; font-weight: 600; }
+.beta-mail { white-space: nowrap; }
 
 /* prose pages (support, privacy, releases): the section spans the sheet, the text keeps a reading measure (75–90 characters) */
 main > .prose:first-child { --measure: 40em; }   /* not the features page's closing section, which keeps that page's measure */

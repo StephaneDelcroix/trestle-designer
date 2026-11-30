@@ -48,11 +48,12 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 - After pushing: `curl -s -o /dev/null -w "%{http_code}" https://stephanedelcroix.github.io/trestle-designer/` and look
   at the page.
 
-## Beta link
+## Joining the beta
 
-No invite form: the beta opens with TestFlight's public link, once a build passes beta
-review. Until then the "Get the beta" section of `index.html` and `fr/index.html` says the link is coming soon; that
-section is the only place for the link (other pages link to `./#get`). See the README › Public TestFlight link.
+The beta is private: people email an iCloud Hide My Email alias and the owner adds them as TestFlight testers by
+hand. The "Get the beta" section of `index.html` and `fr/index.html` is the only place for the address (other pages
+link to `./#get`); never write it whole in the HTML (an inline script builds the `mailto:`). A public TestFlight link
+is a possible later option. See the README › Joining the beta.
 
 ## Reports from the app
 

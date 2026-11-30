@@ -14,7 +14,7 @@ Each page has one job, and each fact lives on one page; other pages link to it i
 
 - **Home** (`index.html`): what the app is (hero, title block, the knot), **everything it gives you** (3D model,
   assembly plan, leg templates, cutting list, and their exports), a teaser for the example, and **Get the beta**
-  (version, requirements, languages, where the public TestFlight link goes, the one row of Mac, iPad and iPhone
+  (version, requirements, languages, how to join the private beta by email, the one row of Mac, iPad and iPhone
   screenshots).
 - **Features**: every design choice with its drawing, presets and settings, and how designs are kept (files,
   designs folder, iCloud Drive, the `.trestle` format).
@@ -26,12 +26,24 @@ Menu: Features, Example, Support, Get the beta. Footer: Releases, Support, Priva
 
 Support requests: [issues](https://github.com/StephaneDelcroix/trestle-designer/issues).
 
-## Public TestFlight link
+## Joining the beta
 
-There is no invite form: the beta opens with TestFlight's public link. Until it exists, the **Get the beta** section of
-each homepage (`index.html`, `fr/index.html`) says the link is coming soon. That section is the only place for the link:
-every other page links to it (`./#get`). When the link exists, replace the `beta-soon` paragraph under the
-`<!-- testflight -->` comment in both homepages with the button the comment shows, and update the sentence above it.
+The beta is private. People join by email: the **Get the beta** section of each homepage (`index.html`,
+`fr/index.html`) asks them to write to an iCloud Hide My Email alias with their name, their devices and the email of
+the Apple Account to invite, and the owner adds them as TestFlight testers by hand. That section is the only place for
+the address: every other page links to it (`./#get`). The privacy page (`privacy.html`, `fr/privacy.html`) says what
+happens to those emails.
+
+To keep the address away from scrapers, it is not written whole in the HTML: a small inline script after the
+`beta-mail` placeholder joins its parts into a `mailto:` link with a subject and a body listing what to include
+(in the page's language), and a `<noscript>` fallback spells it out with "at" and "dot". Change the address, subject
+and body in both homepages together.
+
+### Public TestFlight link (possible later option)
+
+TestFlight can also give a public link. If the owner switches to it, replace the `beta-soon` paragraph, its script and
+the paragraph after it under the `<!-- testflight -->` comment in both homepages with the button the comment shows,
+update the sentence above it and the privacy pages.
 
 ## Regenerating the pictures
 

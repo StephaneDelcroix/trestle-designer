@@ -166,9 +166,20 @@
     <section id="get" class="get" aria-labelledby="get-title">
       <h2 id="get-title">Obtenir la bêta</h2>
       <p class="platforms">iPhone, iPad et Mac</p>
-      <p>La bêta publique de Trestle Designer, <a href="fr/releases.html">version <span data-fact="version">0.4.0</span></a>, ouvre bientôt sur TestFlight. L'app nécessite iOS&nbsp;17, iPadOS&nbsp;17, ou macOS&nbsp;26 sur un Mac à puce Apple. Son interface, ses plans et ses rapports sont en français et en anglais.</p>
+      <p>La bêta privée de Trestle Designer, <a href="fr/releases.html">version <span data-fact="version">0.4.0</span></a>, ouvre bientôt sur TestFlight. L'app nécessite iOS&nbsp;17, iPadOS&nbsp;17, ou macOS&nbsp;26 sur un Mac à puce Apple. Son interface, ses plans et ses rapports sont en français et en anglais.</p>
       <!-- testflight : le lien public TestFlight, quand il existera, remplacera ce paragraphe (ici et dans index.html) : <div class="actions"><a class="button primary" href="…">Rejoindre la bêta sur TestFlight</a></div> -->
-      <p class="beta-soon">Lien public de la bêta bientôt disponible. <a href="fr/releases.html">Voir ce qu'apporte chaque version</a>.</p>
+      <p class="beta-soon">Pour y participer, écrivez à <span id="beta-mail" class="beta-mail"><noscript>carotid-blight.54 arobase icloud point com</noscript></span>.</p>
+      <script>
+        (function () {
+          var slot = document.getElementById("beta-mail");
+          var to = ["carotid-blight", "54"].join(".") + "\u0040" + ["icloud", "com"].join(".");
+          var link = document.createElement("a");
+          link.href = "mailto:" + to + "?subject=" + encodeURIComponent("Bêta de Trestle Designer") + "&body=" + encodeURIComponent("Bonjour,\r\n\r\nJ'aimerais participer à la bêta de Trestle Designer.\r\n\r\nNom : \r\nAppareils (iPhone, iPad, Mac) : \r\nAdresse e-mail du compte Apple à inviter, si elle est différente de celle-ci : \r\n\r\nMerci !\r\n");
+          link.textContent = to;
+          slot.replaceChildren(link);
+        })();
+      </script>
+      <p>Indiquez votre nom, vos appareils (iPhone, iPad, Mac) et, si elle est différente, l'adresse e-mail du compte Apple à inviter. Les invitations arrivent par TestFlight&nbsp;: la bêta ouvre dès que la première version passe la vérification d'Apple, bientôt. <a href="fr/releases.html">Voir ce qu'apporte chaque version</a>.</p>
       <p>Une seule app&nbsp;: vos conceptions s'ouvrent sur chaque appareil, et les outils s'adaptent à l'écran.</p>
       <div class="devices">
         <figure class="mac"><div class="print"><img src="img/fr-model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer sur Mac&nbsp;: le tréteau à cinq pieds en 3D à côté de l'inspecteur."></div><figcaption>Mac&nbsp;: l'inspecteur, les menus et les raccourcis clavier.</figcaption></figure>
