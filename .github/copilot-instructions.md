@@ -29,7 +29,7 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 
 - The app's **Blueprint** palette, dark: CSS custom properties at the top of `styles.css` (`--night`, `--paper`,
   `--ink`, `--hidden`, `--construction`, `--dimension`, `--notch` — the one warm colour). Screenshots are Blueprint
-  *light* with the wood material so they stand out.
+  *light* with the design's material (oiled oak) so they stand out.
 - Type: **Osifont** (ISO 3098 technical lettering) for drafting elements and headings, **Atkinson Hyperlegible Next**
   for text; both self-hosted in `fonts/` (licences in `fonts/README.md`). The site makes no third-party requests.
 - Hero: title top-aligned, the isometric drawing draws itself in; the title block sits under the text, next to the
@@ -37,8 +37,8 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
   `prefers-reduced-motion: no-preference`.
 - No build step: `index.html`, `features.html`, `example.html`, `releases.html`, `support.html`, `privacy.html`,
   their French versions in `fr/`, `styles.css`, `site.js`. Keep each locale pair's copy and language links in sync.
-- Sample design everywhere: `examples/five-legs.trestle` in the app repository (5 legs, 696 × 684 × 800 mm, knot at
-  450 mm, 70 × 70 mm dévers).
+- Sample design everywhere: `examples/five-legs.trestle` in the app repository (5 legs in oiled oak, 696 × 684 × 800 mm,
+  knot at 450 mm, 70 × 70 mm dévers).
 - No claims like "no screws or glue". The caption of the explode animation does not say "scroll".
 
 ## Checking
