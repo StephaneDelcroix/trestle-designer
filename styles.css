@@ -254,7 +254,6 @@ footer a { color: var(--ink-2); }
 .download-list ul { list-style: none; margin: 0; padding: 0; }
 .download-list li { margin-bottom: .5rem; }
 .download-list a { overflow-wrap: anywhere; }
-.download-readme { margin-top: 1.5rem; }
 /* photos of the real build: a 16:9 and a 9:16 photo side by side at the same height */
 .progress-photos { margin-top: 2rem; max-width: 64rem; }
 .progress-photos > div { display: grid; grid-template-columns: minmax(0, 256fr) minmax(0, 81fr); gap: 6px; }
