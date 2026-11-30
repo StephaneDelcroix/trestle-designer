@@ -1,0 +1,38 @@
+name: Suggestion from the app
+description: Suggest an improvement to Trestle Designer, from the app's Suggest an Improvement command.
+title: "Suggestion: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Anyone can read it and the files you attach.
+
+        Trestle Designer filled in the System field below. Describe your idea, check what the issue says, and submit it. You can write in English or in French.
+
+        *Cette demande est publique : tout le monde peut la lire, ainsi que les fichiers joints. Vous pouvez écrire en français.*
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Your suggestion
+      description: What would you like Trestle Designer to do, or do differently?
+      placeholder: Show the angle of each notch on the 1:1 templates.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What for?
+      description: What you are building or trying to do, and how it would help. Optional.
+      placeholder: I cut the notches with a hand saw and set a bevel gauge from the template.
+  - type: textarea
+    id: files
+    attributes:
+      label: Pictures or designs
+      description: Optional. Drag a sketch, a screenshot or a zipped design into this box (GitHub takes .zip files, not .trestle). On iPhone and iPad, tap the box, then attach from Photos or Files.
+  - type: textarea
+    id: system
+    attributes:
+      label: System
+      description: The app's version, the system, the device's model, the language and the units, as the app wrote them.
+      render: text
