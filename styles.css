@@ -211,8 +211,10 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .get .actions { margin: 1.5rem 0 1rem; }
 .get .beta-soon { margin: 1.5rem 0; font-weight: 600; }
 
-/* prose pages (support, privacy) */
-.prose { max-width: 46rem; }
+/* prose pages (support, privacy, releases): the section spans the sheet, the text keeps a reading measure (75–90 characters) */
+main > .prose:first-child { --measure: 40em; }   /* not the features page's closing section, which keeps that page's measure */
+.prose .lead { max-width: 36em; }
+.prose .fabrication-note p { max-width: var(--measure); }
 .prose h1 { margin-bottom: 2rem; }
 .prose h2 { margin-top: 2.5rem; }
 .prose h3 { margin-top: 2rem; font-size: 1.25rem; }
@@ -221,7 +223,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
 .prose dt { font-weight: 600; margin-top: 1.25rem; }
 .prose dd { margin: .25rem 0 0; color: var(--ink-2); max-width: var(--measure); }
 .release-notes article { border-top: 1px solid var(--rule); margin-top: 2rem; }
-.release-trestle { margin: 1.5rem 0 0; max-width: 26rem; }
+.release-trestle { margin: 1.5rem 0 0; max-width: 32rem; }
 .release-trestle img { display: block; width: 100%; height: auto; }
 
 footer {
