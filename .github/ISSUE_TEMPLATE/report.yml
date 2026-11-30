@@ -1,0 +1,31 @@
+name: Report from the app
+description: Report a problem with a design, from Trestle Designer's Report an Issue command.
+title: "Report: "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public.** Anyone can read it and download the files you attach, your design included.
+
+        Trestle Designer filled in this form and saved a report: a zip with your design, its plans, templates and 3D models, and the details below. Attach it here, check what the issue says, and submit it.
+  - type: textarea
+    id: description
+    attributes:
+      label: What went wrong?
+      description: What you did, what you expected, and what you got instead.
+      placeholder: The notch on leg A is deeper than the drawing says.
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Drag the zip that Trestle Designer saved into this box. On iPhone and iPad, tap the box, then attach the zip from Files.
+      placeholder: Drop the report zip here.
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: System
+      description: The app's version, the system, the device's model, the language and the units, as the app wrote them.
+      render: text

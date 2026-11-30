@@ -53,3 +53,10 @@ repository `StephaneDelcroix/trestle-designer-src` (local `~/Projects/trestle-de
 No invite form: the beta opens with TestFlight's public link, once a build passes beta
 review. Until then the "Get the beta" section of `index.html` and `fr/index.html` says the link is coming soon; that
 section is the only place for the link (other pages link to `./#get`). See the README › Public TestFlight link.
+
+## Reports from the app
+
+`.github/ISSUE_TEMPLATE/report.yml` (label `report`) is the form the app's Report an Issue command opens, filled in
+through the URL: `template=report.yml`, `title`, and the field ids `description` and `system`. Those ids are the app's
+(`IssueReport.NewIssueUrl` in the app repository): rename them in both repositories at once. The user attaches the zip
+the app saved (design, everything Export Everything writes, system details) in the `report` field. Issues are public.
