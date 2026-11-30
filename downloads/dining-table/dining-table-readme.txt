@@ -43,16 +43,17 @@ prints them: the assembly (sheet 1, scale 1:10), then each leg type on its own s
 (the whole leg with its faces, cut table and steps, then the details). Each sheet
 gives its scales; print at 100%, not fit-to-page.
   dining-table-leg-A-A3.pdf: leg A alone, sheets 2 to 3 of the set
-  dining-table-leg-A-templates-1to1-A4.pdf: leg A's sleeve templates, 9 A4 pages
+  dining-table-leg-A-templates-1to1-A4.pdf: leg A's sleeve templates, 7 A4 pages
   dining-table-leg-B-A3.pdf: leg B alone, sheets 4 to 5 of the set
-  dining-table-leg-B-templates-1to1-A4.pdf: leg B's sleeve templates, 10 A4 pages
+  dining-table-leg-B-templates-1to1-A4.pdf: leg B's sleeve templates, 7 A4 pages
 Templates: full-size (1:1) sleeves on A4 pages, no printer calibration applied; the first
 page says where each one goes. Cut each one out, fold it on the arris lines and wrap it
 around the stock at the distance from the foot printed on it. Print at 100%, not
 fit-to-page, and measure the 100 mm bar on any page before transferring any marks.
 DXF: dining-table.dxf, AutoCAD R2000, millimetres, the whole design at 1:1 in one drawing:
-the assembly views, each leg type with its dimensions, cut table and steps, and the sleeve
-templates on their own layers (cut, fold, mark and text).
+the assembly views, then each leg type with its dimensions, its faces unfolded (their
+centre lines on TEMPLATE_CENTER), its end view, cut table and steps. The sleeve templates
+are paper only (the PDF).
 STL: The full-size assembled base (dining-table.stl) and complete-table
 visualization (dining-table-complete-table-visualization.stl) are in millimetres.
 These visualization meshes have separate, unjoined shells; neither is a
