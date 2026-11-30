@@ -45,6 +45,8 @@
     }
   }, { threshold: 0.25 });
   for (const v of videos) {
+    // no sound: the captions are the steps, shown whatever the browser's own caption setting (Safari's hides them)
+    for (const t of v.querySelectorAll("track[default]")) if (t.track) t.track.mode = "showing";
     v.addEventListener("pause", () => { if (ours.has(v)) ours.delete(v); else v.dataset.held = "1"; });
     v.addEventListener("play", () => { delete v.dataset.held; });
     seen.observe(v);
