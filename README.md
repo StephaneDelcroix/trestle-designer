@@ -47,11 +47,13 @@ The home-page drawings and feature illustrations show `examples/five-legs.trestl
 edited). Change the design there and rerun the updater. It also copies that design to
 `downloads/five-leg-trestle.trestle`, which the home page's title block offers as a download.
 
-**Drawings** (Blueprint dark drawing palette, from the model, no app needed). In the app repository:
+**Drawings** (Blueprint dark drawing palette, from the model, no app needed). The drawings with words come in each
+language of the site: the French pages show the `-fr` files (`img/leg-a-fr.svg`, `img/dining-table/*-fr.svg`). In the
+app repository:
 
 ```sh
 dotnet run eng/site-art.cs -- /tmp/site-art            # optional 2nd argument: another .trestle file
-cp /tmp/site-art/leg-a.svg img/                         # leg development (template)
+cp /tmp/site-art/leg-a*.svg img/                        # the whole leg, from its leg sheet: leg-a.svg, leg-a-fr.svg
 cp /tmp/site-art/explode-*.svg img/explode/             # 24 frames, smoothstep from assembled to apart (ExplodeOffsets 2.0)
 ```
 
@@ -96,7 +98,8 @@ dotnet run -p:ReleaseBuild=true eng/site-dining-table.cs -- /tmp/dining-table
 ```
 
 It reads `examples/dining-table.trestle` in the app repository; `-p:ReleaseBuild=true` keeps the sheets' title blocks
-at the released version instead of a development build stamp. Copy the generated SVGs and WebP to `img/dining-table/`,
+at the released version instead of a development build stamp. Copy the generated SVGs and WebP to `img/dining-table/`
+(the drawings with words come twice: `-fr` before the extension for the French pages),
 and the files listed under `downloads` in the generated `dining-table-facts.json` to `downloads/dining-table/`
 (remove any others). The example's data is independent of the five-leg home page and its release updater.
 
