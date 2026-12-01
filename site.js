@@ -28,3 +28,28 @@
   reduce.addEventListener("change", request);
   update();
 })();
+
+// Videos that loop (Assemble): play while on screen, unless the reader asked for less motion or paused one; they keep
+// their controls.
+(() => {
+  const videos = [...document.querySelectorAll("video[data-play]")];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  if (!videos.length || !("IntersectionObserver" in window)) return;
+  const ours = new WeakSet();   // pauses made here, not by the reader
+  const pause = v => { if (!v.paused) { ours.add(v); v.pause(); } };
+  const seen = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      const v = e.target;
+      if (e.isIntersecting && !reduce.matches && !v.dataset.held) v.play().catch(() => {});
+      else pause(v);
+    }
+  }, { threshold: 0.25 });
+  for (const v of videos) {
+    // no sound: the captions are the steps, shown whatever the browser's own caption setting (Safari's hides them)
+    for (const t of v.querySelectorAll("track[default]")) if (t.track) t.track.mode = "showing";
+    v.addEventListener("pause", () => { if (ours.has(v)) ours.delete(v); else v.dataset.held = "1"; });
+    v.addEventListener("play", () => { delete v.dataset.held; });
+    seen.observe(v);
+  }
+  reduce.addEventListener("change", () => { if (reduce.matches) videos.forEach(pause); });
+})();
