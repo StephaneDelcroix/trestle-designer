@@ -340,7 +340,7 @@ footer a { color: var(--ink-2); }
 .choices:not(.settings) > .choice { margin-bottom: 3rem; }
 .choice .variants { display: grid; grid-row: span 2; grid-template-rows: subgrid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 1rem; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; }
 .choice .variants figure { margin: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; min-width: 0; }
-.choice .variants img { display: block; width: 100%; height: auto; align-self: center; }
+.choice .variants img { display: block; width: 100%; height: auto; align-self: end; }   /* on its caption, 8 px above it in every panel; the free space goes on top */
 .choice .about { margin-top: 1.25rem; }
 .choice .variants figcaption { text-align: center; font-size: .9rem; margin-top: .5rem; }
 .choice .values { font-family: var(--draft); color: var(--dimension); font-size: 1rem; margin-bottom: .5rem; }
