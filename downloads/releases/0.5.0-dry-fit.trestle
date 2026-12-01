@@ -1,0 +1,36 @@
+{
+  "Format": "Trestle Designer design",
+  "Version": 6,
+  "App": "0.5.0",
+  "Saved": "2026-12-01T08:07:27Z",
+  "Name": "Dry fit",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 4,
+    "BaseRadius": 238.14793873491024,
+    "BaseAspect": 1,
+    "BaseRotation": 45,
+    "KnotHeight": 300,
+    "TotalHeight": 520,
+    "SectionWidth": 45,
+    "SectionThickness": 45,
+    "Section": "Corroye",
+    "AutoPlacement": true,
+    "OffsetAlongFace": 0,
+    "OffsetFromFace": 0,
+    "NotchDepth": 12,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "FullerKnot": true,
+    "StockAllowance": 20,
+    "SizeIsOverall": true
+  },
+  "Material": {
+    "Kind": "Wood",
+    "Color": "#7A5539",
+    "DensityKgM3": 640,
+    "WallThicknessMm": 0,
+    "Species": "walnut",
+    "Finish": "Oiled"
+  }
+}
