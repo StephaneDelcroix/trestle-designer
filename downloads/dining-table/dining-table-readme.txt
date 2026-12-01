@@ -52,8 +52,9 @@ around the stock at the distance from the foot printed on it. Print at 100%, not
 fit-to-page, and measure the 100 mm bar on any page before transferring any marks.
 DXF: dining-table.dxf, AutoCAD R2000, millimetres, the whole design at 1:1 in one drawing:
 the assembly views, then each leg type with its dimensions, its faces unfolded (their
-centre lines on TEMPLATE_CENTER), its end view, cut table and steps. The sleeve templates
-are paper only (the PDF).
+centre lines on TEMPLATE_CENTER, where each crossing leg lands on
+TEMPLATE_ASSEMBLY_DO_NOT_CUT: guides to mark, never cut), its end view, cut table and steps. The sleeve templates are paper
+only (the PDF).
 STL: The full-size assembled base (dining-table.stl) and complete-table
 visualization (dining-table-complete-table-visualization.stl) are in millimetres.
 These visualization meshes have separate, unjoined shells; neither is a
