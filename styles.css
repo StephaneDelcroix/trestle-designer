@@ -36,7 +36,7 @@
   /* the sheet: its width and the margin around it; the drafting grid starts at its top-left corner */
   --sheet: 1241px;                     /* 31 major squares and a line: both edges sit on the grid */
   --frame: var(--gutter);
-  --frame-x: max(var(--frame), round(down, (100% - var(--sheet)) / 2, 1px));
+  --frame-x: max(var(--frame), (100% - var(--sheet)) / 2);
 }
 
 * { box-sizing: border-box; }
@@ -49,14 +49,23 @@ body {
   font: 400 var(--t-body)/1.6 var(--text);
   /* drafting grid: 8 px minor, 40 px major, registered on the sheet's frame (in background-position, 50% is half of
      the width less a square: the same left edge as .sheet's margin) */
-  --grid-x40: max(var(--frame), round(down, 50% - (var(--sheet) - 40px) / 2, 1px));
-  --grid-x8: max(var(--frame), round(down, 50% - (var(--sheet) - 8px) / 2, 1px));
+  --grid-x40: max(var(--frame), 50% - (var(--sheet) - 40px) / 2);
+  --grid-x8: max(var(--frame), 50% - (var(--sheet) - 8px) / 2);
   background:
     linear-gradient(var(--grid-major) 1px, transparent 1px) var(--grid-x40) var(--frame) / 40px 40px,
     linear-gradient(90deg, var(--grid-major) 1px, transparent 1px) var(--grid-x40) var(--frame) / 40px 40px,
     linear-gradient(var(--grid) 1px, transparent 1px) var(--grid-x8) var(--frame) / 8px 8px,
     linear-gradient(90deg, var(--grid) 1px, transparent 1px) var(--grid-x8) var(--frame) / 8px 8px,
     var(--night);
+}
+
+/* on whole pixels where round() exists, so the grid's 1 px lines fall on the sheet's border (elsewhere: unrounded) */
+@supports (width: round(down, 1px, 1px)) {
+  :root { --frame-x: max(var(--frame), round(down, (100% - var(--sheet)) / 2, 1px)); }
+  body {
+    --grid-x40: max(var(--frame), round(down, 50% - (var(--sheet) - 40px) / 2, 1px));
+    --grid-x8: max(var(--frame), round(down, 50% - (var(--sheet) - 8px) / 2, 1px));
+  }
 }
 
 a { color: var(--construction); text-decoration-thickness: 1px; text-underline-offset: .18em; }
@@ -326,8 +335,9 @@ footer a { color: var(--ink-2); }
 .choices { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: 3rem var(--gutter); margin-top: 2.5rem; }
 .choice { border-top: 1px solid var(--rule); padding-top: 1.25rem; min-width: 0; }
 /* the cards of a row share three rows: drawings, their captions, the text; so panels, captions and headings are level */
-.choice:has(> .variants) { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; margin-bottom: 3rem; }
+.choice:has(> .variants) { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; }
 .choices:not(.settings) { row-gap: 0; }   /* the cards' margin spaces the rows: WebKit lets a row-gap leak into subgrid rows */
+.choices:not(.settings) > .choice { margin-bottom: 3rem; }
 .choice .variants { display: grid; grid-row: span 2; grid-template-rows: subgrid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0 1rem; background: var(--paper); border: 1px solid var(--rule); padding: 1rem 1.25rem .75rem; }
 .choice .variants figure { margin: 0; display: grid; grid-row: span 2; grid-template-rows: subgrid; min-width: 0; }
 .choice .variants img { display: block; width: 100%; height: auto; align-self: center; }
