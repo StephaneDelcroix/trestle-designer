@@ -323,7 +323,8 @@ footer a { color: var(--ink-2); }
   /* the drawing stays in view while the section scrolls by; site.js picks the frame */
   .js .scrub { height: 210vh; }
   .js .stage { position: sticky; top: max(1rem, calc(50vh - 22rem)); }
-  .js .explode .copy { position: sticky; top: max(2rem, calc(50vh - 14rem)); }
+  /* pinned, the capitals stay as low as before: the 2rem the copy no longer has and its heading's trimmed leading */
+  .js .explode .copy { position: sticky; top: calc(max(2rem, 50vh - 14rem) + 2rem + .29 * var(--t-h2)); }
 }
 
 @media (max-width: 860px) and (prefers-reduced-motion: no-preference) {
