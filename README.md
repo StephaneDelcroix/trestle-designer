@@ -124,7 +124,7 @@ STL visualization adds plain plate and plank boxes. All 3D models represent soli
 walls or welds; the assembled STL meshes are not single watertight solids. Keep these distinctions visible on the page.
 The command also renders the knot close-up with the app's Metal renderer (`eng/render-3d`, macOS only), viewed from
 above with the tabletop omitted.
-The "Work in progress" photos (`img/dining-table/timber-*.webp`) are the owner's photos, not generated: resize them to
+The "Work in progress" photos (`img/dining-table/timber-*.webp`, `scale-model-*.webp`) are the owner's photos, not generated: resize them to
 WebP with `cwebp -metadata none` and check that no EXIF, GPS or XMP data remains.
 The `.trestle` file carries its material (black steel tube, 3 mm wall): opening it restores it.
 The app warns about this design's 65.6° inclination from vertical; keep that warning alongside the example. Its notches
