@@ -96,8 +96,8 @@ use the `fr-` screenshots.
 ## Dining table example
 
 `example.html` uses the owner's saved dining table geometry, not a preset. The base is four 80 × 80 × 3 mm steel tubes,
-695 mm high with an overall footprint of approximately 2200 × 850 mm, two leg types and a knot at 347.5 mm.
-Its complete-table rendition adds four 350 × 135 × 5 mm
+695 mm high with an overall footprint of approximately 1800 × 750 mm, two leg types and a knot at 347.5 mm.
+Its complete-table rendition adds four 295 × 135 × 5 mm
 steel plates on top of the legs, a centred 2400 × 1050 × 40 mm oak top of six glued planks on the plates, and black paint. The resulting
 table is 740 mm high.
 
@@ -127,8 +127,9 @@ above with the tabletop omitted.
 The "Work in progress" photos (`img/dining-table/timber-*.webp`) are the owner's photos, not generated: resize them to
 WebP with `cwebp -metadata none` and check that no EXIF, GPS or XMP data remains.
 The `.trestle` file carries its material (black steel tube, 3 mm wall): opening it restores it.
-The app warns about this design's deep notch and 69.7° inclination from vertical; keep those warnings alongside the
-example.
+The app warns about this design's 65.6° inclination from vertical; keep that warning alongside the example. Its notches
+are half the tube (40 mm). The page's tipping loads are calculated from the design's feet and
+weights, not tested on the built table.
 
 ## Releases
 
