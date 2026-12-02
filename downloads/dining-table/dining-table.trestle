@@ -2,13 +2,13 @@
   "Format": "Trestle Designer design",
   "Version": 2,
   "App": "0.5.0",
-  "Saved": "2026-12-01T11:45:26Z",
+  "Saved": "2026-12-02T13:29:43Z",
   "Name": "Dining table",
   "Units": "Metric",
   "Parameters": {
     "LegCount": 4,
-    "BaseRadius": 1247.0522159474297,
-    "BaseAspect": 0.3592045774329776,
+    "BaseRadius": 1013.4899024332766,
+    "BaseAspect": 0.3812682543242563,
     "BaseRotation": -45,
     "KnotHeight": 347.5,
     "TotalHeight": 695,
@@ -16,7 +16,7 @@
     "SectionThickness": 80,
     "Section": "Devers",
     "AutoPlacement": false,
-    "OffsetAlongFace": 10,
+    "OffsetAlongFace": 13.537,
     "OffsetFromFace": 0,
     "NotchDepth": 10,
     "Layout": "Pinwheel",
@@ -33,8 +33,8 @@
   "Summary": {
     "Legs": 4,
     "LegTypes": 2,
-    "StockToBuyMm": 9248,
-    "WeightKg": 57.03,
+    "StockToBuyMm": 7800,
+    "WeightKg": 48.26,
     "Types": [
       {
         "Name": "A",
@@ -43,15 +43,15 @@
           1,
           3
         ],
-        "LengthMm": 2239.4,
-        "CutStockToMm": 2280,
-        "InclinationDeg": 69.65,
-        "DihedralDeg": 128.81,
+        "LengthMm": 1885.9,
+        "CutStockToMm": 1926,
+        "InclinationDeg": 65.63,
+        "DihedralDeg": 123.79,
         "Notches": 1,
-        "MaxNotchDepthMm": 54.3,
-        "WeightEachKg": 14.3,
-        "SawMiterDeg": 18.48,
-        "SawBevelDeg": 68.49
+        "MaxNotchDepthMm": 40,
+        "WeightEachKg": 12.09,
+        "SawMiterDeg": 18.94,
+        "SawBevelDeg": 64.13
       },
       {
         "Name": "B",
@@ -60,15 +60,15 @@
           2,
           4
         ],
-        "LengthMm": 2303.7,
-        "CutStockToMm": 2344,
-        "InclinationDeg": 69.65,
-        "DihedralDeg": 128.81,
+        "LengthMm": 1933.5,
+        "CutStockToMm": 1974,
+        "InclinationDeg": 65.63,
+        "DihedralDeg": 123.79,
         "Notches": 1,
-        "MaxNotchDepthMm": 54.3,
-        "WeightEachKg": 14.22,
-        "SawMiterDeg": 61.93,
-        "SawBevelDeg": 42.35
+        "MaxNotchDepthMm": 40,
+        "WeightEachKg": 12.04,
+        "SawMiterDeg": 58.33,
+        "SawBevelDeg": 38.18
       }
     ]
   }
