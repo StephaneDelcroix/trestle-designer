@@ -29,7 +29,7 @@ Estimated weight (rounded to 0.5 kg):
   Base (steel tubes only): 48.5 kg, the app's hollow-section estimate, without welds, paint or fasteners
   4 steel plates 295 x 135 x 5 mm (7850 kg/m3): 6.5 kg
   Oak top 2400 x 1050 x 40 mm (air-dried European oak, assumed 700 kg/m3): 70.5 kg
-  Total: 125 kg
+  Total: 125.5 kg
 
 The exported meshes describe solid outer geometry:
 they do not model the tube cavities, wall cuts, weld beads or assembly tolerances.
