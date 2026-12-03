@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Funciones: Trestle Designer</title>
+  <meta name="description" content="Todas las opciones que definen un caballete Buenos Aires en Trestle Designer: patas, huella, alturas, sección, cruce y colocación, modelos, material y unidades, y cómo se guardan tus diseños.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/features.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/features.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/features.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/features.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/features.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/features.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/features.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/features.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="es/features.html#main">Ir al contenido</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="es/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Idioma">
+      <a href="features.html" lang="en">EN</a>
+      <a href="fr/features.html" lang="fr">FR</a>
+      <a href="de/features.html" lang="de">DE</a>
+      <a href="es/features.html" lang="es" aria-current="page">ES</a>
+      <a href="it/features.html" lang="it">IT</a>
+      <a href="nl/features.html" lang="nl">NL</a>
+      <a href="pt/features.html" lang="pt-BR">PT</a>
+    </nav>
+    <nav aria-label="Navegación principal">
+      <a href="es/features.html" aria-current="page">Funciones</a>
+      <a href="es/example.html">Ejemplo</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/#get">Obtener la beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="title">
+      <h1 id="title">Funciones</h1>
+      <p class="lead">Todas las opciones que definen un caballete Buenos Aires, con los nombres que usa la app en el panel de parámetros.</p>
+      <p>Lo que obtienes con ellas está en la página de inicio: <a href="es/#outputs">todo lo que necesitas para cortarlo</a>.</p>
+      <h2 id="design-title">Diseña tu caballete</h2>
+      <div class="choices">
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/legs-3.svg" width="240" height="341" loading="lazy" alt="Un caballete de tres patas."><figcaption>3</figcaption></figure>
+            <figure><img src="img/features/legs-4.svg" width="240" height="341" loading="lazy" alt="Un caballete de cuatro patas."><figcaption>4</figcaption></figure>
+            <figure><img src="img/features/legs-6.svg" width="240" height="341" loading="lazy" alt="Un caballete de seis patas."><figcaption>6</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Patas</h3>
+            <p class="values">De 3 a 12 patas</p>
+            <p>Tres patas forman un taburete, cuatro un caballete de carpintero, cinco o más una base de mesa. Cada pata se apoya en una cara de una pirámide imaginaria.</p>
+          </div>
+        </article>
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/base-square.svg" width="240" height="171" loading="lazy" alt="Vista superior de una base cuadrada."><figcaption>Cuadrado</figcaption></figure>
+            <figure><img src="img/features/base-rectangle.svg" width="240" height="171" loading="lazy" alt="Vista superior de una base rectangular."><figcaption>Rectángulo</figcaption></figure>
+            <figure><img src="img/features/base-ellipse.svg" width="240" height="171" loading="lazy" alt="Vista superior de una base de cinco patas estirada sobre una elipse."><figcaption>Proporción de la elipse</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Huella</h3>
+            <p class="values">Base regular · Forma · De frente · Medidas de</p>
+            <p>Con una base regular, muescas en espiral y sin desplazamiento del tablero, todas las patas son idénticas. Desactiva Base regular para estirarla: un rectángulo o un rombo con cuatro patas, una proporción de elipse con otros números de patas. Las patas se reparten entonces en dos tipos o más, cada uno con su plano.</p>
+            <p>Elige si una esquina o un lado queda de frente. Indica el ancho y el fondo de la pirámide, o las medidas exteriores: el exterior de las patas, el espacio que ocupa el caballete.</p>
+          </div>
+        </article>
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/knot-half.svg" width="240" height="317" loading="lazy" alt="Patas que se cruzan a la mitad de la altura total."><figcaption>½</figcaption></figure>
+            <figure><img src="img/features/knot-two-thirds.svg" width="240" height="317" loading="lazy" alt="Patas que se cruzan a dos tercios de la altura total."><figcaption>⅔</figcaption></figure>
+            <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Patas que se cruzan arriba del todo."><figcaption>Arriba</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Alturas</h3>
+            <p class="values">Altura total · Altura del cruce · Desplazamiento del tablero</p>
+            <p>La altura total es la del corte a nivel superior. La altura del cruce es donde se cruzan las patas: ½ da el caballete clásico, ⅔ una parte superior más baja y más ancha, y Arriba cruza las patas justo en la cabeza. Escribe una altura para cualquier valor intermedio.</p>
+            <p>El desplazamiento del tablero lo mueve respecto al centro de los pies, de lado y de delante atrás, para una mesa en voladizo: las patas se inclinan para sostenerlo y los pies se quedan donde están. El panel de parámetros indica cuánto sobresale la cabeza de las patas respecto a los pies. Cuando el centro del tablero sobrepasa los pies, los planos y la lista de corte indican qué patas hay que fijar al suelo.</p>
+          </div>
+        </article>
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/profile-square-edged.svg" width="320" height="235" loading="lazy" alt="Extremo de una pata escuadrada: un rectángulo contra las caras de la pirámide, con su muesca."><figcaption>Escuadrada</figcaption></figure>
+            <figure><img src="img/features/profile-planed.svg" width="320" height="235" loading="lazy" alt="Extremo de una pata cepillada: un paralelogramo contra las caras de la pirámide, con su muesca."><figcaption>Cepillada</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Sección de las patas</h3>
+            <p class="values">Ancho sobre la cara · Espesor · Sección</p>
+            <p>Usa madera de sección cuadrada o rectangular. Las patas escuadradas conservan la sección de la madera tal como la compraste, y la geometría fija la profundidad de las muescas. Las patas cepilladas se cepillan al ángulo entre las caras de la pirámide, para un cruce más limpio con muescas menos profundas; tú eliges la profundidad de las muescas.</p>
+          </div>
+        </article>
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/notches-pinwheel.svg" width="320" height="398" loading="lazy" alt="Cuatro patas separadas, cada una con una muesca."><figcaption>Espiral</figcaption></figure>
+            <figure><img src="img/features/notches-alternating.svg" width="320" height="398" loading="lazy" alt="Cuatro patas separadas: dos patas enteras y dos con dos muescas cada una."><figcaption>Alternado</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Cruce</h3>
+            <p class="values">Muescas · Giro</p>
+            <p>Muescas en espiral: cada pata lleva la muesca de la siguiente; en una base regular, todas las patas son idénticas. Alternado, para un número par de patas: una pata de cada dos queda entera y las demás llevan dos muescas, así que hay dos tipos de pata.</p>
+            <p>Elige si el cruce gira a la derecha o a la izquierda; uno es la imagen especular del otro.</p>
+            <p>La app averigua cómo se ensamblan las patas: por partes, una pata al final desde arriba, o todas a la vez por un camino que ha comprobado. Cuando no se pueden ensamblar de ningún modo, indica qué patas retienen a otra y qué puede liberarlas.</p>
+          </div>
+        </article>
+        <article class="choice">
+          <div class="variants">
+            <figure><img src="img/features/placement-automatic.svg" width="320" height="263" loading="lazy" alt="Extremo de una pata con su arista sobre la arista de la pirámide."><figcaption>Automática</figcaption></figure>
+            <figure><img src="img/features/placement-offset.svg" width="320" height="263" loading="lazy" alt="Extremo de una pata desplazada 10 mm sobre la cara de la pirámide y separada de ella: su muesca es menos profunda."><figcaption>Desplazamiento sobre la cara y separación</figcaption></figure>
+          </div>
+          <div class="about">
+            <h3>Colocación</h3>
+            <p class="values">Colocación automática · Desplazamiento sobre la cara · Separación de la cara</p>
+            <p>La colocación automática sigue la montea clásica. Desactívala para mover las patas: un desplazamiento sobre la cara hace las muescas más o menos profundas, y una separación de la cara abre un hueco en el corazón del cruce.</p>
+          </div>
+        </article>
+      </div>
+      <div class="choices settings">
+        <article class="choice">
+          <h3>Partir de</h3>
+          <p class="values">Modelos</p>
+          <p>Empieza con un trípode en esquina de cubo, un caballete largo, un soporte hexagonal, una mesa auxiliar en voladizo o una base de mesa de comedor, o con uno de tus propios diseños, y ajústalo. Obtienes una copia; el original nunca cambia.</p>
+        </article>
+        <article class="choice">
+          <h3>Material</h3>
+          <p class="values">Especies de madera · Acero · Acero inoxidable · Aluminio · Impresión 3D</p>
+          <p>Cada diseño tiene su propio material, elegido en la sección Taller del panel de parámetros y guardado en su archivo: su color en la vista 3D, su densidad para el peso y el espesor de pared del tubo para el metal hueco. La madera viene en especies (roble, haya, nogal, abeto Douglas y más), en bruto, al aceite o pintada, cada una con su color, su densidad y su veta en 3D; el metal es acero, acero inoxidable o aluminio, cada uno con sus acabados; la impresión 3D es para maquetas. El metal añade notas de soldadura a los planos de las patas. La <a href="es/example.html">mesa de comedor</a> tiene una base de acero.</p>
+        </article>
+        <article class="choice">
+          <h3>Marco del cruce</h3>
+          <p class="values">Automático · Ninguno · Collar · Anillo interior · Dos collares · Pletinas de acero · Bloque de madera</p>
+          <p>Cuando las patas apenas encajan, o no encajan en absoluto (muescas poco profundas, patas separadas de sus caras), un marco en el hueco del cruce las sujeta: un collar justo debajo del cruce, un anillo interior más abajo, o dos collares, debajo y encima. Está hecho de pletinas de acero soldadas en sus esquinas a inglete, o de un bloque de madera labrado con las mismas caras. Por defecto, la app solo añade un collar cuando el cruce lo necesita, y el panel de parámetros indica si lo necesita y por qué. Los planos le dedican una hoja propia, con su sección y sus caras desarrolladas, y cada pletina extendida cuando la hoja tiene espacio; el DXF, el STL y la lista de corte lo incluyen. Cómo fijes las patas al marco lo decides tú.</p>
+        </article>
+        <article class="choice">
+          <h3>Unidades</h3>
+          <p class="values">Métrico · Imperial</p>
+          <p>Trabaja en milímetros o en pulgadas, con fracciones de hasta 1/64&Prime; o con decimales. Escribe operaciones como <code>600 + 40</code> o <code>3 1/2"</code>.</p>
+        </article>
+        <article class="choice">
+          <h3>Margen por extremo</h3>
+          <p class="values">Taller</p>
+          <p>Añade longitud a cada extremo de la madera en la lista de corte, para el ancho de corte (kerf) y el escuadrado de los extremos. Los planos y las plantillas conservan la longitud exacta.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="prose" aria-labelledby="files-title">
+      <h2 id="files-title">Conserva tus diseños</h2>
+      <p>Guarda y vuelve a abrir archivos <code>.trestle</code>, cambia el nombre de un diseño o guarda una copia para probar una variante. Deshacer y Rehacer te permiten comparar cambios sin empezar de nuevo. El último diseño se restaura al abrir la app.</p>
+      <p>Elige una carpeta de diseños en Ajustes, Diseños. Para usar los mismos diseños en tu iPhone, tu iPad y tu Mac, elige la misma carpeta de iCloud Drive en cada uno; tus diseños actuales se copian allí. Si un diseño guardado ha cambiado en otro lugar, la app te pregunta qué hacer en vez de sustituirlo sin avisar.</p>
+      <p>Pon nombre a un diseño en muchas escrituras: chino, japonés, coreano, árabe, hebreo, hindi, tailandés y muchas más aparecen en los planos y las plantillas tal como los escribiste, de derecha a izquierda cuando se leen así.</p>
+      <p>Un archivo <code>.trestle</code> es JSON en texto plano: los parámetros, el material y un resumen del resultado. Al abrir un diseño se restaura su material.</p>
+      <p>En el primer inicio, una breve visita guiada te acompaña por un diseño: añadir una pata, hacerlo más alto, mirarlo, desmontarlo y exportar sus planos. Repítela desde el menú Ayuda, o desde el menú del título del diseño en iPhone y iPad.</p>
+      <p><a href="es/#get">Obtén la beta</a> para probarlo.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Pie de página">
+      <a href="es/releases.html">Versiones</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/privacy.html">Privacidad</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

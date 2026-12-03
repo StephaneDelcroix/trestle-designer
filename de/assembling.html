@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Einen Bock zusammensetzen: Trestle Designer</title>
+  <meta name="description" content="Wie man einen Buenos-Aires-Bock zusammensetzt: die Reihenfolge, die die App für deinen Entwurf berechnet, die Montageschritte zum Drucken, die Beine, die sich in 3D zusammenfügen, und Tipps für die Werkstatt.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/assembling.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/assembling.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/assembling.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/assembling.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/assembling.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/assembling.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="de/assembling.html#main">Zum Inhalt springen</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="de/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Sprache">
+      <a href="assembling.html" lang="en">EN</a>
+      <a href="fr/assembling.html" lang="fr">FR</a>
+      <a href="de/assembling.html" lang="de" aria-current="page">DE</a>
+      <a href="es/assembling.html" lang="es">ES</a>
+      <a href="it/assembling.html" lang="it">IT</a>
+      <a href="nl/assembling.html" lang="nl">NL</a>
+      <a href="pt/assembling.html" lang="pt-BR">PT</a>
+    </nav>
+    <nav aria-label="Hauptnavigation">
+      <a href="de/features.html">Funktionen</a>
+      <a href="de/example.html">Beispiel</a>
+      <a href="de/support.html">Hilfe</a>
+      <a href="de/#get">Beta erhalten</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Einen Bock zusammensetzen</h1>
+      <p class="lead">Ein Buenos-Aires-Bock hält allein durch seine Ausklinkungen: Jedes Bein ist zwischen seinen Nachbarn verriegelt. Das macht ihn stabil, und deshalb kommt es auf die Reihenfolge an, in der man die Beine zusammensetzt.</p>
+      <p>Trestle Designer berechnet diese Reihenfolge aus den Beinen, die du zuschneidest: welche Beine sich von den anderen lösen, in welche Richtung sie gleiten und wie weit ihre Ausklinkungen dabei im Eingriff bleiben. Jeder Entwurf bekommt seine eigene Reihenfolge.</p>
+
+      <figure class="template">
+        <video src="img/assembly/five-legs-assemble.mp4" poster="img/assembly/five-legs-assemble.webp" width="1600" height="1200" muted loop playsinline controls preload="metadata" data-play aria-label="Die fünf Beine des Bocks von der Startseite fügen sich Schritt für Schritt zusammen, in der Reihenfolge, die die App angibt, die bewegten Beine in Blau."><track kind="captions" src="img/assembly/five-legs-assemble.de.vtt" srclang="de" label="Deutsch" default></video>
+        <figcaption>Der Bock von der Startseite fügt sich zusammen, wie ihn „Zusammenbau“ in der App zeigt.</figcaption>
+      </figure>
+
+      <h2 id="order">Die Reihenfolge, die die App angibt</h2>
+      <p>Der Inspektor zeigt, wie sich die Beine deines Entwurfs zusammensetzen lassen, und den letzten Schritt. Es gibt vier Fälle.</p>
+      <dl>
+        <dt>In Teilen</dt>
+        <dd>Kein Bein kommt allein als letztes hinein: Die Beine auf beiden Seiten halten es. Der Knoten lässt sich mit einer einzigen geraden Gleitbewegung in zwei Gruppen benachbarter Beine trennen, jede Gruppe ebenso, bis zu einzelnen Beinen. Setze die Gruppen zusammen und schiebe sie dann ineinander. Die meisten Böcke mit vier oder mehr Beinen werden so zusammengesetzt.</dd>
+        <dt>Ein beliebiges Bein zuletzt, von oben (oder Zuletzt von oben, mit den Beinen, die es können)</dt>
+        <dd>Dieselben Schritte, und einige Beine lassen sich auch allein als letzte von oben einsetzen. Dreibeine fügen sich oft so zusammen.</dd>
+        <dt>Alle Beine auf einmal</dt>
+        <dd>Kein Bein und keine Gruppe von Beinen kommt allein hinein: Führe alle gleichzeitig zusammen, Stück für Stück. Mit einem höheren Knoten lässt sich der Entwurf vielleicht in Teilen zusammensetzen.</dd>
+        <dt>Nicht verriegelt</dt>
+        <dd>Einige Beine gleiten von selbst heraus: Nichts hält sie. Leime oder verschraube sie, oder ändere die Ausklinkungen.</dd>
+      </dl>
+      <p>Das Video oben zeigt, wie sich der Bock von der Startseite in der Reihenfolge zusammenfügt, die die App für ihn angibt; seine Untertitel nennen jeden Schritt, so wie die App ihn über der Ansicht anzeigt. Die Schritte:</p>
+      <!-- assembly-steps -->
+      <ol>
+        <li>1A waagerecht in 5A schieben; die Füße bleiben auf dem Boden.</li>
+        <li>4A waagerecht in 1A + 5A schieben; die Füße bleiben auf dem Boden.</li>
+        <li>2A waagerecht in 3A schieben; die Füße bleiben auf dem Boden.</li>
+        <li>Letzter Schritt: 2A + 3A in 1A + 4A + 5A absenken, 46,2° gegen die Waagerechte.</li>
+        <li>Prüfen: jede Ausklinkung geschlossen, jeder Fuß am Boden</li>
+      </ol>
+      <!-- /assembly-steps -->
+
+      <h2 id="steps">In der Werkstatt folgen</h2>
+      <p>Jedes Bein hat einen Namen: seine Nummer, ab 1 rund um den Bock, und seinen Typ, den Buchstaben seines Plans (1A, 2B). Die Namen stehen auf den Beinblättern, den Schablonen und in der 3D-Ansicht, neben den Montagemarken, die zeigen, wo jeder Nachbar anliegt. Schreib sie beim Zuschneiden auf die Beine.</p>
+      <p><strong>Montageschritte</strong> („Ablage“ > „Exportieren“ > „Montageschritte“; auch von „Alles exportieren“ geschrieben) ist ein eigenes PDF: ein Bild je Schritt, die bewegten Beine in Blau, ihre Gleitrichtung in Rot und wie weit ihre Ausklinkungen im Eingriff bleiben. Seine letzte Seite zeigt, wo die Füße stehen, mit den Abständen zwischen ihnen, zum Anreißen auf dem Boden oder auf einer Sperrholzplatte.</p>
+      <p>Schalte in der App <strong>Zusammenbau</strong> neben „Explosionsansicht“ ein, in der Symbolleiste oder im Menü „Darstellung“: Die Beine fügen sich in der 3D-Ansicht Schritt für Schritt zusammen, der Schritt steht darüber, immer wieder, bis du es ausschaltest. Dreh den Bock, während er läuft.</p>
+
+      <h2 id="tips">Bevor du beginnst</h2>
+      <ul>
+        <li>Lege die Beine der Reihe nach aus, jeden Fuß nahe seinem Platz.</li>
+        <li>Bei Holz: Brich die Kanten jeder Ausklinkung, etwa 1&nbsp;mm, und setze den ganzen Knoten trocken zusammen, bevor du leimst oder schraubst. Dann schleife die Beine und behandle ihre Oberfläche, außer an den Flächen, die du leimst: Im Knoten sind die Ausklinkungen und die Flächen um sie herum danach nicht mehr erreichbar. Wachse die Flächen der Ausklinkungen zuletzt, außer denen, die du leimst.</li>
+        <li>Bei Stahl: Entgrate die Ausklinkungen und entferne die Schlacke, setze trocken zusammen und hefte dann jedes Bein an seinem Platz, bevor du schweißt.</li>
+        <li>Die Ausklinkungen gleiten: Sie werden nie mit dem Hammer eingetrieben. Wenn eine hakt, brich ihre Kanten etwas mehr.</li>
+        <li>Bei langen Beinen, sechs oder mehr Beinen oder Beinen, die alle auf einmal zusammenkommen, hol dir ein zweites Paar Hände: Einer hält die Beine, während der andere sie an ihren Platz führt.</li>
+        <li>Solange die Platte nicht befestigt ist, können die Beine auf dem Weg, auf dem sie kamen, wieder auseinandergleiten: Befestige die Platte oder sichere den Knoten mit einem Stift, bevor du den Bock benutzt.</li>
+      </ul>
+
+      <h2 id="model">Zuerst an einem Modell ausprobieren</h2>
+      <p>Ein maßstäbliches Modell zeigt, wie sich die Beine zusammensetzen lassen, bevor du die echten zuschneidest: Exportiere <strong>Beine für den 3D-Druck</strong> (was dabei entsteht, steht auf der <a href="de/#outputs">Startseite</a>). Die App lässt in jeder Ausklinkung ein Spiel, damit die gedruckten Beine ineinandergleiten („Einstellungen“ > „3D-Druck“; standardmäßig 0,2&nbsp;mm), außer bei einem Bein, das es in Stücke schneiden würde, und der Export weist darauf hin. Drucke zuerst das Passstück, wenn der Export eines schreibt, und behalte das Spiel, das zu deinem Drucker passt.</p>
+      <p>Der <a href="de/example.html">Esstisch</a> kommt mit Beinen, die im Maßstab 1:10 druckfertig sind.</p>
+
+      <aside class="fabrication-note" aria-labelledby="check-title">
+        <h2 id="check-title">Vor dem Schneiden prüfen</h2>
+        <p>Prüfe jedes Maß und jeden Winkel an deinem Holz und probiere eine Verbindung an einem Reststück aus, bevor du die echten Beine zuschneidest. Siehe <a href="de/support.html#check">Hilfe</a>.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Fußzeile">
+      <a href="de/releases.html">Versionen</a>
+      <a href="de/support.html">Hilfe</a>
+      <a href="de/privacy.html">Datenschutz</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>

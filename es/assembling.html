@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Ensamblar un caballete: Trestle Designer</title>
+  <meta name="description" content="Cómo montar un caballete Buenos Aires: el orden que la app calcula para tu diseño, los pasos de montaje para imprimir, las patas ensamblándose en 3D y consejos de taller.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/assembling.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/assembling.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/assembling.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/assembling.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/assembling.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/assembling.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="es/assembling.html#main">Ir al contenido</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="es/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Idioma">
+      <a href="assembling.html" lang="en">EN</a>
+      <a href="fr/assembling.html" lang="fr">FR</a>
+      <a href="de/assembling.html" lang="de">DE</a>
+      <a href="es/assembling.html" lang="es" aria-current="page">ES</a>
+      <a href="it/assembling.html" lang="it">IT</a>
+      <a href="nl/assembling.html" lang="nl">NL</a>
+      <a href="pt/assembling.html" lang="pt-BR">PT</a>
+    </nav>
+    <nav aria-label="Navegación principal">
+      <a href="es/features.html">Funciones</a>
+      <a href="es/example.html">Ejemplo</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/#get">Obtener la beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Ensamblar un caballete</h1>
+      <p class="lead">Un caballete Buenos Aires se sostiene solo con sus muescas: cada pata queda trabada entre sus vecinas. Eso es lo que lo hace resistente, y lo que hace que importe el orden en que se ensamblan las patas.</p>
+      <p>Trestle Designer calcula ese orden a partir de las patas que cortas: qué patas se separan de las demás, en qué dirección se deslizan y cuánto siguen encajadas sus muescas por el camino. Cada diseño tiene su propio orden.</p>
+
+      <figure class="template">
+        <video src="img/assembly/five-legs-assemble.mp4" poster="img/assembly/five-legs-assemble.webp" width="1600" height="1200" muted loop playsinline controls preload="metadata" data-play aria-label="Las cinco patas del caballete de la página de inicio ensamblándose paso a paso, en el orden que da la app, con las patas que se mueven en azul."><track kind="captions" src="img/assembly/five-legs-assemble.es.vtt" srclang="es" label="Español" default></video>
+        <figcaption>El caballete de la página de inicio ensamblándose, tal como lo muestra “Ensamblar” en la app.</figcaption>
+      </figure>
+
+      <h2 id="order">El orden que da la app</h2>
+      <p>El panel de parámetros indica cómo se ensamblan las patas de tu diseño, y el último paso. Hay cuatro casos.</p>
+      <dl>
+        <dt>Por partes</dt>
+        <dd>Ninguna pata entra la última por sí sola: la sujetan las patas de cada lado. El cruce se separa en dos grupos de patas vecinas con un solo deslizamiento recto, y cada grupo igual, hasta llegar a patas sueltas. Ensambla los grupos y después desliza uno dentro del otro. La mayoría de los caballetes de cuatro patas o más se ensamblan así.</dd>
+        <dt>Cualquier pata al final, desde arriba (o Al final, desde arriba, con las patas que pueden)</dt>
+        <dd>Los mismos pasos, y algunas patas también pueden bajarse al final, por sí solas. Es lo habitual en los trípodes.</dd>
+        <dt>Todas las patas a la vez</dt>
+        <dd>Ninguna pata ni grupo de patas entra por sí solo: júntalas todas al mismo tiempo, poco a poco. Con un cruce más alto, el diseño puede ensamblarse por partes.</dd>
+        <dt>Sin trabar</dt>
+        <dd>Algunas patas se salen por sí solas: nada las sujeta. Encólalas o atorníllalas, o cambia las muescas.</dd>
+      </dl>
+      <p>El vídeo de arriba muestra el caballete de la página de inicio ensamblándose en el orden que la app da para él; sus subtítulos indican cada paso, tal como la app lo escribe encima de la vista. Los pasos:</p>
+      <!-- assembly-steps -->
+      <ol>
+        <li>Desliza 1A en 5A en horizontal; los pies quedan en el suelo.</li>
+        <li>Desliza 4A en 1A + 5A en horizontal; los pies quedan en el suelo.</li>
+        <li>Desliza 2A en 3A en horizontal; los pies quedan en el suelo.</li>
+        <li>Último paso: baja 2A + 3A en 1A + 4A + 5A, a 46,2° de la horizontal.</li>
+        <li>Comprueba: cada muesca cerrada, cada pie en el suelo</li>
+      </ol>
+      <!-- /assembly-steps -->
+
+      <h2 id="steps">Seguirlo en el taller</h2>
+      <p>Cada pata tiene un nombre: su número, a partir de 1 alrededor del caballete, y su tipo, la letra de su plano (1A, 2B). Los nombres figuran en las hojas de las patas, las plantillas y la vista 3D, junto a las marcas de montaje que muestran dónde apoya cada vecina. Escríbelos en las patas a medida que las cortas.</p>
+      <p><strong>Pasos de montaje</strong> (Archivo, Exportar, Pasos de montaje; también lo escribe “Exportar todo”) es un PDF aparte: una imagen por paso, las patas que se mueven en azul, su dirección de deslizamiento en rojo y cuánto siguen encajadas sus muescas. Su última página muestra dónde se apoyan los pies, con las distancias entre ellos, para marcarlas en el suelo o en un tablero de contrachapado.</p>
+      <p>En la app, activa <strong>Ensamblar</strong> junto a “Explosionar”, en la barra de herramientas o el menú Visualización: las patas se ensamblan paso a paso en la vista 3D, con el paso escrito encima, una y otra vez hasta que lo desactives. Gira el caballete mientras se ensambla.</p>
+
+      <h2 id="tips">Antes de empezar</h2>
+      <ul>
+        <li>Coloca las patas en orden, cada pie cerca de su sitio.</li>
+        <li>En madera: matiza las aristas de cada muesca, alrededor de 1&nbsp;mm, y monta todo el cruce en seco antes de usar cola o tornillos. Después lija y da el acabado a las patas, salvo las caras que vayas a encolar: dentro del cruce, las muescas y las caras que las rodean ya no son accesibles después. Encera las caras de las muescas al final, salvo las que vayas a encolar.</li>
+        <li>En acero: desbarba las muescas y limpia la escoria, monta en seco y luego puntea cada pata en su sitio antes de soldar.</li>
+        <li>Las muescas se deslizan: nunca se fuerzan a mazazos. Si una se engancha, suaviza sus aristas.</li>
+        <li>Con patas largas, seis patas o más, o patas que se ensamblan todas a la vez, pide ayuda: uno sujeta las patas mientras el otro las guía a su sitio.</li>
+        <li>Mientras el tablero no esté fijado, las patas pueden separarse por donde entraron: fija el tablero, o pasa una clavija por el cruce, antes de usarlo.</li>
+      </ul>
+
+      <h2 id="model">Pruébalo antes en una maqueta</h2>
+      <p>Una maqueta a escala muestra cómo se ensamblan las patas antes de cortar las de verdad: exporta <strong>Patas para impresión 3D</strong> (lo que escribe está en la <a href="es/#outputs">página de inicio</a>). La app deja una holgura en cada muesca para que las patas impresas se deslicen una dentro de otra (Ajustes, Impresión 3D; 0,2&nbsp;mm por defecto), salvo en una pata que quedaría cortada en trozos, y la exportación lo indica. Imprime primero la prueba de ajuste, cuando la exportación escribe una, y quédate con la holgura que le va a tu impresora.</p>
+      <p>La <a href="es/example.html">mesa de comedor</a> incluye sus patas listas para imprimir a escala 1:10.</p>
+
+      <aside class="fabrication-note" aria-labelledby="check-title">
+        <h2 id="check-title">Comprueba antes de cortar</h2>
+        <p>Comprueba cada medida y cada ángulo sobre tu madera, y prueba una unión en un retal antes de cortar las patas de verdad. Consulta la <a href="es/support.html#check">ayuda</a>.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Pie de página">
+      <a href="es/releases.html">Versiones</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/privacy.html">Privacidad</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>

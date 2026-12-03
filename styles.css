@@ -1,4 +1,4 @@
-/* Trestle Designer — Blueprint (dark), the app's own drafting palette */
+/* Trestle Designer — Blueprint, the app's own drafting palette: dark, or light when the system is light */
 
 @font-face { font-family: "Osifont"; src: url("fonts/osifont.woff") format("woff"); font-display: swap; }
 @font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -20,6 +20,9 @@
   --rule: rgba(158, 197, 240, .30);
   --grid: rgba(158, 197, 240, .07);
   --grid-major: rgba(158, 197, 240, .13);
+  --sheet-fill: rgba(12, 35, 64, .55);
+  --hover-fill: rgba(240, 246, 255, .1);
+  --print-shadow: 0 0 0 1px rgba(240, 246, 255, .5), 14px 14px 0 -2px rgba(143, 211, 255, .12);
 
   --draft: "Osifont", "Avenir Next Condensed", "Arial Narrow", sans-serif;
   --text: "Atkinson Next", "Atkinson Hyperlegible", system-ui, sans-serif;
@@ -37,6 +40,42 @@
   --sheet: 1241px;                     /* 31 major squares and a line: both edges sit on the grid */
   --frame: var(--gutter);
   --frame-x: max(var(--frame), (100% - var(--sheet)) / 2);
+  color-scheme: dark;
+}
+
+/* Blueprint light: the page is white drafting film; the drawing panels (hero, paper, downloads) keep the dark paper,
+   the drawings on them being drawn in light ink */
+@media (prefers-color-scheme: light) {
+  :root {
+    --night: #F2F6FB;
+    --ink: #0F2A4A;
+    --ink-2: #3D5A80;
+    --hidden: #5B7BA6;
+    --construction: #1F5FA8;
+    --dimension: #2E7D32;
+    --rule: rgba(31, 78, 134, .2);
+    --grid: rgba(31, 78, 134, .05);
+    --grid-major: rgba(31, 78, 134, .1);
+    --sheet-fill: rgba(255, 255, 255, .6);
+    --hover-fill: rgba(15, 42, 74, .06);
+    --print-shadow: 0 0 0 1px rgba(31, 78, 134, .25), 14px 14px 0 -2px rgba(31, 95, 168, .1);
+    color-scheme: light;
+  }
+  /* the dark paper panels and the drawings in light ink: the dark palette again */
+  .hero, .project-intro, .get, .template, .choice .variants, .view figure:not(.print), .release-trestle, .stage {
+    --night: #0C2340;
+    --ink: #F0F6FF;
+    --ink-2: #B4CBE8;
+    --hidden: #9DB8DD;
+    --construction: #8FD3FF;
+    --dimension: #C8F2C2;
+    --rule: rgba(158, 197, 240, .30);
+    --hover-fill: rgba(240, 246, 255, .1);
+    color: var(--ink);
+  }
+  .view figure:not(.print), .release-trestle, .stage { background: var(--paper); padding: 1rem; }
+  .skip:focus { color: #0C2340; }
+  .button.primary:hover { color: #0C2340; }
 }
 
 * { box-sizing: border-box; }
@@ -98,7 +137,7 @@ p + h2 { margin-top: 2.5rem; }
   border: 1px solid var(--rule);
   outline: 1px solid var(--rule);
   outline-offset: 7px;                 /* the double frame of a drawing sheet, one minor square out */
-  background: rgba(12, 35, 64, .55);
+  background: var(--sheet-fill);
 }
 
 .masthead {
@@ -166,7 +205,7 @@ main > section:first-child h1, section > h2:first-child, section > div:first-chi
 }
 .button.primary { background: var(--ink); color: var(--paper); }
 .button.primary:hover { background: var(--notch); border-color: var(--notch); color: var(--night); }
-.button:not(.primary):hover { background: rgba(240, 246, 255, .1); color: var(--ink); }
+.button:not(.primary):hover { background: var(--hover-fill); color: var(--ink); }
 
 /* title block (cartouche): real data of the drawing above */
 .titleblock {
@@ -225,7 +264,7 @@ figcaption { font-family: var(--draft); color: var(--ink-2); font-size: .95rem; 
   background: #F2F6FB;
   padding: 6px;
   border-radius: 4px;
-  box-shadow: 0 0 0 1px rgba(240, 246, 255, .5), 14px 14px 0 -2px rgba(143, 211, 255, .12);
+  box-shadow: var(--print-shadow);
 }
 .print img { display: block; width: 100%; height: auto; border-radius: 2px; }
 
@@ -309,7 +348,7 @@ footer a { color: var(--ink-2); }
 .progress-photos { margin-top: 2rem; max-width: 64rem; }
 .progress-photos > div { display: grid; grid-template-columns: minmax(0, 256fr) minmax(0, 81fr); gap: 6px; }
 .progress-photos a { display: block; }
-.progress-photos figcaption { color: var(--night); padding: .5rem .75rem 0; }
+.progress-photos figcaption { color: #0C2340; padding: .5rem .75rem 0; }
 
 /* ------------------------------------------------------------------ narrow screens */
 
@@ -387,6 +426,6 @@ footer a { color: var(--ink-2); }
 }
 .template video { display: block; width: 100%; height: auto; }
 /* the steps on the site's night blue rather than the player's grey */
-video::cue { color: var(--ink); background: rgba(12, 35, 64, .86); }
+video::cue { color: #F0F6FF; background: rgba(12, 35, 64, .86); }
 .prose ol li { margin-bottom: .5em; }
 .prose .template { margin: 1.5rem 0; max-width: 56em; }

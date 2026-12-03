@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Montar um cavalete: Trestle Designer</title>
+  <meta name="description" content="Como montar um cavalete Buenos Aires: a ordem que o app calcula para o seu projeto, as etapas de montagem para imprimir, as pernas se encaixando em 3D e dicas de oficina.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/assembling.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/assembling.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/assembling.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/assembling.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/assembling.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/assembling.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="pt/assembling.html#main">Pular para o conteúdo</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="pt/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Idioma">
+      <a href="assembling.html" lang="en">EN</a>
+      <a href="fr/assembling.html" lang="fr">FR</a>
+      <a href="de/assembling.html" lang="de">DE</a>
+      <a href="es/assembling.html" lang="es">ES</a>
+      <a href="it/assembling.html" lang="it">IT</a>
+      <a href="nl/assembling.html" lang="nl">NL</a>
+      <a href="pt/assembling.html" lang="pt-BR" aria-current="page">PT</a>
+    </nav>
+    <nav aria-label="Navegação principal">
+      <a href="pt/features.html">Recursos</a>
+      <a href="pt/example.html">Exemplo</a>
+      <a href="pt/support.html">Suporte</a>
+      <a href="pt/#get">Obter o beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Montar um cavalete</h1>
+      <p class="lead">Um cavalete Buenos Aires se sustenta apenas pelos entalhes: cada perna fica travada entre as vizinhas. É isso que o torna resistente, e é por isso que a ordem em que as pernas são montadas importa.</p>
+      <p>O Trestle Designer calcula essa ordem a partir das pernas que você corta: quais pernas se separam das outras, em que direção elas deslizam e por quanto tempo os entalhes continuam encaixados no caminho. Cada projeto tem a sua própria ordem.</p>
+
+      <figure class="template">
+        <video src="img/assembly/five-legs-assemble.mp4" poster="img/assembly/five-legs-assemble.webp" width="1600" height="1200" muted loop playsinline controls preload="metadata" data-play aria-label="As cinco pernas do cavalete da página inicial se encaixando etapa por etapa, na ordem que o app dá, com as pernas que se movem em azul."><track kind="captions" src="img/assembly/five-legs-assemble.pt.vtt" srclang="pt" label="Português" default></video>
+        <figcaption>O cavalete da página inicial se montando, como Montar o mostra no app.</figcaption>
+      </figure>
+
+      <h2 id="order">A ordem que o app dá</h2>
+      <p>O painel de parâmetros diz como as pernas do seu projeto se encaixam, e qual é a última etapa. Há quatro casos.</p>
+      <dl>
+        <dt>Por partes</dt>
+        <dd>Nenhuma perna entra por último sozinha: as pernas dos dois lados a seguram. O cruzamento se separa em dois grupos de pernas vizinhas com um único deslizamento reto, e cada grupo do mesmo jeito, até sobrarem pernas sozinhas. Monte os grupos e depois deslize um para dentro do outro. A maioria dos cavaletes com quatro pernas ou mais se monta assim.</dd>
+        <dt>Qualquer perna por último, por cima (ou Por último, por cima, com as pernas que podem)</dt>
+        <dd>As mesmas etapas, e algumas pernas também podem ser descidas por último, sozinhas. Os tripés muitas vezes se montam assim.</dd>
+        <dt>Todas as pernas de uma vez</dt>
+        <dd>Nenhuma perna ou grupo de pernas entra sozinho: aproxime todas ao mesmo tempo, aos poucos. Um cruzamento mais alto pode permitir montar o projeto por partes.</dd>
+        <dt>Sem travamento</dt>
+        <dd>Algumas pernas saem sozinhas: nada as segura. Cole ou parafuse essas pernas, ou mude os entalhes.</dd>
+      </dl>
+      <p>O vídeo acima mostra o cavalete da página inicial se montando na ordem que o app dá para ele; as legendas trazem cada etapa, como o app a escreve acima da vista. As etapas:</p>
+      <!-- assembly-steps -->
+      <ol>
+        <li>Deslize 1A em 5A na horizontal; os pés ficam no piso.</li>
+        <li>Deslize 4A em 1A + 5A na horizontal; os pés ficam no piso.</li>
+        <li>Deslize 2A em 3A na horizontal; os pés ficam no piso.</li>
+        <li>Última etapa: abaixe 2A + 3A em 1A + 4A + 5A, a 46,2° da horizontal.</li>
+        <li>Verifique: cada entalhe fechado, cada pé no chão</li>
+      </ol>
+      <!-- /assembly-steps -->
+
+      <h2 id="steps">Seguir a ordem na oficina</h2>
+      <p>Cada perna tem um nome: o número, a partir de 1 em volta do cavalete, e o tipo, a letra do seu desenho (1A, 2B). Os nomes aparecem nas folhas das pernas, nos gabaritos e na vista 3D, ao lado das marcas de montagem que mostram onde cada vizinha encosta. Escreva-os nas pernas ao cortá-las.</p>
+      <p><strong>Etapas de montagem</strong> (Arquivo, Exportar, Etapas de montagem; também gravadas por Exportar tudo) é um PDF à parte: uma imagem por etapa, as pernas que se movem em azul, a direção em que deslizam em vermelho, e por quanto tempo os entalhes continuam encaixados. A última página mostra onde ficam os pés, com as distâncias entre eles, para marcar no chão ou numa chapa de compensado.</p>
+      <p>No app, ative <strong>Montar</strong> ao lado de Explodir, na barra de ferramentas ou no menu Visualizar: as pernas se encaixam etapa por etapa na vista 3D, com a etapa escrita acima, sem parar até você desativar. Gire o cavalete enquanto ele se monta.</p>
+
+      <h2 id="tips">Antes de começar</h2>
+      <ul>
+        <li>Disponha as pernas na ordem, cada pé perto do seu lugar.</li>
+        <li>Na madeira: quebre as arestas de cada entalhe, cerca de 1&nbsp;mm, e faça a montagem a seco do cruzamento inteiro antes de qualquer cola ou parafuso. Depois lixe e dê o acabamento nas pernas, menos nas faces que você vai colar: dentro do cruzamento, os entalhes e as faces em volta deles ficam inacessíveis depois. Encere as faces dos entalhes por último, menos as que você vai colar.</li>
+        <li>No aço: tire as rebarbas dos entalhes e limpe a escória, faça a montagem a seco e depois ponteie cada perna no lugar antes de soldar.</li>
+        <li>Os entalhes deslizam: nunca se força com o martelo. Se um prender, suavize as arestas.</li>
+        <li>Para pernas compridas, seis pernas ou mais, ou pernas que se encaixam todas de uma vez, peça ajuda: uma pessoa firma as pernas enquanto a outra as guia até o lugar.</li>
+        <li>Enquanto o tampo não estiver fixado, as pernas podem se separar pelo caminho por onde vieram: fixe o tampo, ou cavilhe o cruzamento, antes de usar.</li>
+      </ul>
+
+      <h2 id="model">Experimente antes numa maquete</h2>
+      <p>Uma maquete em escala mostra como as pernas se encaixam antes de você cortar as de verdade: exporte <strong>Pernas para impressão 3D</strong> (o que essa exportação grava está na <a href="pt/#outputs">página inicial</a>). O app deixa uma folga em cada entalhe para que as pernas impressas deslizem uma na outra (Ajustes, Impressão 3D; 0,2&nbsp;mm por padrão), menos numa perna que a folga cortaria em pedaços, e a exportação avisa. Imprima primeiro o teste de encaixe, quando a exportação gravar um, e fique com a folga que combina com a sua impressora.</p>
+      <p>A <a href="pt/example.html">mesa de jantar</a> vem com as pernas prontas para imprimir em 1:10.</p>
+
+      <aside class="fabrication-note" aria-labelledby="check-title">
+        <h2 id="check-title">Confira antes de cortar</h2>
+        <p>Confira cada medida e cada ângulo na sua madeira, e teste uma junta numa sobra antes de cortar as pernas de verdade. Veja o <a href="pt/support.html#check">suporte</a>.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Rodapé">
+      <a href="pt/releases.html">Versões</a>
+      <a href="pt/support.html">Suporte</a>
+      <a href="pt/privacy.html">Privacidade</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>

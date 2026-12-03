@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Ayuda: Trestle Designer</title>
+  <meta name="description" content="Ayuda con Trestle Designer: cómo informar de un problema desde la app, comprobar los planos antes de cortar, imprimir las plantillas a tamaño real, avisos sobre las muescas y archivos de CAD.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/support.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/support.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/support.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/support.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/support.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/support.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/support.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="es/support.html#main">Ir al contenido</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="es/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Idioma">
+      <a href="support.html" lang="en">EN</a>
+      <a href="fr/support.html" lang="fr">FR</a>
+      <a href="de/support.html" lang="de">DE</a>
+      <a href="es/support.html" lang="es" aria-current="page">ES</a>
+      <a href="it/support.html" lang="it">IT</a>
+      <a href="nl/support.html" lang="nl">NL</a>
+      <a href="pt/support.html" lang="pt-BR">PT</a>
+    </nav>
+    <nav aria-label="Navegación principal">
+      <a href="es/features.html">Funciones</a>
+      <a href="es/example.html">Ejemplo</a>
+      <a href="es/support.html" aria-current="page">Ayuda</a>
+      <a href="es/#get">Obtener la beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Ayuda</h1>
+      <p class="lead">¿Algo va mal en un plano, una exportación o la app? Infórmanos desde la app: elige “Informar de un problema” en el menú del título del diseño (en Mac y iPad, también en el menú Ayuda). Leemos todos los informes.</p>
+      <p>La app guarda un zip con el diseño, todo lo que escribe “Exportar todo” (planos, plantillas, pasos de montaje, modelos 3D, lista de corte) y la información del sistema: la versión de la app, la versión del sistema, el modelo del dispositivo, el idioma, las unidades y los tamaños de papel. La información del sistema no incluye ningún nombre de usuario, nombre de dispositivo ni ruta de archivo. Puedes añadir una descripción y una captura de pantalla; comprueba que no muestren nada personal. Después, la app abre una nueva incidencia en GitHub, ya rellenada: adjunta el zip, revisa la incidencia y publícala.</p>
+      <p>La incidencia es pública: cualquiera puede leerla y descargar sus archivos, incluido tu diseño. Necesitas una cuenta de GitHub para publicarla. La app en sí no envía nada por la red, y nada es público hasta que publicas la incidencia.</p>
+      <p>También puedes <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">abrir una incidencia</a> tú mismo: explica lo que esperabas, indica la versión y la compilación que aparecen en “Acerca de” y, si ayuda a reproducir el problema, adjunta una copia del diseño (Archivo, Guardar una copia).</p>
+
+      <aside class="fabrication-note" id="check" aria-labelledby="check-title">
+        <h2 id="check-title">Comprueba antes de cortar</h2>
+        <p>Trestle Designer calcula los planos con cuidado, pero aun así pueden contener errores, sobre todo en diseños poco habituales. Comprueba cada medida y cada ángulo sobre tu madera, y prueba una unión en un retal antes de cortar las patas de verdad.</p>
+        <p>La app y sus planos se ofrecen tal cual, sin garantía. No nos hacemos responsables de sus errores ni de lo que construyas con ellos.</p>
+      </aside>
+
+      <h2>Preguntas frecuentes</h2>
+      <dl>
+        <dt id="print">La plantilla impresa no coincide con la madera.</dt>
+        <dd>Imprime las plantillas de las patas al 100&nbsp;% o a “tamaño real”, nunca “ajustar a la página”. Cada página lleva una barra de control de 100&nbsp;mm: mídela antes de cortar. Elige su papel (A4 o Carta, por ejemplo) en Ajustes, Papel.</dd>
+
+        <dt>La app avisa de que una muesca debilita una pata.</dt>
+        <dd>Una muesca más profunda que la mitad de la pata deja demasiado poca madera. Usa una sección más ancha, un cruce más bajo o patas cepilladas.</dd>
+
+        <dt id="assembling">Cuesta ensamblar las patas.</dt>
+        <dd>El orden importa: cada pata queda trabada entre sus vecinas. Sigue el orden que la app da para tu diseño, con el PDF “Pasos de montaje” y “Ensamblar” en la vista 3D, y deja que las muescas se deslicen en lugar de forzarlas. Si la app dice que las patas no se pueden ensamblar, ningún orden sirve: indica qué patas sujetan a otra y qué puede liberarlas (otro número de patas, un cruce más alto). Consulta <a href="es/assembling.html">ensamblar un caballete</a>.</dd>
+
+        <dt>¿Qué archivo uso con mi programa de CAD o mi CNC?</dt>
+        <dd>El DXF a tamaño real que escribe “Exportar todo” (también Archivo, Exportar, Todos los planos a 1:1 (DXF)): el conjunto, cada pata con sus cotas, sus caras desarrolladas y su vista de extremo. Las plantillas envolventes son solo para papel, en los PDF. Consulta <a href="es/#outputs">todo lo necesario para cortarlo</a>. Las capas de los planos tienen nombre y color; puedes cambiar ambos en Ajustes, Estilos de línea.</dd>
+
+        <dt id="price">¿Trestle Designer es gratuito?</dt>
+        <dd>La beta es gratuita, con todo desbloqueado. Una vez en el App Store, Trestle Designer se podrá probar gratis: diseña lo que quieras en 3D, y los modelos incluidos muestran todas sus cotas y lo exportan todo. Una compra única desbloquea las cotas, la impresión y las exportaciones de tus propios diseños, en tu Mac, iPad y iPhone, y para tu familia.</dd>
+
+      </dl>
+
+      <p>Cómo funciona cada opción de diseño se explica en la página de <a href="es/features.html">funciones</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Pie de página">
+      <a href="es/releases.html">Versiones</a>
+      <a href="es/support.html" aria-current="page">Ayuda</a>
+      <a href="es/privacy.html">Privacidad</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

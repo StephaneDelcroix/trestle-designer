@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Hilfe: Trestle Designer</title>
+  <meta name="description" content="Hilfe zu Trestle Designer: Probleme aus der App melden, Pläne vor dem Schneiden prüfen, Schablonen in Originalgröße drucken, Warnungen zu Ausklinkungen und CAD-Dateien.">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/support.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/support.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/support.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/support.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/support.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/support.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/support.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="de/support.html#main">Zum Inhalt springen</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="de/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <nav class="language" aria-label="Sprache">
+      <a href="support.html" lang="en">EN</a>
+      <a href="fr/support.html" lang="fr">FR</a>
+      <a href="de/support.html" lang="de" aria-current="page">DE</a>
+      <a href="es/support.html" lang="es">ES</a>
+      <a href="it/support.html" lang="it">IT</a>
+      <a href="nl/support.html" lang="nl">NL</a>
+      <a href="pt/support.html" lang="pt-BR">PT</a>
+    </nav>
+    <nav aria-label="Hauptnavigation">
+      <a href="de/features.html">Funktionen</a>
+      <a href="de/example.html">Beispiel</a>
+      <a href="de/support.html" aria-current="page">Hilfe</a>
+      <a href="de/#get">Beta erhalten</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="prose" aria-labelledby="title">
+      <h1 id="title">Hilfe</h1>
+      <p class="lead">Stimmt etwas nicht mit einem Plan, einem Export oder der App? Melde es aus der App: Wähle „Problem melden“ im Titelmenü des Entwurfs (auf Mac und iPad auch im Menü „Hilfe“). Wir lesen jede Meldung.</p>
+      <p>Die App sichert ein ZIP mit dem Entwurf, allem, was „Alles exportieren“ schreibt (Pläne, Schablonen, Montageschritte, 3D-Modelle, Zuschnittliste), und den Systemangaben: Version der App, Version des Systems, Gerätemodell, Sprache, Einheiten und Papierformate. Die Systemangaben enthalten keinen Benutzernamen, keinen Gerätenamen und keinen Dateipfad. Du kannst eine Beschreibung und ein Bildschirmfoto hinzufügen; prüfe, dass sie nichts Persönliches zeigen. Die App öffnet dann ein neues, bereits ausgefülltes Issue auf GitHub: Hänge das ZIP an, prüfe das Issue und sende es ab.</p>
+      <p>Das Issue ist öffentlich: Jeder kann es lesen und seine Dateien herunterladen, auch deinen Entwurf. Zum Absenden brauchst du ein GitHub-Konto. Die App selbst sendet nichts über das Netzwerk, und nichts ist öffentlich, bevor du das Issue absendest.</p>
+      <p>Du kannst auch selbst <a href="https://github.com/StephaneDelcroix/trestle-designer/issues/new">ein Issue eröffnen</a>: Schreib, was du erwartet hast, nenne Version und Build aus „Über Trestle Designer“ und hänge eine Kopie des Entwurfs an, wenn sie hilft, das Problem nachzuvollziehen („Ablage“ > „Kopie sichern“).</p>
+
+      <aside class="fabrication-note" id="check" aria-labelledby="check-title">
+        <h2 id="check-title">Vor dem Schneiden prüfen</h2>
+        <p>Trestle Designer berechnet die Pläne sorgfältig, aber sie können trotzdem Fehler enthalten, besonders bei ungewöhnlichen Entwürfen. Prüfe jedes Maß und jeden Winkel an deinem Holz und probiere eine Verbindung an einem Reststück aus, bevor du die echten Beine schneidest.</p>
+        <p>Die App und ihre Pläne werden ohne Gewähr bereitgestellt, so wie sie sind. Wir haften nicht für Fehler darin und nicht für das, was du damit baust.</p>
+      </aside>
+
+      <h2>Häufige Fragen</h2>
+      <dl>
+        <dt id="print">Die gedruckte Schablone passt nicht zum Holz.</dt>
+        <dd>Drucke die Beinschablonen mit 100&nbsp;% oder in „Originalgröße“, nie mit „An Seite anpassen“. Jede Seite hat einen Prüfbalken von 100&nbsp;mm: Miss ihn nach, bevor du schneidest. Wähle ihr Papier (zum Beispiel A4 oder Letter) unter „Einstellungen“ > „Papier“.</dd>
+
+        <dt>Die App warnt, dass eine Ausklinkung ein Bein schwächt.</dt>
+        <dd>Eine Ausklinkung, die tiefer ist als die Hälfte des Beins, lässt zu wenig Holz übrig. Wähle einen breiteren Querschnitt, einen tieferen Knoten oder auf Flächenwinkel gehobelte Beine.</dd>
+
+        <dt id="assembling">Die Beine lassen sich schwer zusammensetzen.</dt>
+        <dd>Die Reihenfolge zählt: Jedes Bein ist zwischen seinen Nachbarn verriegelt. Folge der Reihenfolge, die die App für deinen Entwurf angibt, mit dem PDF „Montageschritte“ und „Zusammenbau“ in der 3D-Ansicht, und lass die Ausklinkungen gleiten, statt sie zu erzwingen. Sagt die App, dass sich die Beine nicht zusammensetzen lassen, hilft keine Reihenfolge: Sie sagt, welche Beine eines festhalten und was sie lösen kann (eine andere Anzahl Beine, ein höherer Knoten). Siehe <a href="de/assembling.html">einen Bock zusammensetzen</a>.</dd>
+
+        <dt>Welche Datei gebe ich meiner CAD-Software oder CNC-Maschine?</dt>
+        <dd>Das DXF in Originalgröße, das „Alles exportieren“ schreibt (auch „Ablage“ > „Exportieren“ > „Alle Zeichnungen im Maßstab 1:1 (DXF)“): die Gesamtansicht, jedes Bein mit seinen Maßen, seinen abgewickelten Flächen und seiner Stirnansicht. Die Manschetten-Schablonen gibt es nur auf Papier, in den PDFs. Siehe <a href="de/#outputs">alles, was du zum Schneiden brauchst</a>. Die Layer der Zeichnungen sind benannt und farbig; beides kannst du unter „Einstellungen“ > „Linienarten“ ändern.</dd>
+
+        <dt id="price">Ist Trestle Designer kostenlos?</dt>
+        <dd>Die Beta ist kostenlos, mit allem freigeschaltet. Im App Store wird Trestle Designer kostenlos zum Ausprobieren sein: Entwirf alles, was du willst, in 3D, und die mitgelieferten Vorlagen zeigen jedes Maß und exportieren alles. Ein einmaliger Kauf schaltet die Maße, den Druck und die Exporte deiner eigenen Entwürfe frei, auf deinem Mac, iPad und iPhone, auch für deine Familie.</dd>
+
+      </dl>
+
+      <p>Wie jede Entwurfsoption funktioniert, steht auf der Seite <a href="de/features.html">Funktionen</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Fußzeile">
+      <a href="de/releases.html">Versionen</a>
+      <a href="de/support.html" aria-current="page">Hilfe</a>
+      <a href="de/privacy.html">Datenschutz</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

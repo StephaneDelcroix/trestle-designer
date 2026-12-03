@@ -6,12 +6,24 @@
   <base href="../">
   <title>Versions et nouveautés&nbsp;: Trestle Designer</title>
   <meta name="description" content="Les notes de version de Trestle Designer.">
-  <meta name="theme-color" content="#0C2340">
+  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
   <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/releases.html">
   <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/releases.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/releases.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/releases.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/releases.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/releases.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/releases.html">
   <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/releases.html">
+  <script src="language.js"></script>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -24,6 +36,11 @@
     <nav class="language" aria-label="Langue">
       <a href="releases.html" lang="en">EN</a>
       <a href="fr/releases.html" lang="fr" aria-current="page">FR</a>
+      <a href="de/releases.html" lang="de">DE</a>
+      <a href="es/releases.html" lang="es">ES</a>
+      <a href="it/releases.html" lang="it">IT</a>
+      <a href="nl/releases.html" lang="nl">NL</a>
+      <a href="pt/releases.html" lang="pt-BR">PT</a>
     </nav>
     <nav aria-label="Navigation principale">
       <a href="fr/features.html">Fonctionnalités</a>
@@ -89,7 +106,7 @@
           <span class="release-anchor" id="release-0-5-0"></span>
           <p>Cette version aide &#224; monter le tr&#233;teau. Trestle Designer trouve l&#39;ordre de montage des pieds : l&#39;inspecteur le donne, <em>Assembler</em> le joue dans la vue 3D, et <em>&#201;tapes de montage</em> l&#39;imprime pas &#224; pas, avec l&#39;implantation au sol de chaque pied. Quatre ou cinq pieds corroy&#233;s peuvent remplir le nœud. Les plans font de la place sur les pieds charg&#233;s, dessinent la vue en bout &#224; l&#39;&#233;chelle et donnent les cotes hors tout, les manchons &#224; taille r&#233;elle se lisent dans le sens du pied, et le DXF ajuste ses textes, peut garder des cotes DAO, signale ce qu&#39;il ne faut pas d&#233;couper et existe en R12 pour les lasers et CNC anciens. Le bois a ses essences et ses finitions, le m&#233;tal ses finitions aussi ; les r&#233;glages se regroupent autour des plans et les unit&#233;s suivent votre r&#233;gion ; les champs de nombres calculent ; l&#39;app parle maintenant allemand, espagnol, italien, n&#233;erlandais et portugais ; et la vue 3D tourne &#224; 120 Hz sur les &#233;crans ProMotion.</p>
           <figure class="release-trestle">
-            <img src="img/releases/0.5.0-dry-fit.svg" width="900" height="1134" style="max-width: 100%; height: auto" loading="lazy" alt="Le tréteau de la version 0.5.0 en perspective isométrique, entailles en jaune.">
+            <img src="img/releases/0.5.0-dry-fit.svg" width="900" height="1134" style="max-width: 100%; height: auto" loading="lazy" alt="Le tr&#233;teau de la version 0.5.0 en perspective isom&#233;trique, entailles en jaune.">
             <figcaption>4 pieds · 440 × 440 × 520 mm · 45 × 45 mm, corroyé · entailles jusqu'à 12 mm de profondeur. <a href="downloads/releases/0.5.0-dry-fit.trestle" download>Télécharger ce tréteau</a> (.trestle)</figcaption>
           </figure>
           <h3>Nouveautés</h3>
@@ -206,7 +223,7 @@
           <span class="release-anchor" id="release-0-4-0"></span>
           <p>Le plateau peut maintenant &#234;tre d&#233;cal&#233; par rapport au centre des pieds, les pieds pench&#233;s pour le porter : des tables d&#233;port&#233;es. Les plans sont dessin&#233;s comme en bureau d&#39;&#233;tudes : un cartouche, des &#233;chelles normalis&#233;es, des feuilles par type de pied et des manchons &#224; taille r&#233;elle qui s&#39;enroulent autour du bois. <em>Tout exporter</em> &#233;crit toute la conception dans un seul DXF en vraie grandeur, le mat&#233;riau est enregistr&#233; avec la conception, les grandes conceptions restent rapides, et Trestle Designer fonctionne aussi sur iPadOS 17 et iOS 17.</p>
           <figure class="release-trestle">
-            <img src="img/releases/0.4.0-leaning-in.svg" width="900" height="997" style="max-width: 100%; height: auto" loading="lazy" alt="Le tréteau de la version 0.4.0 en perspective isométrique, entailles en jaune.">
+            <img src="img/releases/0.4.0-leaning-in.svg" width="900" height="997" style="max-width: 100%; height: auto" loading="lazy" alt="Le tr&#233;teau de la version 0.4.0 en perspective isom&#233;trique, entailles en jaune.">
             <figcaption>3 pieds · 465 × 503 × 560 mm · 45 × 45 mm, dévers · entailles jusqu'à 21.7 mm de profondeur. <a href="downloads/releases/0.4.0-leaning-in.trestle" download>Télécharger ce tréteau</a> (.trestle)</figcaption>
           </figure>
           <h3>Nouveautés</h3>
@@ -263,7 +280,7 @@
           <span class="release-anchor" id="release-0-3-0"></span>
           <p>La premi&#232;re b&#234;ta. Donnez la taille, l&#39;emprise et la section du bois d&#39;un tr&#233;teau Buenos Aires de 3 &#224; 24 pieds. Trestle Designer calcule chaque angle et chaque entaille, puis vous donne le mod&#232;le 3D, les plans d&#39;ensemble, les gabarits des pieds &#224; taille r&#233;elle et une fiche de d&#233;bit, avec des exports PDF, DXF, PNG et STL. Sur iPhone, iPad et Mac, en fran&#231;ais et en anglais.</p>
           <figure class="release-trestle">
-            <img src="img/releases/0.3.0-first-knot.svg" width="900" height="861" style="max-width: 100%; height: auto" loading="lazy" alt="Le tréteau de la version 0.3.0 en perspective isométrique, entailles en jaune.">
+            <img src="img/releases/0.3.0-first-knot.svg" width="900" height="861" style="max-width: 100%; height: auto" loading="lazy" alt="Le tr&#233;teau de la version 0.3.0 en perspective isom&#233;trique, entailles en jaune.">
             <figcaption>3 pieds · 547 × 527 × 300 mm · 50 × 50 mm, dévers · entailles jusqu'à 25 mm de profondeur. <a href="downloads/releases/0.3.0-first-knot.trestle" download>Télécharger ce tréteau</a> (.trestle)</figcaption>
           </figure>
         </details>
