@@ -1,5 +1,5 @@
 // Dark by default; the visitor can choose the light palette in the masthead's theme menu, remembered on this browser.
-// Also the masthead's two menus (language, theme): one open at a time, closed by a click elsewhere or Escape.
+// Also the masthead's two menus: one open at a time, closed on focus leaving, a click elsewhere or Escape.
 (() => {
   const key = "trestle-theme";
   const root = document.documentElement;
@@ -24,7 +24,11 @@
   document.addEventListener("DOMContentLoaded", () => {
     const menus = [...document.querySelectorAll(".masthead details.dropdown")];
     const close = except => menus.forEach(m => { if (m !== except) m.open = false; });
-    menus.forEach(m => m.addEventListener("toggle", () => { if (m.open) close(m); }));
+    menus.forEach(m => {
+      m.classList.add("enhanced");
+      m.addEventListener("toggle", () => { if (m.open) close(m); });
+    });
+    document.addEventListener("focusin", e => close(e.target.closest("details.dropdown")));
     document.addEventListener("click", e => { if (!e.target.closest?.("details.dropdown")) close(); });
     document.addEventListener("keydown", e => {
       const open = menus.find(m => m.open);

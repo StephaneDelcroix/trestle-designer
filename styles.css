@@ -162,7 +162,7 @@ p + h2 { margin-top: 2.5rem; }
   .masthead .prefs { order: 1; margin-left: auto; }
   .masthead nav:not(.language) { order: 2; flex-basis: 100%; margin-left: 0; gap: 0 1.25rem; }
 }
-.masthead .prefs { display: flex; align-items: center; gap: .5rem; }
+.masthead .prefs { position: relative; display: flex; align-items: center; gap: .5rem; }
 /* the language and theme menus: a small button showing the current choice, its list dropping below */
 .dropdown { position: relative; font-size: var(--t-small); }
 .dropdown[hidden] { display: none; }
@@ -184,9 +184,16 @@ p + h2 { margin-top: 2.5rem; }
 .theme-menu .sun, [data-theme="light"] .theme-menu .moon { display: none; }
 [data-theme="light"] .theme-menu .sun { display: block; }
 .dropdown > nav, .dropdown > .choices {
-  position: absolute; right: 0; top: calc(100% + .35rem); z-index: 10; min-width: 10rem;
+  min-width: 10rem;
   display: flex; flex-direction: column; gap: 0; padding: .3rem;
   background: var(--night); border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 8px 24px rgb(0 0 0 / .3);
+}
+/* Without focus handling, keep the open language list in flow so it cannot cover navigation. */
+.dropdown.enhanced > nav, .dropdown.enhanced > .choices {
+  position: absolute; right: 0; top: calc(100% + .35rem); z-index: 10;
+}
+@media (max-width: 24rem) {
+  .language-menu { position: static; }   /* anchor to both controls so a large-text list fits on screen */
 }
 .masthead .dropdown a, .dropdown .choices button {
   display: flex; align-items: center; gap: .5rem; min-height: 36px; padding: 0 .7rem 0 .5rem; border-radius: 4px;
