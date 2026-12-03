@@ -172,6 +172,7 @@ p + h2 { margin-top: 2.5rem; }
   font-family: var(--draft); letter-spacing: .04em; user-select: none; -webkit-user-select: none;
 }
 .dropdown summary::-webkit-details-marker { display: none; }
+.dropdown summary span { text-box: trim-both cap alphabetic; }   /* centre the capitals themselves, not the line */
 .dropdown summary::after {   /* the chevron, flipped while open */
   content: ""; width: .35em; height: .35em; margin: -.2em .1em 0; border: solid currentColor; border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg);
