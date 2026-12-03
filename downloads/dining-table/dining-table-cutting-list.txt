@@ -102,7 +102,7 @@ Notch for leg 4B / 2B: against its face 4
                           –       –      15.6°   22.7°
 
 Steel: the lines are on the outside of each wall; cut through the wall along them.
-The notch faces seat on the crossing leg: tack all legs in place, then weld.
+The notch faces seat on the crossing leg: tack all legs in place, then weld each crossing all round, not just with tack welds. The notch leaves the tube an open U, much weaker than the closed tube; only a continuous weld all round closes it again so the load passes through. Tacks alone leave it open.
 Saw settings assume the leg lying on face 1 with face 4 against the fence.
 Mark the hip-edge arris (between faces 1 and 4) first, then transfer all
 points from the foot end and join them face to face.
@@ -139,7 +139,7 @@ Notch for leg 1A / 3A: against its face 4
                           –       –      35.6°   46.9°
 
 Steel: the lines are on the outside of each wall; cut through the wall along them.
-The notch faces seat on the crossing leg: tack all legs in place, then weld.
+The notch faces seat on the crossing leg: tack all legs in place, then weld each crossing all round, not just with tack welds. The notch leaves the tube an open U, much weaker than the closed tube; only a continuous weld all round closes it again so the load passes through. Tacks alone leave it open.
 Saw settings assume the leg lying on face 1 with face 4 against the fence.
 Mark the hip-edge arris (between faces 1 and 4) first, then transfer all
 points from the foot end and join them face to face.

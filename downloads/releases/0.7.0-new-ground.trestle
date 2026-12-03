@@ -1,0 +1,128 @@
+{
+  "Format": "Trestle Designer design",
+  "Version": 3,
+  "App": "0.7.0",
+  "Saved": "2026-12-03T18:46:26Z",
+  "Name": "New ground",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 6,
+    "BaseRadius": 325,
+    "BaseAspect": 0.78,
+    "BaseRotation": -60,
+    "KnotHeight": 410,
+    "TopOffsetX": 65,
+    "TotalHeight": 720,
+    "SectionWidth": 58,
+    "SectionThickness": 42,
+    "Section": "Corroye",
+    "AutoPlacement": true,
+    "OffsetAlongFace": 0,
+    "OffsetFromFace": 0,
+    "NotchDepth": 13,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "StockAllowance": 20,
+    "SizeIsOverall": false
+  },
+  "Material": {
+    "Kind": "Wood",
+    "Color": "#C9A273",
+    "DensityKgM3": 690,
+    "WallThicknessMm": 0,
+    "Species": "oak",
+    "Finish": "Oiled"
+  },
+  "Summary": {
+    "Legs": 6,
+    "LegTypes": 6,
+    "StockToBuyMm": 5758,
+    "WeightKg": 8.6,
+    "Types": [
+      {
+        "Name": "A",
+        "Quantity": 1,
+        "Legs": [
+          1
+        ],
+        "LengthMm": 874.1,
+        "CutStockToMm": 915,
+        "InclinationDeg": 31.66,
+        "DihedralDeg": 133.53,
+        "Notches": 3,
+        "MaxNotchDepthMm": 18.9,
+        "WeightEachKg": 1.37
+      },
+      {
+        "Name": "B",
+        "Quantity": 1,
+        "Legs": [
+          2
+        ],
+        "LengthMm": 918.2,
+        "CutStockToMm": 959,
+        "InclinationDeg": 35.08,
+        "DihedralDeg": 117.59,
+        "Notches": 3,
+        "MaxNotchDepthMm": 19.9,
+        "WeightEachKg": 1.43
+      },
+      {
+        "Name": "C",
+        "Quantity": 1,
+        "Legs": [
+          3
+        ],
+        "LengthMm": 874.1,
+        "CutStockToMm": 915,
+        "InclinationDeg": 31.66,
+        "DihedralDeg": 133.53,
+        "Notches": 3,
+        "MaxNotchDepthMm": 20.6,
+        "WeightEachKg": 1.36
+      },
+      {
+        "Name": "D",
+        "Quantity": 1,
+        "Legs": [
+          4
+        ],
+        "LengthMm": 920.6,
+        "CutStockToMm": 961,
+        "InclinationDeg": 35.89,
+        "DihedralDeg": 134.5,
+        "Notches": 3,
+        "MaxNotchDepthMm": 18.5,
+        "WeightEachKg": 1.44
+      },
+      {
+        "Name": "E",
+        "Quantity": 1,
+        "Legs": [
+          5
+        ],
+        "LengthMm": 1006.5,
+        "CutStockToMm": 1047,
+        "InclinationDeg": 41.44,
+        "DihedralDeg": 121.95,
+        "Notches": 3,
+        "MaxNotchDepthMm": 19.1,
+        "WeightEachKg": 1.56
+      },
+      {
+        "Name": "F",
+        "Quantity": 1,
+        "Legs": [
+          6
+        ],
+        "LengthMm": 920.3,
+        "CutStockToMm": 961,
+        "InclinationDeg": 35.89,
+        "DihedralDeg": 134.5,
+        "Notches": 3,
+        "MaxNotchDepthMm": 20.2,
+        "WeightEachKg": 1.43
+      }
+    ]
+  }
+}
