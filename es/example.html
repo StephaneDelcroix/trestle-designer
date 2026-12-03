@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Un ejemplo: mesa de comedor, diseñada con Trestle Designer</title>
+  <meta name="description" content="Un ejemplo completo: una base mikado de acero negro soldado y un tablero de roble de 2400 × 1050 × 40 mm. Descarga el archivo de Trestle Designer, los planos DXF, los PDF y los modelos STL.">
+  <meta name="theme-color" content="#0C2340">
+  <meta property="og:title" content="Un ejemplo: mesa de comedor, diseñada con Trestle Designer">
+  <meta property="og:description" content="Acero negro, un tablero de roble y los archivos de diseño y planos reales.">
+  <meta property="og:image" content="https://stephanedelcroix.github.io/trestle-designer/img/dining-table/dining-table.webp">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/example.html">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/example.html">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/example.html">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/example.html">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/example.html">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/example.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/example.html">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/example.html">
+  <script src="language.js"></script>
+  <script src="theme.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="es/example.html#main">Ir al contenido</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="es/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <div class="prefs">
+      <nav class="language" aria-label="Idioma">
+        <a href="example.html" lang="en">EN</a>
+        <a href="fr/example.html" lang="fr">FR</a>
+        <a href="de/example.html" lang="de">DE</a>
+        <a href="es/example.html" lang="es" aria-current="page">ES</a>
+        <a href="it/example.html" lang="it">IT</a>
+        <a href="nl/example.html" lang="nl">NL</a>
+        <a href="pt/example.html" lang="pt-BR">PT</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Tema claro" title="Tema claro" hidden><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+    </div>
+    <nav aria-label="Navegación principal">
+      <a href="es/features.html">Funciones</a>
+      <a href="es/example.html" aria-current="page">Ejemplo</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/#get">Obtener la beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="project-intro" aria-labelledby="title">
+      <div class="project-heading">
+        <div>
+          <h1 id="title">Un ejemplo: mesa de comedor</h1>
+          <p class="lead">Una mesa de comedor de acero negro y roble.</p>
+          <p>Cuatro tubos cuadrados de acero se cruzan en un solo punto para sostener un amplio tablero de roble. Esta base mikado está soldada y después pintada de negro.</p>
+          <p>Trestle Designer nació con esta mesa: la app se escribió para calcular sus patas cruzadas.</p>
+          <div class="actions">
+            <a class="button primary" href="downloads/dining-table/dining-table.zip" download>Descargar todos los archivos</a>
+            <a class="button" href="es/example.html#plans">Ver los planos</a>
+          </div>
+        </div>
+        <table class="titleblock project-specs">
+          <caption>Medidas en milímetros. El archivo de diseño describe la base; las pletinas de acero y el tablero de roble aparecen en la representación de la mesa completa.</caption>
+          <tbody>
+            <tr class="name"><td colspan="2">Mesa de comedor</td></tr>
+            <tr><th scope="row">Tablero</th><td>2400 × 1050 × 40, roble, 6 tablas encoladas</td></tr>
+            <tr><th scope="row">Pletinas</th><td>4 × 295 × 135 × 5, acero, una por pata bajo el tablero</td></tr>
+            <tr><th scope="row">Altura terminada</th><td>740, con las pletinas y el tablero</td></tr>
+            <tr><th scope="row">Altura de la base</th><td>695</td></tr>
+            <tr><th scope="row">Huella de la base</th><td>1800 × 750, exterior</td></tr>
+            <tr><th scope="row">Tubo de acero</th><td>80 × 80, pared de 3</td></tr>
+            <tr><th scope="row">Patas</th><td>4, en 2 pares: A y B</td></tr>
+            <tr><th scope="row">Altura del cruce</th><td>347,5 sobre el suelo</td></tr>
+            <tr><th scope="row">Acabado</th><td>Base soldada, pintura negra</td></tr>
+            <tr><th scope="row">Peso (estimado)</th><td>125,5&nbsp;kg en total: base 48,5&nbsp;kg, pletinas 6,5&nbsp;kg, tablero de roble 70,5&nbsp;kg</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="project-render print">
+        <img src="img/dining-table/dining-table.webp" width="2400" height="1500" alt="Representación de la mesa de comedor completa: un largo tablero de roble sobre cuatro patas de acero negro que se cruzan en el centro." fetchpriority="high">
+        <figcaption>La mesa completa: la geometría guardada de la base con las pletinas de acero y el tablero de roble indicado. Una representación del diseño, no una fotografía.</figcaption>
+      </figure>
+    </section>
+
+    <section id="plans" aria-labelledby="plans-title">
+      <h2 id="plans-title">Del diseño al taller</h2>
+      <p class="lead">Un diseño guardado, dos tipos de pata. Los planos y las descargas de abajo salen de ese mismo modelo. Abre un plano para ampliar sus detalles.</p>
+      <div class="outputs">
+        <article class="output">
+          <div class="text">
+            <h3>La base, ensamblada</h3>
+            <p>La huella larga y rectangular da cortes distintos a los dos pares de patas. El cruce queda a media altura de la base.</p>
+          </div>
+          <figure class="template">
+            <a href="downloads/dining-table/dining-table-plans-A3.pdf"><img src="img/dining-table/dining-table-iso.svg" width="1600" height="1375" alt="Vista isométrica de la base de la mesa de comedor con sus cuatro patas que se cruzan." loading="lazy"></a>
+            <figcaption>La base sin el tablero, para que el cruce y los cortes sigan a la vista.</figcaption>
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Una pequeña abertura en el cruce</h3>
+            <p>Vista desde arriba, antes de colocar el tablero, la base deja una pequeña abertura en el centro entre las cuatro patas.</p>
+          </div>
+          <figure class="template">
+            <a href="img/dining-table/dining-table-knot.webp"><img src="img/dining-table/dining-table-knot.webp" width="1600" height="1200" alt="Vista desde arriba del cruce de la base de acero negro, con una pequeña abertura entre las cuatro patas." loading="lazy"></a>
+            <figcaption>El cruce visto desde arriba, sin el tablero. Una representación del modelo.</figcaption>
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Comprueba las proporciones</h3>
+            <p>Centrado sobre la base, el tablero de roble sobresale 300 mm en cada extremo, sitio para una silla, y 150 mm a cada lado. Sus seis tablas van a lo largo: cuatro de 180 mm de ancho, y las dos exteriores recortadas a 165 mm.</p>
+            <p>Los pesos son estimaciones: el de la base de acero, calculado por la app, sin soldaduras ni pintura; el del roble, con una densidad supuesta de 700 kg/m³.</p>
+          </div>
+          <figure class="template">
+            <a href="downloads/dining-table/dining-table-plans-A3.pdf"><img src="img/dining-table/dining-table-front-es.svg" width="1600" height="689" alt="Alzado frontal acotado de la base de acero de la mesa de comedor." loading="lazy"></a>
+            <figcaption>Alzado frontal de la base. Todas las cotas están en milímetros.</figcaption>
+          </figure>
+        </article>
+      </div>
+      <aside class="fabrication-note" aria-labelledby="stability-title">
+        <h3 id="stability-title">Por qué la base tiene este tamaño</h3>
+        <p>Una base más pequeña parece más ligera bajo el tablero y deja sitio a las rodillas y las sillas, pero la mesa vuelca antes. La base se dimensionó calculando el peso que, colocado en el borde del tablero, hace volcar la mesa sobre la línea de sus pies.</p>
+        <p>Esta mesa vuelca primero de lado, por una esquina del tablero: harían falta unos 200 kg sentados justo en una esquina, 250 kg en el centro de un lado largo. El ensayo europeo de mesas domésticas, la EN&nbsp;12521, aplica 400&nbsp;N, unos 41 kg, a 50 mm del borde en el punto más desfavorable: volcar esta mesa ahí requiere unas seis veces más. Son cálculos hechos sobre el diseño, no ensayos de la mesa construida. Con la base retirada 200 mm de los lados en lugar de 150, las esquinas volcarían con unos 140 kg; a 250 mm, con unos 100 kg.</p>
+        <p>La base más pequeña también acorta las patas: cada una se corta de menos de 2 m de tubo (1926 y 1974 mm), largos que los proveedores de acero cortan y que caben en un coche.</p>
+      </aside>
+      <div class="leg-pair">
+        <article>
+          <h3>Pata A: hacer dos</h3>
+          <figure class="template">
+            <a href="downloads/dining-table/dining-table-leg-A-A3.pdf"><img src="img/dining-table/dining-table-leg-A-es.svg" width="2000" height="836" alt="La pata A, tomada de su plano: planta y alzado con los ángulos de los cortes de los extremos y las medidas para trazarla, sobre sus cuatro caras desarrolladas con la muesca." loading="lazy"></a>
+            <figcaption><a href="downloads/dining-table/dining-table-leg-A-A3.pdf">Hojas de la pata A</a> y <a href="downloads/dining-table/dining-table-leg-A-templates-1to1-A4.pdf">plantillas A4 a tamaño real</a>.</figcaption>
+          </figure>
+        </article>
+        <article>
+          <h3>Pata B: hacer dos</h3>
+          <figure class="template">
+            <a href="downloads/dining-table/dining-table-leg-B-A3.pdf"><img src="img/dining-table/dining-table-leg-B-es.svg" width="2000" height="869" alt="La pata B, tomada de su plano: planta y alzado con sus ángulos de corte de los extremos, distintos, y las medidas para trazarla, sobre sus cuatro caras desarrolladas con la muesca." loading="lazy"></a>
+            <figcaption><a href="downloads/dining-table/dining-table-leg-B-A3.pdf">Hojas de la pata B</a> y <a href="downloads/dining-table/dining-table-leg-B-templates-1to1-A4.pdf">plantillas A4 a tamaño real</a>.</figcaption>
+          </figure>
+        </article>
+      </div>
+      <aside class="fabrication-note" aria-labelledby="fabrication-title">
+        <h3 id="fabrication-title">La geometría no es una especificación de soldadura</h3>
+        <p>Estas exportaciones muestran la geometría de las patas y de las muescas que calcula la app. Los modelos 3D representan las envolventes macizas de las patas, no las paredes huecas de los tubos ni las soldaduras. El modelo de la mesa completa añade pletinas y tablas simples, no la construcción ni la fijación del tablero. No certifican la resistencia, la estabilidad ni la unión con el tablero de roble. Antes de fabricar, haz comprobar los cortes de los tubos, las uniones y la fijación del tablero para la carga prevista.</p>
+        <p>La app señala la inclinación de las patas de este diseño, 65,6° respecto a la vertical: requiere una atención especial al evaluar la resistencia y la estabilidad de la base. Sus muescas son la mitad del tubo, 40 mm.</p>
+        <p>Para las plantillas de papel, sigue los <a href="es/support.html#print">consejos de impresión</a>. Como con cualquier diseño, <a href="es/support.html#check">comprueba los planos antes de cortar</a>.</p>
+      </aside>
+    </section>
+
+    <section id="progress" aria-labelledby="progress-title">
+      <h2 id="progress-title">En curso</h2>
+      <figure class="print progress-photos">
+        <div>
+          <a href="img/dining-table/timber-boards.webp"><img src="img/dining-table/timber-boards.webp" width="1600" height="900" alt="Una tabla en bruto de sierra, con un corte de sierra reciente a través de su cara gris envejecida, sobre una pila de tablas oscuras." loading="lazy"></a>
+          <a href="img/dining-table/timber-edge.webp"><img src="img/dining-table/timber-edge.webp" width="900" height="1600" alt="Primer plano a lo largo del canto de una tabla en bruto de sierra, gris y envejecida con vetas más oscuras, junto a otra tabla." loading="lazy"></a>
+        </div>
+        <figcaption>La madera, tal como llegó (noviembre de 2026): roble europeo secado al aire, cortado de vigas antiguas.</figcaption>
+      </figure>
+      <figure class="print progress-photos">
+        <a href="img/dining-table/scale-model-small-base.webp"><img src="img/dining-table/scale-model-small-base.webp" width="1600" height="1053" alt="La maqueta a escala 1:10 de la base más pequeña, impresa en 3D, en blanco y negro, sobre su plano impreso; las patas 1A y 2B llevan su nombre grabado cerca de sus extremos, y una luz rasante proyecta la sombra de las patas sobre el dibujo, junto a su cota de 750 mm." loading="lazy"></a>
+        <figcaption>Una maqueta a escala 1:10 de la base más pequeña, de 1800 × 750 (diciembre de 2026), impresa en 3D con los archivos de patas de la app, con los nombres de las patas grabados, sobre su plano impreso. Se ensambló tal como estaba previsto.</figcaption>
+      </figure>
+    </section>
+
+    <section id="downloads" class="get" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Guarda el ejemplo completo</h2>
+      <p>Abre el diseño en Trestle Designer, lleva los planos a tu programa de CAD o imprime una maqueta. Todos los archivos de la base usan milímetros, salvo si el nombre del archivo indica una escala de impresión.</p>
+      <div class="download-list">
+        <article>
+          <h3>Diseño editable</h3>
+          <p>Los parámetros y el material reales de la base de esta mesa de comedor: se abre en tubo de acero negro con pared de 3 mm.</p>
+          <a href="downloads/dining-table/dining-table.trestle" download>Mesa de comedor .trestle</a>
+        </article>
+        <article>
+          <h3>CAD / DXF</h3>
+          <p>Todo el diseño a escala 1:1 en un solo dibujo: las vistas de conjunto, cada pata con sus cotas, sus caras desarrolladas, su vista de extremo, su tabla de cortes y sus pasos. Las plantillas envolventes están en los PDF.</p>
+          <ul>
+            <li><a href="downloads/dining-table/dining-table.dxf" download>DXF de la mesa de comedor</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3>PDF / planos de taller</h3>
+          <p>Cinco hojas de plano A3: el conjunto y, después, dos para cada tipo de pata. Las plantillas A4 a tamaño real se enrollan alrededor de la madera como envolventes: 7 páginas por cada tipo de pata.</p>
+          <ul>
+            <li><a href="downloads/dining-table/dining-table-plans-A3.pdf">PDF de los planos, las cinco hojas</a></li>
+            <li><a href="downloads/dining-table/dining-table-leg-A-A3.pdf">Hojas de la pata A</a> · <a href="downloads/dining-table/dining-table-leg-B-A3.pdf">Hojas de la pata B</a></li>
+            <li><a href="downloads/dining-table/dining-table-leg-A-templates-1to1-A4.pdf">Plantillas 1:1 de la pata A</a> · <a href="downloads/dining-table/dining-table-leg-B-templates-1to1-A4.pdf">Plantillas 1:1 de la pata B</a></li>
+            <li><a href="downloads/dining-table/dining-table-cutting-list.txt">Lista de corte</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3>STL / modelos</h3>
+          <p>La base ensamblada y la mesa completa son mallas de visualización a tamaño real, no sólidos únicos cerrados e imprimibles. Para una maqueta, imprime dos de cada tipo de pata por separado a escala 1:10 y ensámblalas como en <a href="es/assembling.html">ensamblar un caballete</a>.</p>
+          <ul>
+            <li><a href="downloads/dining-table/dining-table.stl" download>STL de la base ensamblada</a></li>
+            <li><a href="downloads/dining-table/dining-table-complete-table-visualization.stl" download>STL de visualización de la mesa completa</a></li>
+            <li><a href="downloads/dining-table/dining-table-leg-A-print-1to10.stl" download>STL de la pata A, 1:10</a> · <a href="downloads/dining-table/dining-table-leg-B-print-1to10.stl" download>STL de la pata B, 1:10</a></li>
+          </ul>
+        </article>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="downloads/dining-table/dining-table.zip" download>Descargar todos los archivos</a>
+        <a class="button" href="es/features.html">Ver las funciones de la app</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Pie de página">
+      <a href="es/releases.html">Versiones</a>
+      <a href="es/support.html">Ayuda</a>
+      <a href="es/privacy.html">Privacidad</a>
+    </nav>
+  </footer>
+</div>
+</body>
+</html>

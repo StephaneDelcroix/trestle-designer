@@ -3,9 +3,19 @@
 Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-designer/), served by GitHub Pages from `main`.
 
 - `index.html`, `features.html`, `example.html` (dining table), `releases.html`, `support.html`, `privacy.html`,
-  their French versions in `fr/`, `styles.css`, `site.js` (the scroll-driven explode) — no build step.
-- Keep each English page paired with its French page, and update the copy and language links in both locales together.
-- Theme: the app's **Blueprint** palette, dark appearance; screenshots are taken in Blueprint light so they stand out.
+  their versions in `fr/`, `de/`, `es/`, `it/`, `nl/` and `pt/` (Brazilian Portuguese, `lang="pt-BR"`), `styles.css`,
+  `site.js` (the scroll-driven explode), `language.js` (the first visit's language) — no build step.
+- Keep every language's page in step with the English one, and update the copy in all of them together. The French
+  pages are written by hand; the other languages are translated from the English and await a native review (see the app
+  repository's `docs/localization/README.md`). Each page's `og:locale`, `hreflang` alternates, `language.js` line and
+  language menu (`<nav class="language">`) list the languages that page exists in.
+- Language: on a visitor's first page, `language.js` opens the page in the first of the browser's languages the site
+  has (else English) and remembers it (`localStorage` `trestle-language`); choosing a language in the menu replaces it.
+  It never redirects a link followed within the site, so a page chosen stays shown.
+- Theme: the app's **Blueprint** palette, dark by default whatever the system's appearance; the masthead's sun button
+  (`theme.js`, beside the languages) turns Blueprint light on, remembered on that browser (`localStorage`
+  `trestle-theme`). The hero, the drawings and the 3D pictures keep their dark panel in both.
+  Screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
 ## Structure
@@ -53,7 +63,7 @@ update the sentence above it and the privacy pages.
 
 **For every new version of the app**, from the app repository with the Debug Mac app running:
 `./eng/update-website.sh "<version>"` (the version in the release notes, such as `"0.4.0"`). It regenerates the pictures and fills every locale's homepage
-(`index.html` and `fr/index.html`): the inlined hero drawing, title-block facts (`data-fact` cells) in each page's
+(`index.html` and `<code>/index.html`): the inlined hero drawing, title-block facts (`data-fact` cells) in each page's
 language, and version. It also fills every locale's releases page, then commits and pushes.
 `publish-testflight.sh` runs it after each upload. The individual picture-generation steps are below; use the
 updater to fill the homepages rather than editing their generated content by hand.
@@ -64,7 +74,8 @@ edited). Change the design there and rerun the updater. It also copies that desi
 `downloads/five-leg-trestle.trestle`, which the home page's title block offers as a download.
 
 **Drawings** (Blueprint dark drawing palette, from the model, no app needed). The drawings with words come in each
-language of the site: the French pages show the `-fr` files (`img/leg-a-fr.svg`, `img/dining-table/*-fr.svg`). In the
+language of the site: the other languages' pages show the `-<code>` files (`img/leg-a-fr.svg`,
+`img/dining-table/*-de.svg`). In the
 app repository:
 
 ```sh
@@ -88,10 +99,10 @@ With the Debug Mac app running, in the app repository:
 ./eng/site-screenshots.sh ~/Projects/trestle-site/img
 ```
 
-It shows the design as "Five-leg trestle" in Blueprint light, captures the three tabs in English, then again in French
-("Tréteau à cinq pieds", `fr-model.webp`, `fr-assembly.webp`, `fr-cuts.webp`), then puts your design, settings and
-window back. `eng/site-screenshots-ios.sh` takes the iPhone and iPad ones the same way on simulators. The French pages
-use the `fr-` screenshots.
+It shows the design as "Five-leg trestle" in Blueprint light, captures the three tabs in English, then again in each other language
+(French "Tréteau à cinq pieds", `fr-model.webp`, `fr-assembly.webp`, `fr-cuts.webp`; `de-…`, `es-…`…), then puts your
+design, settings and window back. `eng/site-screenshots-ios.sh` takes the iPhone and iPad ones the same way on simulators. Each language's pages
+use its `<code>-` screenshots.
 
 ## Dining table example
 
@@ -115,7 +126,7 @@ dotnet run -p:ReleaseBuild=true eng/site-dining-table.cs -- /tmp/dining-table
 
 It reads `examples/dining-table.trestle` in the app repository; `-p:ReleaseBuild=true` keeps the sheets' title blocks
 at the released version instead of a development build stamp. Copy the generated SVGs and WebP to `img/dining-table/`
-(the drawings with words come twice: `-fr` before the extension for the French pages),
+(the drawings with words come twice: `-<code>` before the extension for the other languages),
 and the files listed under `downloads` in the generated `dining-table-facts.json` to `downloads/dining-table/`
 (remove any others). The example's data is independent of the five-leg home page and its release updater.
 
@@ -133,8 +144,8 @@ weights, not tested on the built table.
 
 ## Releases
 
-Release notes come from `RELEASES.md` and `RELEASES.fr.md` in the app repository. Its `eng/update-website.sh` fills
-both `releases.html` and `fr/releases.html` between `<!-- release-notes -->` and `<!-- /release-notes -->`,
+Release notes come from `RELEASES.md` and `RELEASES.<code>.md` in the app repository. Its `eng/update-website.sh` fills
+every language's `releases.html` between `<!-- release-notes -->` and `<!-- /release-notes -->`,
 choosing the language from the page's
 `<html lang>` attribute. Do not edit that region by hand; keep site-specific content outside the markers.
 The newest version shows in full; each older one is a `<details>` whose summary gives its version, name and date

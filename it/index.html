@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../">
+  <title>Trestle Designer: progetta il cavalletto, taglia le gambe</title>
+  <meta name="description" content="Imposta l'altezza, l'ingombro a terra e la sezione del legno di un cavalletto Buenos Aires, detto a volte base mikado. Trestle Designer calcola ogni angolo e ogni incavo, e ti dà un modello 3D, disegni CAD e dime a grandezza naturale per ogni gamba. iPhone, iPad e Mac.">
+  <meta name="theme-color" content="#0C2340">
+  <meta property="og:title" content="Trestle Designer">
+  <meta property="og:description" content="Progetta cavalletti Buenos Aires, poi taglia le gambe con dime a grandezza naturale.">
+  <meta property="og:image" content="https://stephanedelcroix.github.io/trestle-designer/img/it-model.webp">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="nl_NL">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <link rel="alternate" hreflang="en" href="https://stephanedelcroix.github.io/trestle-designer/">
+  <link rel="alternate" hreflang="fr" href="https://stephanedelcroix.github.io/trestle-designer/fr/">
+  <link rel="alternate" hreflang="de" href="https://stephanedelcroix.github.io/trestle-designer/de/">
+  <link rel="alternate" hreflang="es" href="https://stephanedelcroix.github.io/trestle-designer/es/">
+  <link rel="alternate" hreflang="it" href="https://stephanedelcroix.github.io/trestle-designer/it/">
+  <link rel="alternate" hreflang="nl" href="https://stephanedelcroix.github.io/trestle-designer/nl/">
+  <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/">
+  <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/">
+  <script src="language.js"></script>
+  <script src="theme.js"></script>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preload" href="fonts/osifont.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="it/#main">Vai al contenuto</a>
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="it/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
+    <div class="prefs">
+      <nav class="language" aria-label="Lingua">
+        <a href="./" lang="en">EN</a>
+        <a href="fr/" lang="fr">FR</a>
+        <a href="de/" lang="de">DE</a>
+        <a href="es/" lang="es">ES</a>
+        <a href="it/" lang="it" aria-current="page">IT</a>
+        <a href="nl/" lang="nl">NL</a>
+        <a href="pt/" lang="pt-BR">PT</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Tema chiaro" title="Tema chiaro" hidden><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+    </div>
+    <nav aria-label="Navigazione principale">
+      <a href="it/features.html">Funzioni</a>
+      <a href="it/example.html">Esempio</a>
+      <a href="it/support.html">Assistenza</a>
+      <a href="it/#get">Ottieni la beta</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="copy">
+        <h1 id="hero-title">Progetta il cavalletto. Taglia le gambe.</h1>
+        <p class="lead">Imposta l'altezza, l'ingombro a terra e la sezione del legno di un cavalletto Buenos Aires. Trestle Designer calcola ogni angolo e ogni incavo, poi ti dà i disegni e le dime a grandezza naturale per tagliare ogni gamba.</p>
+        <div class="actions">
+          <a class="button primary" href="it/#get">Ottieni la beta</a>
+          <a class="button" href="it/#outputs">Vedi i disegni</a>
+        </div>
+      </div>
+      <div class="art" role="img" aria-label="Vista isometrica di un cavalletto Buenos Aires a cinque gambe, che si incrociano nel nodo; i contorni nascosti sono a tratti.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1991" aria-hidden="true" focusable="false"><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M693.759 1080.57L747.033 462.177"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M908.731 26.9327L750.858 1859.48"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M750.858 1859.48L623.919 1891.32"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M928.819 419.275L896.752 791.501"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M798.505 1931.86L750.858 1859.48"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M803.864 428.021L780.175 702.991"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M780.175 702.991L847.56 668.481"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M847.56 668.481L828.602 888.541"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.717 860.513L780.175 702.991"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M847.56 668.481L712.717 860.513"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M693.77 1080.57L828.586 888.577"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M867.556 1130.41L421.407 352.742"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M297.033 105.514L1196.23 1672.87"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1196.23 1672.87L1218.51 1742.15"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M697.97 535.022L890.01 869.759"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1350.79 1672.93L1196.23 1672.87"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M689.756 551.14L754.461 663.926"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M862.448 852.153L887.73 896.222"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M754.461 663.926L734.074 612.604"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M734.074 612.604L842.06 800.831"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M842.06 800.831L862.448 852.153"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M862.448 852.153L820.703 1048.74"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.717 860.513L754.461 663.926"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M734.074 612.604L712.717 860.513"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M820.703 1048.74L842.06 800.831"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1114.12 1417.62L606.923 713.681"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M551.901 821.648L857.603 1245.93"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1028.5 1410.95L1114.12 1417.62"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M307.668 343.877L1021.27 1334.29"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1021.27 1334.29L973.405 1406.65"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M648.353 632.383L671.058 663.895"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M756.756 782.836L1161.99 1345.27"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M671.058 663.895L591.073 648.479"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M591.073 648.479L676.771 767.421"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M676.771 767.421L756.756 782.836"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1161.99 1345.27L1021.27 1334.29"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M1114.12 1417.62L1161.99 1345.27"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M756.756 782.836L798.415 979.454"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.717 860.513L671.058 663.895"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M591.073 648.479L712.717 860.513"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M798.415 979.454L676.771 767.421"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M454.999 1366.22L774.692 738.902"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M654.988 909.372L390.317 1428.73"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M390.317 1428.73L454.999 1366.22"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M302.164 1311.7L265.343 1383.95"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M265.343 1383.95L390.317 1428.73"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M788.188 422.41L645.225 702.941"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M590.204 810.908L330.025 1321.45"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M645.225 702.941L616.179 726.528"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M616.179 726.528L561.158 834.496"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M561.158 834.496L590.204 810.908"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M330.025 1321.45L265.343 1383.95"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M454.999 1366.22L330.025 1321.45"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M590.204 810.908L657.695 968.48"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.717 860.513L645.225 702.941"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M616.179 726.528L712.717 860.513"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M657.695 968.48L561.158 834.496"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M152.033 1658.99L1148.8 239.485"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M828.586 888.577L693.77 1080.57"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M252.771 1708.59L152.033 1658.99"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M898.794 462.033L712.664 727.103"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.664 727.103L774.696 738.89"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M152.033 1658.99L26.9349 1703.67"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M592.96 897.587L593.013 1030.98"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M712.717 860.513L712.664 727.103"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M774.692 738.902L712.717 860.513"/><path class="hd" fill="none" stroke="#9DB8DD" stroke-width="1.1440001" stroke-linecap="round" stroke-linejoin="round" d="M593.013 1030.98L654.988 909.372"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M623.913 1891.33L693.759 1080.57"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M747.033 462.177L781.786 58.7703"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M781.786 58.7703L908.732 26.9231"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M908.732 26.9231L908.731 26.9327"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M623.919 1891.32L623.913 1891.33"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M908.732 26.9231L956.383 99.3162"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M956.383 99.3161L928.819 419.275"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M896.752 791.501L798.51 1931.87"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M798.51 1931.87L798.505 1931.86"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M829.438 131.163L803.864 428.021"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M761.216 923.065L671.565 1963.72"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M828.602 888.541L828.601 888.555"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M828.601 888.555L761.216 923.065"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M671.565 1963.72L798.51 1931.87"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M956.383 99.3161L829.438 131.163"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M623.913 1891.33L671.565 1963.72"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M761.216 923.065L693.758 1080.59"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M829.438 131.163L781.786 58.7703"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M693.758 1080.59L693.77 1080.57"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M828.586 888.577L828.601 888.555"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1218.52 1742.16L867.556 1130.41"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M421.407 352.742L319.316 174.791"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M319.316 174.791L297.029 105.506"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M297.029 105.506L297.033 105.514"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1218.51 1742.15L1218.52 1742.16"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M297.029 105.506L451.589 105.563"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M451.589 105.563L697.97 535.022"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M890.01 869.759L1350.79 1672.93"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1350.79 1672.93L1350.79 1672.93"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M473.876 174.848L689.756 551.14"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M887.73 896.222L1373.08 1742.21"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1373.08 1742.21L1350.79 1672.93"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M451.589 105.563L473.876 174.848"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1218.52 1742.16L1373.08 1742.21"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M473.876 174.848L319.316 174.791"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M606.923 713.681L400.513 427.204"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M400.513 427.204L259.792 416.23"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M259.792 416.23L551.901 821.648"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M857.603 1245.93L973.402 1406.65"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M973.402 1406.65L1028.5 1410.95"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M259.792 416.23L307.664 343.872"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M307.664 343.872L307.668 343.877"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M973.405 1406.65L973.402 1406.65"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M448.384 354.846L648.353 632.383"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M307.664 343.872L448.384 354.846"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M448.384 354.846L400.513 427.204"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M774.692 738.902L913.164 467.182"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M913.164 467.182L848.482 529.685"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M848.482 529.685L654.988 909.372"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M848.482 529.685L723.509 484.909"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M723.509 484.909L302.164 1311.7"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M788.19 422.405L788.188 422.41"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M723.509 484.909L788.19 422.405"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M788.19 422.405L913.164 467.182"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1148.8 239.485L1148.8 239.477"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1148.8 239.477L1249.55 289.081"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1249.55 289.081L828.586 888.577"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M693.77 1080.57L252.777 1708.59"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M252.777 1708.59L252.771 1708.59"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1249.55 289.081L1124.44 333.765"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1124.44 333.765L127.668 1753.27"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M127.668 1753.27L252.777 1708.59"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1023.69 284.162L898.794 462.033"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M592.96 897.574L26.9231 1703.67"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M774.696 738.89L774.698 738.89"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M774.698 738.89L654.994 909.361"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M654.994 909.361L592.96 897.574"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M26.9231 1703.67L127.668 1753.27"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1124.44 333.765L1023.69 284.162"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M26.9349 1703.67L26.9231 1703.67"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M592.96 897.574L592.96 897.587"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M1023.69 284.162L1148.8 239.477"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M774.698 738.89L774.692 738.902"/><path class="ol" pathLength="1" fill="none" stroke="#F4F8FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M654.988 909.372L654.994 909.361"/></svg>
+      </div>
+      <table class="titleblock">
+        <caption>Disegnato da Trestle Designer a partire dai valori di questo cartiglio. <a href="downloads/five-leg-trestle.trestle" download>Scarica questo cavalletto</a> (.trestle)</caption>
+        <tbody>
+          <tr class="name"><th scope="row">Disegno</th><td>Cavalletto Buenos Aires</td></tr>
+          <tr><th scope="row">Fuori tutto</th><td data-fact="overall">696 × 684 × 800 mm</td></tr>
+          <tr><th scope="row">Gambe</th><td data-fact="legs">5 gambe, tutte uguali</td></tr>
+          <tr><th scope="row">Sezione</th><td data-fact="section">70 × 70 mm, squadrata</td></tr>
+          <tr><th scope="row">Nodo</th><td data-fact="knot">a 450 mm da terra</td></tr>
+          <tr><th scope="row">Lunghezza gambe</th><td data-fact="length">1019 mm</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="explode" aria-labelledby="what-title">
+      <div class="view">
+        <div class="copy">
+          <h2 id="what-title">Gambe che si incrociano in un solo nodo</h2>
+          <p>Le gambe di un cavalletto Buenos Aires, detto a volte base mikado, poggiano sulle facce di una piramide immaginaria e si incrociano tutte in un punto: il nodo. Lì ogni gamba si appoggia in un <span class="notch">incavo</span> tagliato nella gamba vicina, e le gambe si incastrano.</p>
+          <p class="muted">La difficoltà è la geometria: ogni gamba è tagliata con angoli composti, e gli incavi sono obliqui rispetto alle facce. Trestle Designer fa questa geometria per te. <a href="it/features.html">Vedi tutte le scelte di progetto</a>.</p>
+        </div>
+        <div class="scrub">
+          <figure class="stage" role="img" aria-label="Le cinque gambe del cavalletto si allontanano dal nodo, mostrando gli incavi in giallo.">
+            <img src="img/explode/explode-00.svg" width="1200" height="1271" alt="" decoding="async" class="on">
+            <img src="img/explode/explode-01.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-02.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-03.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-04.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-05.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-06.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-07.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-08.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-09.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-10.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-11.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-12.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-13.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-14.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-15.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-16.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-17.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-18.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-19.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-20.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-21.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-22.svg" width="1200" height="1271" alt="" decoding="async">
+            <img src="img/explode/explode-23.svg" width="1200" height="1271" alt="" decoding="async">
+            <figcaption>Gli <span class="notch">incavi</span> sono in giallo.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="outputs" aria-labelledby="outputs-title">
+      <h2 id="outputs-title">Tutto quello che serve per tagliarlo</h2>
+      <p class="lead">Cambia un valore e il modello, i disegni e la lista di taglio si aggiornano. Esporta quello che ti serve, o tutto insieme: Esporta tutto scrive anche l'intero progetto a grandezza naturale in un solo DXF, per il CAD e le macchine da taglio.</p>
+      <div class="outputs">
+        <article class="output">
+          <div class="text">
+            <h3>Modello 3D</h3>
+            <p class="formats">STL, PNG</p>
+            <p>Gira il cavalletto, passa alla vista frontale, laterale o dall'alto, e mostra il nodo in esploso per vedere come si incontrano le gambe. Attiva Montaggio per vedere le gambe montarsi nell'ordine possibile, passo dopo passo: vedi <a href="it/assembling.html">montare un cavalletto</a>. Seleziona una gamba per trovarne il disegno.</p>
+            <p>Esporta il cavalletto completo in STL o come immagine. Per una stampante 3D, esporta «Gambe per stampa 3D»: un STL per gamba, a grandezza naturale o nella scala che scegli, posata in piano con gli incavi in alto, il suo nome inciso sulla faccia superiore, una sottile scanalatura dove arriva ogni gamba incrociata e, alla maggior parte delle scale, una prova d'incastro da stampare per prima.</p>
+          </div>
+          <figure class="print">
+            <img src="img/it-ipad-model.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer su iPad in orizzontale: il cavalletto a cinque gambe in 3D accanto ai parametri.">
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Disegno complessivo</h3>
+            <p class="formats">PDF, DXF</p>
+            <p>Un foglio disegnato come in un ufficio tecnico, con riquadro e cartiglio: prospetto frontale, laterale e vista dall'alto in una scala normalizzata, in proiezione del primo o del terzo diedro, con le quote, una vista isometrica, il nodo in esploso e la distinta dei pezzi. Su qualsiasi formato da A0 ad A4, Letter, Tabloid o ANSI. Come ogni disegno, è una pagina vettoriale che puoi ingrandire, stampare o esportare.</p>
+          </div>
+          <figure class="print">
+            <img src="img/it-assembly.webp" width="1600" height="909" loading="lazy" alt="Il foglio del complessivo: prospetto frontale, laterale e vista dall'alto in scala, una vista isometrica, le note, la distinta dei pezzi e il cartiglio.">
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Disegni delle gambe e dime 1:1</h3>
+            <p class="formats">PDF, DXF</p>
+            <p>Fogli per ogni tipo di gamba: la gamba intera con lo sviluppo delle facce, la vista di testa, gli angoli di taglio e le fasi di tracciatura, poi i dettagli, dove ogni parete di un incavo a gradini porta la lettera della sua riga nella tabella dei tagli e i fondi degli incavi sono ombreggiati secondo la profondità. Le dime a grandezza naturale sono manicotti sulla carta che scegli, per esempio A4 o Letter: stampale a grandezza reale, ritagliale, piegale sugli spigoli e avvolgile attorno al legno al piede, a ogni incavo e in testa.</p>
+            <p>Leggi i <a href="it/support.html#print">consigli di stampa</a> e <a href="it/support.html#check">controlla le dime prima di tagliare</a>.</p>
+          </div>
+          <figure class="template">
+            <img src="img/leg-a-it.svg" width="1600" height="864" loading="lazy" alt="La gamba intera, dal suo foglio: vista dall'alto e prospetto con gli angoli dei tagli di testa e le misure per tracciarla, sopra lo sviluppo delle sue quattro facce, l'incavo in giallo.">
+            <figcaption>La gamba intera, dal suo foglio: vista dall'alto, prospetto e sviluppo delle quattro facce. I suoi incavi sono in <span class="notch">giallo</span>.</figcaption>
+          </figure>
+        </article>
+        <article class="output">
+          <div class="text">
+            <h3>Lista di taglio</h3>
+            <p class="formats">Sullo schermo, copiabile come testo, TXT in Esporta tutto</p>
+            <p>Il legname da acquistare, le lunghezze finite e grezze con la tua sovralunghezza per testa, le regolazioni della sega per il taglio obliquo e l'inclinazione, la profondità degli incavi, gli angoli delle linee di taglio su ogni faccia e il peso di ogni gamba nel materiale del progetto. In millimetri o in pollici; gli eventuali avvisi compaiono accanto ai tuoi parametri.</p>
+          </div>
+          <figure class="print">
+            <img src="img/it-cuts.webp" width="1600" height="909" loading="lazy" alt="La lista di taglio: numero di gambe, tipi di gamba, legname da acquistare, peso e, per ogni tipo di gamba, lunghezza, angoli di taglio e incavi.">
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" aria-labelledby="example-title">
+      <div>
+        <h2 id="example-title">Un tavolo da pranzo, dal progetto ai disegni</h2>
+        <p>Una base in acciaio saldato verniciato di nero sotto un piano in rovere, progettata con Trestle Designer. Guarda come un progetto diventa disegni, dime e modelli, poi scarica tutti i file.</p>
+        <a class="button" href="it/example.html">Scopri il tavolo da pranzo</a>
+      </div>
+      <figure class="print">
+        <a href="it/example.html"><img src="img/dining-table/dining-table.webp" width="2400" height="1500" alt="Il tavolo da pranzo, con il piano in rovere e quattro gambe in acciaio nero che si incrociano." loading="lazy"></a>
+      </figure>
+    </section>
+
+    <section id="get" class="get" aria-labelledby="get-title">
+      <h2 id="get-title">Ottieni la beta</h2>
+      <p class="platforms">iPhone, iPad e Mac</p>
+      <p>La beta privata di Trestle Designer, <a href="it/releases.html">versione <span data-fact="version">0.6.0 (784)</span></a>, apre presto su TestFlight. Richiede iOS&nbsp;17, iPadOS&nbsp;17 o macOS&nbsp;26 su un Mac con chip Apple. Interfaccia, disegni e rapporti sono in italiano, inglese, francese, tedesco, spagnolo, olandese e portoghese. La beta è gratuita, con tutto sbloccato.</p>
+      <!-- testflight: the public TestFlight link, once there is one, replaces this paragraph (here and in index.html): <div class="actions"><a class="button primary" href="…">Partecipa alla beta su TestFlight</a></div> -->
+      <p class="beta-soon">Per partecipare, scrivi a <span id="beta-mail" class="beta-mail"><noscript>carotid-blight.54 chiocciola icloud punto com</noscript></span>.</p>
+      <script>
+        (function () {
+          var slot = document.getElementById("beta-mail");
+          var to = ["carotid-blight", "54"].join(".") + "\u0040" + ["icloud", "com"].join(".");
+          var link = document.createElement("a");
+          link.href = "mailto:" + to + "?subject=" + encodeURIComponent("Beta di Trestle Designer") + "&body=" + encodeURIComponent("Ciao,\r\n\r\nvorrei partecipare alla beta di Trestle Designer.\r\n\r\nNome: \r\nDispositivi (iPhone, iPad, Mac): \r\nE-mail dell'Account Apple da invitare, se diversa da questa: \r\n\r\nGrazie!\r\n");
+          link.textContent = to;
+          slot.replaceChildren(link);
+        })();
+      </script>
+      <p>Indica il tuo nome, i tuoi dispositivi (iPhone, iPad, Mac) e, se è diverso, l'indirizzo e-mail dell'Account Apple da invitare. Gli inviti arrivano da TestFlight: la beta apre appena la prima build supera la revisione di Apple, presto. <a href="it/releases.html">Vedi le novità di ogni versione</a>.</p>
+      <p>È un'unica app: i tuoi progetti si aprono su ogni dispositivo e gli strumenti si adattano allo schermo.</p>
+      <div class="devices">
+        <figure class="mac"><div class="print"><img src="img/it-model.webp" width="1600" height="909" loading="lazy" alt="Trestle Designer su Mac: il cavalletto a cinque gambe in 3D accanto ai parametri."></div><figcaption>Mac: i parametri, i menu e le abbreviazioni da tastiera.</figcaption></figure>
+        <figure class="ipad"><div class="print"><img src="img/it-ipad-assembly.webp" width="1600" height="1200" loading="lazy" alt="Trestle Designer su iPad in orizzontale: la barra laterale, il disegno complessivo e i parametri."></div><figcaption>iPad: una barra laterale e i parametri.</figcaption></figure>
+        <figure class="iphone"><div class="print"><img src="img/it-iphone-parameters.webp" width="750" height="1631" loading="lazy" alt="Trestle Designer su iPhone in verticale: il pannello dei parametri sopra il modello 3D."></div><figcaption>iPhone: il pannello dei parametri.</figcaption></figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Stéphane Delcroix</span>
+    <nav aria-label="Piè di pagina">
+      <a href="it/releases.html">Versioni</a>
+      <a href="it/support.html">Assistenza</a>
+      <a href="it/privacy.html">Privacy</a>
+    </nav>
+  </footer>
+</div>
+<script src="site.js" defer></script>
+</body>
+</html>
