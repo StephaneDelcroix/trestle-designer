@@ -8,13 +8,16 @@ Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-de
 - Keep every language's page in step with the English one, and update the copy in all of them together. The French
   pages are written by hand; the other languages are translated from the English and await a native review (see the app
   repository's `docs/localization/README.md`). Each page's `og:locale`, `hreflang` alternates, `language.js` line and
-  language menu (`<nav class="language">`) list the languages that page exists in.
+  language menu (`<nav class="language">`, in the masthead's language dropdown) list the languages that page exists
+  in.
 - Language: on a visitor's first page, `language.js` opens the page in the first of the browser's languages the site
   has (else English) and remembers it (`localStorage` `trestle-language`); choosing a language in the menu replaces it.
   It never redirects a link followed within the site, so a page chosen stays shown.
-- Theme: the app's **Blueprint** palette, dark by default whatever the system's appearance; the masthead's sun button
-  (`theme.js`, beside the languages) turns Blueprint light on, remembered on that browser (`localStorage`
-  `trestle-theme`). The hero, the drawings and the 3D pictures keep their dark panel in both.
+- Theme: the app's **Blueprint** palette, dark by default whatever the system's appearance; the masthead's theme
+  dropdown (`theme.js`, beside the language dropdown; the app's words for Theme, Dark and Light) turns Blueprint light
+  on, remembered on that browser (`localStorage` `trestle-theme`). Both dropdowns are `<details>` menus: the language
+  one works without JavaScript, the theme one shows only with it. The hero, the drawings and the 3D pictures keep their
+  dark panel in both.
   Screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 
