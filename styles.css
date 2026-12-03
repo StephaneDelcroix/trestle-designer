@@ -1,4 +1,4 @@
-/* Trestle Designer — Blueprint, the app's own drafting palette: dark, or light when the system is light */
+/* Trestle Designer — Blueprint, the app's own drafting palette: dark, or light when the visitor turns it on (theme.js) */
 
 @font-face { font-family: "Osifont"; src: url("fonts/osifont.woff") format("woff"); font-display: swap; }
 @font-face { font-family: "Atkinson Next"; src: url("fonts/atkinson-next-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
@@ -45,38 +45,36 @@
 
 /* Blueprint light: the page is white drafting film; the drawing panels (hero, paper, downloads) keep the dark paper,
    the drawings on them being drawn in light ink */
-@media (prefers-color-scheme: light) {
-  :root {
-    --night: #F2F6FB;
-    --ink: #0F2A4A;
-    --ink-2: #3D5A80;
-    --hidden: #5B7BA6;
-    --construction: #1F5FA8;
-    --dimension: #2E7D32;
-    --rule: rgba(31, 78, 134, .2);
-    --grid: rgba(31, 78, 134, .05);
-    --grid-major: rgba(31, 78, 134, .1);
-    --sheet-fill: rgba(255, 255, 255, .6);
-    --hover-fill: rgba(15, 42, 74, .06);
-    --print-shadow: 0 0 0 1px rgba(31, 78, 134, .25), 14px 14px 0 -2px rgba(31, 95, 168, .1);
-    color-scheme: light;
-  }
-  /* the dark paper panels and the drawings in light ink: the dark palette again */
-  .hero, .project-intro, .get, .template, .choice .variants, .view figure:not(.print), .release-trestle, .stage {
-    --night: #0C2340;
-    --ink: #F0F6FF;
-    --ink-2: #B4CBE8;
-    --hidden: #9DB8DD;
-    --construction: #8FD3FF;
-    --dimension: #C8F2C2;
-    --rule: rgba(158, 197, 240, .30);
-    --hover-fill: rgba(240, 246, 255, .1);
-    color: var(--ink);
-  }
-  .view figure:not(.print), .release-trestle, .stage { background: var(--paper); padding: 1rem; }
-  .skip:focus { color: #0C2340; }
-  .button.primary:hover { color: #0C2340; }
+:root[data-theme="light"] {
+  --night: #F2F6FB;
+  --ink: #0F2A4A;
+  --ink-2: #3D5A80;
+  --hidden: #5B7BA6;
+  --construction: #1F5FA8;
+  --dimension: #2E7D32;
+  --rule: rgba(31, 78, 134, .2);
+  --grid: rgba(31, 78, 134, .05);
+  --grid-major: rgba(31, 78, 134, .1);
+  --sheet-fill: rgba(255, 255, 255, .6);
+  --hover-fill: rgba(15, 42, 74, .06);
+  --print-shadow: 0 0 0 1px rgba(31, 78, 134, .25), 14px 14px 0 -2px rgba(31, 95, 168, .1);
+  color-scheme: light;
 }
+/* the dark paper panels and the drawings in light ink: the dark palette again */
+[data-theme="light"] .hero, [data-theme="light"] .project-intro, [data-theme="light"] .get, [data-theme="light"] .template, [data-theme="light"] .choice .variants, [data-theme="light"] .view figure:not(.print), [data-theme="light"] .release-trestle, [data-theme="light"] .stage {
+  --night: #0C2340;
+  --ink: #F0F6FF;
+  --ink-2: #B4CBE8;
+  --hidden: #9DB8DD;
+  --construction: #8FD3FF;
+  --dimension: #C8F2C2;
+  --rule: rgba(158, 197, 240, .30);
+  --hover-fill: rgba(240, 246, 255, .1);
+  color: var(--ink);
+}
+[data-theme="light"] .view figure:not(.print), [data-theme="light"] .release-trestle, [data-theme="light"] .stage { background: var(--paper); padding: 1rem; }
+[data-theme="light"] .skip:focus { color: #0C2340; }
+[data-theme="light"] .button.primary:hover { color: #0C2340; }
 
 * { box-sizing: border-box; }
 
@@ -155,16 +153,29 @@ p + h2 { margin-top: 2.5rem; }
 .masthead nav:not(.language) { margin-left: auto; }   /* the menu ends at the content's right edge */
 /* wide: the language is a small row above the menu */
 @media (min-width: 960px) {
-  .masthead .language { order: -1; flex-basis: 100%; justify-content: flex-end; margin: -.4rem 0 -.6rem; }
+  .masthead .prefs { order: -1; flex-basis: 100%; justify-content: flex-end; margin: -.4rem 0 -.6rem; }
 }
 /* narrow: the language beside the name, the menu on its own rows below */
 @media (max-width: 959px) {
   .masthead { row-gap: 0; padding-bottom: .25rem; }
   .masthead nav a { display: inline-flex; align-items: center; min-height: 44px; }   /* touch targets */
-  .masthead .language { order: 1; margin-left: auto; }
+  .masthead .prefs { order: 1; margin-left: auto; }
   .masthead nav:not(.language) { order: 2; flex-basis: 100%; margin-left: 0; gap: 0 1.25rem; }
 }
+.masthead .prefs { display: flex; align-items: center; gap: 1rem; }
 .masthead .language { gap: .75rem; font-size: var(--t-small); }
+/* the light palette's switch: a sun while dark, a moon while light */
+.theme-toggle {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; padding: 0;
+  border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--ink-2); cursor: pointer;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--ink); background: var(--hover-fill); }
+.theme-toggle:focus-visible { outline: 2px solid var(--construction); outline-offset: 2px; }
+.theme-toggle svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .moon, .theme-toggle[aria-pressed="true"] .sun { display: none; }
+.theme-toggle[aria-pressed="true"] .moon { display: block; }
+@media (max-width: 959px) { .theme-toggle { min-width: 44px; min-height: 44px; } }
 .masthead nav a { color: var(--ink-2); text-decoration: none; }
 .masthead nav a:hover, .masthead nav a[aria-current] { color: var(--ink); text-decoration: underline; }
 

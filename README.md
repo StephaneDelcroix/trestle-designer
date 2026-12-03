@@ -12,8 +12,9 @@ Static site for [Trestle Designer](https://stephanedelcroix.github.io/trestle-de
 - Language: on a visitor's first page, `language.js` opens the page in the first of the browser's languages the site
   has (else English) and remembers it (`localStorage` `trestle-language`); choosing a language in the menu replaces it.
   It never redirects a link followed within the site, so a page chosen stays shown.
-- Theme: the app's **Blueprint** palette, following the system's appearance (`prefers-color-scheme`: dark by default,
-  Blueprint light on a light system); the hero, the drawings and the 3D pictures keep their dark panel in both.
+- Theme: the app's **Blueprint** palette, dark by default whatever the system's appearance; the masthead's sun button
+  (`theme.js`, beside the languages) turns Blueprint light on, remembered on that browser (`localStorage`
+  `trestle-theme`). The hero, the drawings and the 3D pictures keep their dark panel in both.
   Screenshots are taken in Blueprint light so they stand out.
 - Fonts are self-hosted (see `fonts/README.md`); the site makes no third-party requests.
 

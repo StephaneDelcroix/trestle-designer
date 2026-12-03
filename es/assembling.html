@@ -6,8 +6,7 @@
   <base href="../">
   <title>Ensamblar un caballete: Trestle Designer</title>
   <meta name="description" content="Cómo montar un caballete Buenos Aires: el orden que la app calcula para tu diseño, los pasos de montaje para imprimir, las patas ensamblándose en 3D y consejos de taller.">
-  <meta name="theme-color" content="#0C2340" media="(prefers-color-scheme: dark)">
-  <meta name="theme-color" content="#F2F6FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0C2340">
   <meta property="og:locale" content="es_ES">
   <meta property="og:locale:alternate" content="en_GB">
   <meta property="og:locale:alternate" content="fr_FR">
@@ -24,6 +23,7 @@
   <link rel="alternate" hreflang="pt-BR" href="https://stephanedelcroix.github.io/trestle-designer/pt/assembling.html">
   <link rel="alternate" hreflang="x-default" href="https://stephanedelcroix.github.io/trestle-designer/assembling.html">
   <script src="language.js"></script>
+  <script src="theme.js"></script>
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
@@ -33,15 +33,18 @@
 <div class="sheet">
   <header class="masthead">
     <a class="brand" href="es/"><img src="img/favicon.svg" alt="" width="28" height="28">Trestle Designer</a>
-    <nav class="language" aria-label="Idioma">
-      <a href="assembling.html" lang="en">EN</a>
-      <a href="fr/assembling.html" lang="fr">FR</a>
-      <a href="de/assembling.html" lang="de">DE</a>
-      <a href="es/assembling.html" lang="es" aria-current="page">ES</a>
-      <a href="it/assembling.html" lang="it">IT</a>
-      <a href="nl/assembling.html" lang="nl">NL</a>
-      <a href="pt/assembling.html" lang="pt-BR">PT</a>
-    </nav>
+    <div class="prefs">
+      <nav class="language" aria-label="Idioma">
+        <a href="assembling.html" lang="en">EN</a>
+        <a href="fr/assembling.html" lang="fr">FR</a>
+        <a href="de/assembling.html" lang="de">DE</a>
+        <a href="es/assembling.html" lang="es" aria-current="page">ES</a>
+        <a href="it/assembling.html" lang="it">IT</a>
+        <a href="nl/assembling.html" lang="nl">NL</a>
+        <a href="pt/assembling.html" lang="pt-BR">PT</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Tema claro" title="Tema claro" hidden><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg></button>
+    </div>
     <nav aria-label="Navegación principal">
       <a href="es/features.html">Funciones</a>
       <a href="es/example.html">Ejemplo</a>
