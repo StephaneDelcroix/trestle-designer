@@ -25,6 +25,8 @@
     const menus = [...document.querySelectorAll(".masthead details.dropdown")];
     const close = except => menus.forEach(m => { if (m !== except) m.open = false; });
     menus.forEach(m => {
+      // Opened before this ran (in flow): close it unless it holds focus, so it never overlays a focused link.
+      if (m.open && !m.contains(document.activeElement)) m.open = false;
       m.classList.add("enhanced");
       m.addEventListener("toggle", () => { if (m.open) close(m); });
     });
