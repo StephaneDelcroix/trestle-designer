@@ -252,6 +252,26 @@ main > .prose:first-child { --measure: 40em; }   /* not the features page's clos
 .prose dt { font-weight: 600; margin-top: 1.25rem; }
 .prose dd { margin: .25rem 0 0; color: var(--ink-2); max-width: var(--measure); }
 .release-notes article { border-top: 1px solid var(--rule); margin-top: 2rem; }
+/* older versions: one line each (version, name, date), opening to the whole entry; the chevron at the right of the text */
+.release-notes .release-past { margin-top: 0; }
+.release-notes article:not(.release-past) + .release-past { margin-top: 2.5rem; }
+.release-past details { position: relative; padding: .6rem 0; }
+.release-past .release-anchor { position: absolute; top: 0; }   /* a link to the version: lands on its line, and opens it */
+.release-past summary {
+  position: relative; display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem 1rem;
+  max-width: var(--measure); padding: .65rem 2rem .65rem 0; cursor: pointer; list-style: none;
+}
+.release-past summary::-webkit-details-marker { display: none; }
+.release-past summary h2 { font-size: 1.6rem; margin: 0 0 0 calc(1px - .073em); }
+.release-past summary::after {
+  content: ""; position: absolute; right: .3rem; top: 50%;
+  width: .55rem; height: .55rem; border: solid var(--construction); border-width: 0 2px 2px 0;
+  transform: translateY(-75%) rotate(45deg);
+}
+.release-past details[open] > summary { margin-bottom: .75rem; }
+.release-past details[open] > summary::after { transform: translateY(-25%) rotate(-135deg); }
+.release-past summary:hover h2 { color: var(--construction); }
+@media (prefers-reduced-motion: no-preference) { .release-past summary::after { transition: transform .15s; } }
 .release-trestle { margin: 1.5rem 0 0; max-width: 32rem; }
 .release-trestle img { display: block; width: 100%; height: auto; }
 

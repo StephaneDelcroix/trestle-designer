@@ -137,5 +137,8 @@ Release notes come from `RELEASES.md` and `RELEASES.fr.md` in the app repository
 both `releases.html` and `fr/releases.html` between `<!-- release-notes -->` and `<!-- /release-notes -->`,
 choosing the language from the page's
 `<html lang>` attribute. Do not edit that region by hand; keep site-specific content outside the markers.
+The newest version shows in full; each older one is a `<details>` whose summary gives its version, name and date
+(`.release-past` in `styles.css`). A link to a version (`releases.html#release-0-5-0`, as the app's About opens)
+lands on it and opens it, without JavaScript: its anchor is inside the `<details>`, at its top.
 The region is empty until the updater fills it. Do not infer a release date from a source
 commit or publish internal deployment details.
