@@ -47,7 +47,7 @@
           </div>
           <div class="about">
             <h3>Legs</h3>
-            <p class="values">3 to 24 legs</p>
+            <p class="values">3 to 12 legs</p>
             <p>Three legs make a stool, four a sawhorse, five or more a table base. Each leg lies on one face of an imaginary pyramid.</p>
           </div>
         </article>
@@ -68,12 +68,12 @@
           <div class="variants">
             <figure><img src="img/features/knot-half.svg" width="240" height="317" loading="lazy" alt="Legs crossing at half the total height."><figcaption>½</figcaption></figure>
             <figure><img src="img/features/knot-two-thirds.svg" width="240" height="317" loading="lazy" alt="Legs crossing at two thirds of the total height."><figcaption>⅔</figcaption></figure>
-            <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Legs crossing at the top."><figcaption>1/1</figcaption></figure>
+            <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Legs crossing at the top."><figcaption>Top</figcaption></figure>
           </div>
           <div class="about">
             <h3>Heights</h3>
             <p class="values">Total height · Knot height · Top offset</p>
-            <p>Total height is the level cut at the top. Knot height is where the legs cross: ½ is the classic trestle, ⅔ gives a lower, wider top, and 1/1 crosses the legs right at the top. Type a height for anything in between.</p>
+            <p>Total height is the level cut at the top. Knot height is where the legs cross: ½ is the classic trestle, ⅔ gives a lower, wider top, and Top crosses the legs right at the top. Type a height for anything in between.</p>
             <p>Top offset moves the top off the centre of the feet, sideways and front to back, for a cantilevered table: the legs lean in to carry it and the feet stay where they are. The inspector says how far the tops of the legs reach past the feet. When the top's centre passes the feet, the plans and the cutting list say which legs to fix to the ground.</p>
           </div>
         </article>
@@ -98,6 +98,7 @@
             <p class="values">Notches · Turning</p>
             <p>Pinwheel notches: each leg is notched by the next one; on a regular base, all legs are identical. Alternating, for an even number of legs: every other leg stays whole, and the others get two notches, so there are two leg types.</p>
             <p>Choose whether the knot turns right or left; one is the mirror image of the other.</p>
+            <p>The app works out how the legs go together: in parts, one leg last from above, or all at once along a way it has checked. When they can't be put together at all, it says which legs hold one, and what can free them.</p>
           </div>
         </article>
         <article class="choice">
@@ -124,6 +125,11 @@
           <p>Each design has its own material, chosen in the inspector's Workshop section and saved in its file: its colour in the 3D view, its density for the weight, and the tube wall for hollow metal. Wood comes in species (oak, beech, walnut, Douglas fir and more), raw, oiled or painted, each with its colour, density and grain in 3D; metal is steel, stainless steel or aluminium, each with its finishes; 3D print is for scale models. Metal adds welding notes to the leg plans. The <a href="example.html">dining table</a> has a steel base.</p>
         </article>
         <article class="choice">
+          <h3>Knot frame</h3>
+          <p class="values">Automatic · None · Collar · Inner ring · Two collars · Steel plates · Block of wood</p>
+          <p>When the legs barely interlock, or not at all (shallow notches, legs set off their faces), a frame in the knot's hole holds them: a collar right under the knot, an inner ring lower down, or two collars, under and over it. It is made of steel plates welded at their mitred corners, or of a block of wood shaped to the same faces. By default the app adds a collar only when the knot needs one, and the inspector says whether it does, and why. The plans get a sheet of its own, with its section and its developed faces, and each plate laid flat when the sheet has room; the DXF, the STL and the cutting list include it. How you fix the legs to it is up to you.</p>
+        </article>
+        <article class="choice">
           <h3>Units</h3>
           <p class="values">Metric · Imperial</p>
           <p>Work in millimetres or inches, with fractions down to 1/64&Prime; or decimals. Type arithmetic such as <code>600 + 40</code> or <code>3 1/2"</code>.</p>
@@ -140,7 +146,9 @@
       <h2 id="files-title">Keep your designs</h2>
       <p>Save and reopen <code>.trestle</code> files, rename a design, or save a copy to try a variation. Undo and redo let you compare changes without starting again. The last design is restored when you launch the app.</p>
       <p>Choose a designs folder in Settings, Designs. To use the same designs on your iPhone, iPad and Mac, choose the same folder in iCloud Drive on each one; your existing designs are copied there. If a saved design has changed elsewhere, the app asks how to handle it rather than silently replacing it.</p>
+      <p>Name a design in many scripts: Chinese, Japanese, Korean, Arabic, Hebrew, Hindi, Thai and many more show on the plans and templates as you typed them, right to left where they read so.</p>
       <p>A <code>.trestle</code> file is plain JSON: the parameters, the material, and a summary of the result. Opening a design restores its material.</p>
+      <p>On the first launch, a short tour walks you through a design: add a leg, make it taller, look at it, take it apart and export its plans. Take it again from the Help menu, or from the design's title menu on iPhone and iPad.</p>
       <p><a href="./#get">Get the beta</a> to try it.</p>
     </section>
   </main>

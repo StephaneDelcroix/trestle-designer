@@ -48,7 +48,7 @@
           </div>
           <div class="about">
             <h3>Pieds</h3>
-            <p class="values">De 3 à 24 pieds</p>
+            <p class="values">De 3 à 12 pieds</p>
             <p>Trois pieds font un tabouret, quatre un tréteau, cinq ou plus un piètement de table. Chaque pied repose sur une face d'une pyramide imaginaire.</p>
           </div>
         </article>
@@ -69,12 +69,12 @@
           <div class="variants">
             <figure><img src="img/features/knot-half.svg" width="240" height="317" loading="lazy" alt="Pieds croisés à mi-hauteur."><figcaption>½</figcaption></figure>
             <figure><img src="img/features/knot-two-thirds.svg" width="240" height="317" loading="lazy" alt="Pieds croisés aux deux tiers de la hauteur."><figcaption>⅔</figcaption></figure>
-            <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Pieds croisés au sommet."><figcaption>1/1</figcaption></figure>
+            <figure><img src="img/features/knot-full.svg" width="240" height="317" loading="lazy" alt="Pieds croisés au sommet."><figcaption>Haut</figcaption></figure>
           </div>
           <div class="about">
             <h3>Hauteurs</h3>
             <p class="values">Hauteur totale · Hauteur du nœud · Décalage du plateau</p>
-            <p>La hauteur totale est celle de la coupe de niveau en tête. La hauteur du nœud est l'endroit où les pieds se croisent&nbsp;: ½ donne le tréteau classique, ⅔ un haut plus court et plus large, 1/1 croise les pieds juste au sommet. Saisissez une hauteur pour toute autre valeur.</p>
+            <p>La hauteur totale est celle de la coupe de niveau en tête. La hauteur du nœud est l'endroit où les pieds se croisent&nbsp;: ½ donne le tréteau classique, ⅔ un haut plus court et plus large, Haut croise les pieds juste au sommet. Saisissez une hauteur pour toute autre valeur.</p>
             <p>Le décalage du plateau le déplace par rapport au centre des pieds, latéralement et d'avant en arrière, pour une table déportée&nbsp;: les pieds penchent pour le porter et restent en place au sol. L'inspecteur indique de combien le haut des pieds dépasse leur emprise au sol. Quand le centre du plateau dépasse les pieds, les plans et la fiche de débit indiquent les pieds à fixer au sol.</p>
           </div>
         </article>
@@ -99,6 +99,7 @@
             <p class="values">Entailles · Sens</p>
             <p>En moulinet, chaque pied est entaillé par le suivant&nbsp;; sur une base régulière, tous les pieds sont identiques. En alterné, pour un nombre pair de pieds, un pied sur deux reste entier et les autres reçoivent deux entailles&nbsp;: il y a alors deux types de pieds.</p>
             <p>Choisissez si le nœud tourne à droite ou à gauche&nbsp;; l'un est l'image miroir de l'autre.</p>
+            <p>L'app trouve comment les pieds s'assemblent&nbsp;: par parties, un pied en dernier par le haut, ou tous à la fois par un chemin qu'elle a vérifié. Quand ils ne peuvent pas s'assembler du tout, elle dit quels pieds en tiennent un, et ce qui peut les libérer.</p>
           </div>
         </article>
         <article class="choice">
@@ -125,6 +126,11 @@
           <p>Chaque conception a son propre matériau, choisi dans la section Atelier de l'inspecteur et enregistré dans son fichier&nbsp;: sa couleur dans la vue 3D, sa masse volumique pour le poids, et la paroi du tube pour le métal creux. Le bois a ses essences (chêne, hêtre, noyer, douglas et d'autres), brut, huilé ou peint, chacune avec sa couleur, sa masse volumique et son fil en 3D&nbsp;; le métal est l'acier, l'inox ou l'aluminium, chacun avec ses finitions&nbsp;; l'impression 3D sert aux maquettes. Le métal ajoute des notes de soudure aux plans des pieds. La <a href="fr/example.html">table à manger</a> a un piètement en acier.</p>
         </article>
         <article class="choice">
+          <h3>Cadre du nœud</h3>
+          <p class="values">Automatique · Aucun · Collier · Anneau intérieur · Deux colliers · Plaques d'acier · Bloc de bois</p>
+          <p>Quand les pieds s'emboîtent à peine, ou pas du tout (entailles peu profondes, pieds écartés de leurs faces), un cadre dans le trou du nœud les tient&nbsp;: un collier juste sous le nœud, un anneau intérieur plus bas, ou deux colliers, dessous et dessus. Il est fait de plaques d'acier soudées à leurs angles en onglet, ou d'un bloc de bois taillé aux mêmes faces. Par défaut, l'app n'ajoute un collier que si le nœud en a besoin, et l'inspecteur indique s'il en a besoin, et pourquoi. Les plans ont une feuille à lui, avec sa coupe et ses faces développées, et chaque plaque à plat quand la feuille a la place&nbsp;; le DXF, le STL et la fiche de débit l'incluent. La fixation des pieds sur le cadre est à votre choix.</p>
+        </article>
+        <article class="choice">
           <h3>Unités</h3>
           <p class="values">Métrique · Impérial</p>
           <p>Travaillez en millimètres ou en pouces, avec des fractions jusqu'au 1/64&Prime; ou en décimales. Saisissez des calculs comme <code>600 + 40</code> ou <code>3 1/2"</code>.</p>
@@ -141,7 +147,9 @@
       <h2 id="files-title">Conservez vos conceptions</h2>
       <p>Enregistrez et rouvrez des fichiers <code>.trestle</code>, renommez une conception ou enregistrez une copie pour essayer une variante. Annuler et rétablir vous permettent de comparer les modifications sans tout recommencer. La dernière conception est restaurée au lancement de l'app.</p>
       <p>Choisissez un dossier de conceptions dans Réglages, Conceptions. Pour utiliser les mêmes conceptions sur votre iPhone, votre iPad et votre Mac, choisissez le même dossier iCloud Drive sur chacun&nbsp;; vos conceptions existantes y sont copiées. Si une conception enregistrée a été modifiée ailleurs, l'app vous demande comment procéder au lieu de la remplacer sans vous prévenir.</p>
+      <p>Nommez une conception dans bien des écritures&nbsp;: chinois, japonais, coréen, arabe, hébreu, hindi, thaï et bien d'autres s'affichent sur les plans et les gabarits tels que vous les avez saisis, de droite à gauche quand ils se lisent ainsi.</p>
       <p>Un fichier <code>.trestle</code> est du JSON en texte brut&nbsp;: les paramètres, le matériau et un résumé du résultat. L'ouverture d'une conception rétablit son matériau.</p>
+      <p>Au premier lancement, une courte visite vous guide dans une conception&nbsp;: ajouter un pied, la rehausser, la regarder, l'éclater et exporter ses plans. Refaites-la depuis le menu Aide, ou depuis le menu du titre de la conception sur iPhone et iPad.</p>
       <p><a href="fr/#get">Obtenez la bêta</a> pour l'essayer.</p>
     </section>
   </main>
