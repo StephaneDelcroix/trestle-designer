@@ -1,0 +1,131 @@
+{
+  "Format": "Trestle Designer design",
+  "Version": 8,
+  "Id": "8b94faaa93104beb85f8e330a4380310",
+  "App": "0.7.0",
+  "Saved": "2026-12-11T22:02:16Z",
+  "Name": "Offset oak desk",
+  "Units": "Metric",
+  "Parameters": {
+    "LegCount": 5,
+    "BaseRadius": 570.5388970585219,
+    "BaseAspect": 0.45407119055931355,
+    "BaseRotation": -18,
+    "KnotHeight": 360,
+    "TopOffsetY": 65,
+    "TotalHeight": 720,
+    "SectionWidth": 55,
+    "SectionThickness": 42,
+    "Section": "Corroye",
+    "AutoPlacement": true,
+    "OffsetAlongFace": 0,
+    "OffsetFromFace": 0,
+    "NotchDepth": 10,
+    "Layout": "Pinwheel",
+    "Hand": "Right",
+    "StockAllowance": 20,
+    "Tabletop": {
+      "Width": 1600,
+      "Depth": 800,
+      "Thickness": 30,
+      "OffsetX": 0,
+      "OffsetY": 35,
+      "Material": {
+        "Kind": "Wood",
+        "Color": 4291404403,
+        "Density": 690,
+        "WallThickness": 0,
+        "Species": "oak",
+        "Finish": "Oiled",
+        "InfillPercent": 0
+      }
+    },
+    "SizeIsOverall": false
+  },
+  "Material": {
+    "Kind": "Wood",
+    "Color": "#C9A273",
+    "DensityKgM3": 690,
+    "WallThicknessMm": 0,
+    "Species": "oak",
+    "Finish": "Oiled"
+  },
+  "Summary": {
+    "Legs": 5,
+    "LegTypes": 5,
+    "StockToBuyMm": 6180,
+    "WeightKg": 8.87,
+    "Types": [
+      {
+        "Name": "A",
+        "Quantity": 1,
+        "Legs": [
+          1
+        ],
+        "LengthMm": 1410.9,
+        "CutStockToMm": 1451,
+        "InclinationDeg": 56.99,
+        "DihedralDeg": 106.08,
+        "Notches": 2,
+        "MaxNotchDepthMm": 14.4,
+        "WeightEachKg": 2.09
+      },
+      {
+        "Name": "B",
+        "Quantity": 1,
+        "Legs": [
+          2
+        ],
+        "LengthMm": 1097.4,
+        "CutStockToMm": 1138,
+        "InclinationDeg": 46.49,
+        "DihedralDeg": 132.84,
+        "Notches": 2,
+        "MaxNotchDepthMm": 18.7,
+        "WeightEachKg": 1.63
+      },
+      {
+        "Name": "C",
+        "Quantity": 1,
+        "Legs": [
+          3
+        ],
+        "LengthMm": 1099.1,
+        "CutStockToMm": 1140,
+        "InclinationDeg": 46.49,
+        "DihedralDeg": 132.84,
+        "Notches": 2,
+        "MaxNotchDepthMm": 16,
+        "WeightEachKg": 1.64
+      },
+      {
+        "Name": "D",
+        "Quantity": 1,
+        "Legs": [
+          4
+        ],
+        "LengthMm": 1414,
+        "CutStockToMm": 1455,
+        "InclinationDeg": 56.99,
+        "DihedralDeg": 106.08,
+        "Notches": 2,
+        "MaxNotchDepthMm": 16.2,
+        "WeightEachKg": 2.08
+      },
+      {
+        "Name": "E",
+        "Quantity": 1,
+        "Legs": [
+          5
+        ],
+        "LengthMm": 955.1,
+        "CutStockToMm": 996,
+        "InclinationDeg": 39,
+        "DihedralDeg": 151.24,
+        "Notches": 2,
+        "MaxNotchDepthMm": 16.4,
+        "WeightEachKg": 1.44
+      }
+    ]
+  }
+}
